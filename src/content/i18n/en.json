@@ -307,5 +307,9 @@
   "install.continueHere": "Continue here instead",
   "installBar.text": "Put Day One on your home screen — how",
   "installBar.close": "Close",
-  "task.exampleCta": "Get my own plan to tick things off"
+  "task.exampleCta": "Get my own plan to tick things off",
+  "phoneBar.title": "Day One works best on your phone",
+  "phoneBar.body": "Optional: scan the code with your phone's camera to open it there — handy at the Bürgeramt, the bank or the shop. Or just carry on here.",
+  "phoneBar.qr": "QR code with the address of this app",
+  "phoneBar.continue": "Continue on this computer"
 }

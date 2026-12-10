@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom'
 import { t } from '../lib/i18n'
+import { PhoneBar } from '../components/PhoneBar'
 import { InstallBar } from '../components/InstallBar'
 
 export function Welcome() {
   return (
     <div className="mx-auto flex min-h-full max-w-md flex-col bg-paper">
+      <PhoneBar />
       <InstallBar />
       <div className="flex flex-1 flex-col px-6 pt-14 pb-8">
       {/* Hero: a town-entrance sign that says Germany, day one */}
