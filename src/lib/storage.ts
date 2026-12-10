@@ -31,6 +31,8 @@ export interface Saved {
   install?: 'installed' | 'later' | 'dismissed'
   /** computer only: the “use it on your phone” bar was closed */
   phoneBarClosed?: boolean
+  /** opted out of the anonymous situation statistics (default: included) */
+  noStats?: boolean
   createdAt: string
 }
 
@@ -97,6 +99,7 @@ export function sanitize(raw: unknown): Saved | null {
       passportEnd: typeof raw.me.passportEnd === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.me.passportEnd) ? raw.me.passportEnd : undefined,
     }
   if (raw.phoneBarClosed === true) out.phoneBarClosed = true
+  if (raw.noStats === true) out.noStats = true
   out.install = oneOf(raw.install, ['installed', 'later', 'dismissed'] as const)
   if (isObj(raw.taste))
     out.taste = {

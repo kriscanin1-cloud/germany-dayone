@@ -6,6 +6,7 @@ import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
 import { cities, scenario, SHOW_DRAFTS } from '../lib/content'
 import { spotsFor, tripsFor, type Spot, type Trip } from '../lib/local'
+import { cityGuide } from '../lib/cities'
 import type { Portrait } from '../lib/personal'
 import { safeUrl } from '../lib/url'
 import { countdown, humanDays } from '../lib/dates'
@@ -217,6 +218,20 @@ export function Timeline() {
             </span>
             <span aria-hidden className="text-xl">›</span>
           </Link>
+
+          {cityGuide(profile.cityId) && (
+            <Link
+              to="/discover/city"
+              onClick={() => track('city_guide_opened', {})}
+              className="mt-3 flex items-center justify-between gap-3 rounded-md border-2 border-ink p-3"
+            >
+              <span>
+                <span className="block font-semibold">{t('city.cta', { city: cityGuide(profile.cityId)!.name })}</span>
+                <span className="block text-sm text-muted">{t('city.ctaHint')}</span>
+              </span>
+              <span aria-hidden className="text-xl">›</span>
+            </Link>
+          )}
 
           {hols.length > 0 && (
             <div className="mt-5 rounded-md border-2 border-ink p-3">

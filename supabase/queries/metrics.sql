@@ -50,17 +50,14 @@ select name, props->>'kind' as kind, count(distinct anon_id) as users
 from public.events where name in ('meetup_create_opened','meetup_created','meetup_rsvp','meetup_notify','people_filter')
 group by 1, 2 order by users desc;
 
--- 9. Segments — only users who gave research consent send these fields
-select props->>'purpose' as purpose, props->>'citizenship' as passport, props->>'status' as status,
-       count(*) as users
-from public.events where name = 'onboarding_completed' and (props->>'consent')::boolean
-group by 1, 2, 3 order by users desc;
+-- 9. Who our newcomers are — anonymous situations (no ID, can't be linked to events)
+--    Publish only groups with at least 10 rows.
+select purpose, citizenship, status, count(*) as people
+from public.situations group by 1, 2, 3 having count(*) >= 10 order by people desc;
 
--- 10. Consent rate and research answers
-select count(*) filter (where (props->>'consent')::boolean) as consented,
-       count(*) as completed,
-       round(100.0 * count(*) filter (where (props->>'consent')::boolean) / nullif(count(*), 0), 1) as consent_pct
-from public.events where name = 'onboarding_completed';
+-- 10. Newcomers by state and arrival month
+select arrival_month, state, count(*) as people
+from public.situations group by 1, 2 order by 1 desc, 3 desc;
 
 -- 11. Errors in the app (type only, never the message)
 select props->>'kind' as kind, count(*) as times, max(created_at) as last_seen

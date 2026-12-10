@@ -5,6 +5,7 @@ import { shouldOfferInstall } from './lib/install'
 import { load } from './lib/storage'
 import { Install } from './screens/Install'
 import { Me } from './screens/Me'
+import { CityGuide } from './screens/CityGuide'
 import { About } from './screens/About'
 import { Onboarding } from './screens/Onboarding'
 import { NewMeetup } from './screens/NewMeetup'
@@ -43,6 +44,7 @@ const router = createHashRouter([
       { path: '/me', element: <Me /> },
       { path: '/about', element: <About /> },
       { path: '/discover/personalise', element: <Personalise /> },
+      { path: '/discover/city', element: <CityGuide /> },
     ],
   },
   { path: '*', element: <Navigate to="/" replace /> },

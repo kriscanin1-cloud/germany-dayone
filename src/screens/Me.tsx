@@ -7,7 +7,7 @@ import { daysBetween, parseDate } from '../lib/engine'
 import { t } from '../lib/i18n'
 import { LANGUAGES } from '../lib/people'
 import { INTEREST_LABELS } from '../lib/personal'
-import { CONSENT_ID, questionnaire, toProfile } from '../lib/questionnaire'
+import { questionnaire, toProfile } from '../lib/questionnaire'
 import { load, update, wipe, type MeInfo, type Saved } from '../lib/storage'
 
 const INTERESTS = INTEREST_LABELS
@@ -144,16 +144,14 @@ export function Me() {
           label={t('me.notifyMeetups')}
           onChange={(on) => setSaved(update((s) => ({ ...s, notifyMeetups: on })))}
         />
-        {CONSENT_ID && (
-          <Toggle
-            on={saved.consent === CONSENT_ID}
-            label={questionnaire.consents[CONSENT_ID].text}
-            onChange={(on) => {
-              track('consent_changed', { on })
-              setSaved(update((s) => ({ ...s, consent: on ? CONSENT_ID! : undefined })))
-            }}
-          />
-        )}
+        <Toggle
+          on={!saved.noStats}
+          label={t('me.stats')}
+          onChange={(on) => {
+            track('stats_changed', { on })
+            setSaved(update((s) => ({ ...s, noStats: on ? undefined : true })))
+          }}
+        />
         <p className="mt-4 text-sm">
           <span className="font-semibold">{t('me.language')}</span> English · {t('me.moreLanguages')}
         </p>

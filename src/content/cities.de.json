@@ -1,0 +1,1049 @@
+{
+  "version": "2026-12-v1",
+  "note": "Learn about your city — pilot cities. Population = city register at end of 2025 unless noted.",
+  "cities": {
+    "leipzig": {
+      "name": "Leipzig",
+      "tagline": "Saxony's biggest and fastest-growing city — trade fairs, music and the Peaceful Revolution.",
+      "sections": [
+        {
+          "id": "glance",
+          "title": {
+            "en": "At a glance"
+          },
+          "body": {
+            "en": ""
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "People"
+              },
+              "value": {
+                "en": "633,592 (city register, end of 2025)"
+              }
+            },
+            {
+              "label": {
+                "en": "Area"
+              },
+              "value": {
+                "en": "297.8 km²"
+              }
+            },
+            {
+              "label": {
+                "en": "State"
+              },
+              "value": {
+                "en": "Saxony (not the capital — that is Dresden)"
+              }
+            },
+            {
+              "label": {
+                "en": "Rivers"
+              },
+              "value": {
+                "en": "Weiße Elster, Pleiße and Parthe"
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "en": "The name"
+          },
+          "body": {
+            "en": "From the Slavic \"Lipsk\" — the place of lime trees. Locals say \"Leibzsch\" in Saxon dialect."
+          }
+        },
+        {
+          "id": "history",
+          "title": {
+            "en": "History in a nutshell"
+          },
+          "body": {
+            "en": "First mentioned in 1015. For centuries a trading city at a crossroads of old trade routes, home of one of the world's oldest trade fairs. Johann Sebastian Bach worked here as cantor of the St Thomas Church from 1723 until his death in 1750. In autumn 1989 the Monday demonstrations starting at the St Nicholas Church helped bring down the GDR."
+          }
+        },
+        {
+          "id": "people",
+          "title": {
+            "en": "People today"
+          },
+          "body": {
+            "en": "Leipzig shrank after 1990 to about 437,000 people in 1998 — and has grown by around 200,000 since. Between 2011 and 2024 it was the fastest-growing German city with over 500,000 people."
+          }
+        },
+        {
+          "id": "economy",
+          "title": {
+            "en": "Economy"
+          },
+          "body": {
+            "en": "Logistics (DHL hub at the airport), car plants of BMW and Porsche, the trade fair, energy and a large creative and start-up scene."
+          }
+        },
+        {
+          "id": "study",
+          "title": {
+            "en": "Study and science"
+          },
+          "body": {
+            "en": "Leipzig University, founded in 1409, is one of the oldest in Germany. Also the HTWK, the music academy and several Max Planck and Fraunhofer institutes."
+          }
+        },
+        {
+          "id": "nature",
+          "title": {
+            "en": "Nature and parks"
+          },
+          "body": {
+            "en": "A large floodplain forest (Auwald) runs right through the city. South of Leipzig, former open-cast mines became the Leipzig Lakeland — Cospudener See is reachable by bike."
+          }
+        },
+        {
+          "id": "districts",
+          "title": {
+            "en": "Neighbourhoods"
+          },
+          "body": {
+            "en": "The city has 10 districts. Newcomers often like Connewitz and Südvorstadt (alternative, green), Plagwitz and Lindenau (old factories, canals, studios) and Gohlis (quieter, old villas)."
+          }
+        },
+        {
+          "id": "transport",
+          "title": {
+            "en": "Getting around"
+          },
+          "body": {
+            "en": "Trams and buses are run by LVB; the S-Bahn Mitteldeutschland links the region. The city is flat — great for cycling. The Deutschlandticket is valid on all of it."
+          }
+        },
+        {
+          "id": "culture",
+          "title": {
+            "en": "Culture"
+          },
+          "body": {
+            "en": "The Gewandhaus Orchestra, the St Thomas Boys Choir, the Bach Museum, Auerbachs Keller from Goethe's \"Faust\" and the Spinnerei art galleries in a former cotton mill."
+          }
+        },
+        {
+          "id": "sport",
+          "title": {
+            "en": "Sport"
+          },
+          "body": {
+            "en": "RB Leipzig plays in the Bundesliga; the old Leipzig derby clubs are Lok and Chemie. Handball (SC DHfK) is popular too."
+          }
+        },
+        {
+          "id": "events",
+          "title": {
+            "en": "Through the year"
+          },
+          "body": {
+            "en": "Leipzig Book Fair in March, Bach Festival in June, Light Festival on 9 October for the 1989 demonstrations, Christmas market in December."
+          }
+        },
+        {
+          "id": "language",
+          "title": {
+            "en": "Local language"
+          },
+          "body": {
+            "en": "Saxon dialect softens consonants. You will hear \"Nu\" (yes) and \"Gemmor\" (let's go). A bread roll is a \"Bemme\" when it has something on it."
+          }
+        },
+        {
+          "id": "trivia",
+          "title": {
+            "en": "Did you know?"
+          },
+          "body": {
+            "en": "Leipzig's Hauptbahnhof is one of the largest railway stations in Europe by floor area — and has a shopping mall inside."
+          }
+        }
+      ],
+      "sources": [
+        "https://www.l-iz.de/politik/kassensturz/2026/01/weiterer-anstieg-leipzig-leben-jetzt-633-592-menschen-643381",
+        "https://gemeindeverzeichnis.govconnect.de/show/611e5863-e922-44f2-9bcf-7a5510457013",
+        "https://www.entwicklungsstadt.de/leipzigs-bevoelkerungsboom-eine-ganze-grossstadt-kam-hinzu/",
+        "https://de.wikipedia.org/wiki/Leipzig",
+        "https://www.leipzig.travel/en"
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    "dresden": {
+      "name": "Dresden",
+      "tagline": "Baroque capital on the Elbe — rebuilt after 1945, now a centre of science and microchips.",
+      "sections": [
+        {
+          "id": "glance",
+          "title": {
+            "en": "At a glance"
+          },
+          "body": {
+            "en": ""
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "People"
+              },
+              "value": {
+                "en": "571,510 (city register, end of 2025)"
+              }
+            },
+            {
+              "label": {
+                "en": "Area"
+              },
+              "value": {
+                "en": "328.3 km² — the 4th largest German city by area"
+              }
+            },
+            {
+              "label": {
+                "en": "State"
+              },
+              "value": {
+                "en": "Capital of Saxony"
+              }
+            },
+            {
+              "label": {
+                "en": "River"
+              },
+              "value": {
+                "en": "Elbe, 30 km through the city"
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "en": "The name"
+          },
+          "body": {
+            "en": "From the Old Sorbian \"Drežďany\" — people of the floodplain forest."
+          }
+        },
+        {
+          "id": "history",
+          "title": {
+            "en": "History in a nutshell"
+          },
+          "body": {
+            "en": "First mentioned in 1206. Under Augustus the Strong in the 18th century it became a Baroque showpiece — the Zwinger, the Frauenkirche, the art collections. In February 1945 bombing destroyed the old town. The Frauenkirche was rebuilt from 1994 and consecrated again in 2005."
+          }
+        },
+        {
+          "id": "people",
+          "title": {
+            "en": "People today"
+          },
+          "body": {
+            "en": "After a few growing years, the population fell slightly in 2025, mainly because fewer babies are born than people die; about as many people move in as move away."
+          }
+        },
+        {
+          "id": "economy",
+          "title": {
+            "en": "Economy"
+          },
+          "body": {
+            "en": "\"Silicon Saxony\": Europe's largest microelectronics cluster, with chip factories of Infineon, GlobalFoundries and Bosch, and TSMC's new plant. Also tourism and research."
+          }
+        },
+        {
+          "id": "study",
+          "title": {
+            "en": "Study and science"
+          },
+          "body": {
+            "en": "TU Dresden is one of Germany's Universities of Excellence. Many Max Planck, Fraunhofer and Leibniz institutes and the HfBK art academy."
+          }
+        },
+        {
+          "id": "nature",
+          "title": {
+            "en": "Nature and parks"
+          },
+          "body": {
+            "en": "The Elbe meadows run through the whole city. The Großer Garten park, the Dresden Heath forest in the north, and Saxon Switzerland 45 minutes away by S-Bahn."
+          }
+        },
+        {
+          "id": "districts",
+          "title": {
+            "en": "Neighbourhoods"
+          },
+          "body": {
+            "en": "Äußere Neustadt is the lively, young area with bars and backyards; Blasewitz and Loschwitz are green villa districts on the Elbe; Johannstadt and Striesen are popular with families."
+          }
+        },
+        {
+          "id": "transport",
+          "title": {
+            "en": "Getting around"
+          },
+          "body": {
+            "en": "Trams and buses by DVB; the S-Bahn reaches Meißen and Bad Schandau. Historic paddle steamers run on the Elbe in summer."
+          }
+        },
+        {
+          "id": "culture",
+          "title": {
+            "en": "Culture"
+          },
+          "body": {
+            "en": "The Zwinger, the Green Vault treasury, the Semperoper, the Old Masters Picture Gallery with Raphael's Sistine Madonna, and the Kunsthofpassage in the Neustadt."
+          }
+        },
+        {
+          "id": "sport",
+          "title": {
+            "en": "Sport"
+          },
+          "body": {
+            "en": "Dynamo Dresden has some of the loudest fans in German football. Ice hockey: Dresdner Eislöwen."
+          }
+        },
+        {
+          "id": "events",
+          "title": {
+            "en": "Through the year"
+          },
+          "body": {
+            "en": "Striezelmarkt from late November (Germany's oldest Christmas market), Filmnächte open-air cinema on the Elbe in summer, Bunte Republik Neustadt street festival in June."
+          }
+        },
+        {
+          "id": "language",
+          "title": {
+            "en": "Local language"
+          },
+          "body": {
+            "en": "Saxon, like in Leipzig: soft consonants and \"Nu\" for yes. The local cake to try is Eierschecke."
+          }
+        },
+        {
+          "id": "trivia",
+          "title": {
+            "en": "Did you know?"
+          },
+          "body": {
+            "en": "The Dresden Elbe Valley lost its UNESCO World Heritage status in 2009 because of the Waldschlösschen Bridge."
+          }
+        }
+      ],
+      "sources": [
+        "https://www.dresden.de/de/rathaus/aktuelles/pressemitteilungen/2026/01/pm_009.php",
+        "https://www.dresden.de/de/tourismus/information/stadtinformation.php",
+        "https://www.dresden.de/de/leben/stadtportrait/statistik/bevoelkerung-gebiet/lage-flaeche-geografische-daten.php",
+        "https://de.wikipedia.org/wiki/Dresden",
+        "https://www.dresden.de/de/leben/stadtportrait.php"
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    "koeln": {
+      "name": "Köln",
+      "tagline": "Roman city on the Rhine — the cathedral, carnival and Germany's most relaxed big-city attitude.",
+      "sections": [
+        {
+          "id": "glance",
+          "title": {
+            "en": "At a glance"
+          },
+          "body": {
+            "en": ""
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "People"
+              },
+              "value": {
+                "en": "1,100,076 (end of 2025) — Germany's 4th largest city"
+              }
+            },
+            {
+              "label": {
+                "en": "Area"
+              },
+              "value": {
+                "en": "405 km²"
+              }
+            },
+            {
+              "label": {
+                "en": "State"
+              },
+              "value": {
+                "en": "North Rhine-Westphalia (capital: Düsseldorf)"
+              }
+            },
+            {
+              "label": {
+                "en": "River"
+              },
+              "value": {
+                "en": "Rhine"
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "en": "The name"
+          },
+          "body": {
+            "en": "From the Latin \"Colonia\" — the Romans made it a colony around AD 50. Locals write it Kölle in their dialect."
+          }
+        },
+        {
+          "id": "history",
+          "title": {
+            "en": "History in a nutshell"
+          },
+          "body": {
+            "en": "A Roman city for 400 years, then one of the largest cities in medieval Europe. Building the cathedral began in 1248 and finished only in 1880. About 90% of the old town was destroyed in the Second World War."
+          }
+        },
+        {
+          "id": "people",
+          "title": {
+            "en": "People today"
+          },
+          "body": {
+            "en": "Köln keeps growing slowly. People are known for being open and chatty — the \"Kölsche Grundgesetz\" (Cologne's unwritten rules) includes \"Et hätt noch immer jot jejange\": it has always turned out fine."
+          }
+        },
+        {
+          "id": "economy",
+          "title": {
+            "en": "Economy"
+          },
+          "body": {
+            "en": "Media (WDR, RTL), insurance, the trade fair, chemicals and Ford's German headquarters."
+          }
+        },
+        {
+          "id": "study",
+          "title": {
+            "en": "Study and science"
+          },
+          "body": {
+            "en": "The University of Cologne is one of Germany's largest; also TH Köln, the German Sport University and the Academy of Media Arts."
+          }
+        },
+        {
+          "id": "nature",
+          "title": {
+            "en": "Nature and parks"
+          },
+          "body": {
+            "en": "Two green belts circle the city; the Rhine banks, Stadtwald and Decksteiner Weiher are favourite spots in summer."
+          }
+        },
+        {
+          "id": "districts",
+          "title": {
+            "en": "Neighbourhoods"
+          },
+          "body": {
+            "en": "9 districts and 86 quarters. Ehrenfeld and the Belgian Quarter are young and creative; Nippes and Sülz are popular with families; Deutz on the right bank has the best view of the cathedral."
+          }
+        },
+        {
+          "id": "transport",
+          "title": {
+            "en": "Getting around"
+          },
+          "body": {
+            "en": "Trams (partly underground) and buses by KVB; regional trains to Bonn, Düsseldorf and the Ruhr. Lots of bike lanes along the Rhine."
+          }
+        },
+        {
+          "id": "culture",
+          "title": {
+            "en": "Culture"
+          },
+          "body": {
+            "en": "The cathedral (UNESCO World Heritage), Museum Ludwig, the Roman-Germanic Museum, the Chocolate Museum and countless small brewhouses."
+          }
+        },
+        {
+          "id": "sport",
+          "title": {
+            "en": "Sport"
+          },
+          "body": {
+            "en": "1. FC Köln (\"the Billy Goats\") and the Kölner Haie ice hockey team."
+          }
+        },
+        {
+          "id": "events",
+          "title": {
+            "en": "Through the year"
+          },
+          "body": {
+            "en": "Carnival season opens on 11 November at 11:11; the street carnival peaks from Weiberfastnacht to Rosenmontag. Christmas markets and the Kölner Lichter fireworks in summer."
+          }
+        },
+        {
+          "id": "language",
+          "title": {
+            "en": "Local language"
+          },
+          "body": {
+            "en": "Kölsch is both the beer and the dialect. \"Alaaf!\" is the carnival cheer — never \"Helau\", that's Düsseldorf."
+          }
+        },
+        {
+          "id": "trivia",
+          "title": {
+            "en": "Did you know?"
+          },
+          "body": {
+            "en": "The cathedral was the tallest building in the world for a few years after it was finished in 1880."
+          }
+        }
+      ],
+      "sources": [
+        "https://www.stadt-koeln.de/artikel/64272/index.html",
+        "https://www.stadt-koeln.de/mediaasset/content/pdf15/statistik-jahrbuch/statistisches_jahrbuch_köln__2025_kap_stadtgebiet_und_flächennutzung.pdf",
+        "https://de.wikipedia.org/wiki/K%C3%B6ln",
+        "https://www.koeln.de/tourismus/"
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    "duesseldorf": {
+      "name": "Düsseldorf",
+      "tagline": "NRW's capital on the Rhine — fashion, art, the \"longest bar in the world\" and a big Japanese community.",
+      "sections": [
+        {
+          "id": "glance",
+          "title": {
+            "en": "At a glance"
+          },
+          "body": {
+            "en": ""
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "People"
+              },
+              "value": {
+                "en": "about 630,000 (official figure)"
+              }
+            },
+            {
+              "label": {
+                "en": "Area"
+              },
+              "value": {
+                "en": "217.4 km²"
+              }
+            },
+            {
+              "label": {
+                "en": "State"
+              },
+              "value": {
+                "en": "Capital of North Rhine-Westphalia"
+              }
+            },
+            {
+              "label": {
+                "en": "River"
+              },
+              "value": {
+                "en": "Rhine"
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "en": "The name"
+          },
+          "body": {
+            "en": "Named after the little river Düssel that flows into the Rhine here — \"Dorf\" means village."
+          }
+        },
+        {
+          "id": "history",
+          "title": {
+            "en": "History in a nutshell"
+          },
+          "body": {
+            "en": "Got town rights in 1288 after the Battle of Worringen. Became a residence of the Dukes of Berg, and in 1946 the capital of the new state North Rhine-Westphalia."
+          }
+        },
+        {
+          "id": "people",
+          "title": {
+            "en": "People today"
+          },
+          "body": {
+            "en": "The second-largest city in NRW after Köln, and very international — its Japanese community is one of the largest in Europe, with its own quarter around Immermannstraße."
+          }
+        },
+        {
+          "id": "economy",
+          "title": {
+            "en": "Economy"
+          },
+          "body": {
+            "en": "Headquarters city: telecoms (Vodafone Germany), consumer goods (Henkel), retail (Metro), fashion fairs, advertising and law firms. One of Germany's busiest airports."
+          }
+        },
+        {
+          "id": "study",
+          "title": {
+            "en": "Study and science"
+          },
+          "body": {
+            "en": "Heinrich Heine University, the Hochschule Düsseldorf, the famous Kunstakademie (art academy) and the Robert Schumann music school."
+          }
+        },
+        {
+          "id": "nature",
+          "title": {
+            "en": "Nature and parks"
+          },
+          "body": {
+            "en": "The Rhine meadows, the Hofgarten in the centre, Nordpark with its Japanese garden, and the Grafenberger Wald forest."
+          }
+        },
+        {
+          "id": "districts",
+          "title": {
+            "en": "Neighbourhoods"
+          },
+          "body": {
+            "en": "10 districts. Flingern and Unterbilk are young and full of cafés; Oberkassel is elegant on the left bank; Pempelfort is central and lively."
+          }
+        },
+        {
+          "id": "transport",
+          "title": {
+            "en": "Getting around"
+          },
+          "body": {
+            "en": "Trams, buses and the U-Bahn by Rheinbahn; S-Bahn and regional trains to Köln, Duisburg and the Ruhr in minutes."
+          }
+        },
+        {
+          "id": "culture",
+          "title": {
+            "en": "Culture"
+          },
+          "body": {
+            "en": "Kunstsammlung NRW (K20/K21), Kunstpalast, the Medienhafen with Gehry buildings, and the Königsallee shopping boulevard."
+          }
+        },
+        {
+          "id": "sport",
+          "title": {
+            "en": "Sport"
+          },
+          "body": {
+            "en": "Fortuna Düsseldorf (football) and DEG — the Düsseldorfer EG, one of Germany's most successful ice hockey clubs."
+          }
+        },
+        {
+          "id": "events",
+          "title": {
+            "en": "Through the year"
+          },
+          "body": {
+            "en": "Carnival (\"Helau!\") peaking on Rosenmontag, Japan Day in spring with fireworks over the Rhine, and the big Rheinkirmes fair in July."
+          }
+        },
+        {
+          "id": "language",
+          "title": {
+            "en": "Local language"
+          },
+          "body": {
+            "en": "Düsseldorfer Platt. Order an Altbier — and don't mention Kölsch."
+          }
+        },
+        {
+          "id": "trivia",
+          "title": {
+            "en": "Did you know?"
+          },
+          "body": {
+            "en": "Poet Heinrich Heine was born here in 1797; the university is named after him."
+          }
+        }
+      ],
+      "sources": [
+        "https://gemeindeverzeichnis.govconnect.de/show/7d3c0e17-cb28-4672-83c9-abf2978c3dea",
+        "https://statistik.nrw/sites/default/files/municipalprofiles/l05111.pdf",
+        "https://www.kuladig.de/Objektansicht/Drucken/SWB-355565",
+        "https://bundeswahlleiterin.de/bundestagswahlen/2025/strukturdaten/bund-99/land-5/wahlkreis-106.html",
+        "https://de.wikipedia.org/wiki/D%C3%BCsseldorf",
+        "https://www.visitduesseldorf.de"
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    "muenchen": {
+      "name": "München",
+      "tagline": "Bavaria's capital at the edge of the Alps — beer gardens, big companies and the Englischer Garten.",
+      "sections": [
+        {
+          "id": "glance",
+          "title": {
+            "en": "At a glance"
+          },
+          "body": {
+            "en": ""
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "People"
+              },
+              "value": {
+                "en": "1,612,429 (end of 2025) — Germany's 3rd largest city"
+              }
+            },
+            {
+              "label": {
+                "en": "Area"
+              },
+              "value": {
+                "en": "310.7 km²"
+              }
+            },
+            {
+              "label": {
+                "en": "State"
+              },
+              "value": {
+                "en": "Capital of Bavaria"
+              }
+            },
+            {
+              "label": {
+                "en": "River"
+              },
+              "value": {
+                "en": "Isar, 13.7 km through the city"
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "en": "The name"
+          },
+          "body": {
+            "en": "From \"bei den Mönchen\" — at the monks'. That's why the city's symbol is a little monk, the Münchner Kindl."
+          }
+        },
+        {
+          "id": "history",
+          "title": {
+            "en": "History in a nutshell"
+          },
+          "body": {
+            "en": "Founded in 1158 by Henry the Lion. For centuries the seat of the Wittelsbach dukes and kings of Bavaria. The first Oktoberfest was a royal wedding party in 1810."
+          }
+        },
+        {
+          "id": "people",
+          "title": {
+            "en": "People today"
+          },
+          "body": {
+            "en": "Germany's most densely populated big city — over 5,000 people per km². About 100,000 people moved in during 2025."
+          }
+        },
+        {
+          "id": "economy",
+          "title": {
+            "en": "Economy"
+          },
+          "body": {
+            "en": "One of Germany's strongest economies: BMW, Siemens, Allianz, Munich Re, plus tech offices of Google, Apple and Microsoft. Rents are the highest in Germany."
+          }
+        },
+        {
+          "id": "study",
+          "title": {
+            "en": "Study and science"
+          },
+          "body": {
+            "en": "LMU (founded 1472) and the Technical University of Munich — both Universities of Excellence — plus many Max Planck institutes."
+          }
+        },
+        {
+          "id": "nature",
+          "title": {
+            "en": "Nature and parks"
+          },
+          "body": {
+            "en": "The Englischer Garten covers 374 hectares — larger than New York's Central Park — with surfers on the Eisbach wave. On clear days you see the Alps; lakes are an hour away."
+          }
+        },
+        {
+          "id": "districts",
+          "title": {
+            "en": "Neighbourhoods"
+          },
+          "body": {
+            "en": "25 districts. Schwabing and Maxvorstadt are student areas; Glockenbach and Haidhausen are lively; Sendling and Giesing are more down-to-earth."
+          }
+        },
+        {
+          "id": "transport",
+          "title": {
+            "en": "Getting around"
+          },
+          "body": {
+            "en": "U-Bahn, trams and buses by MVG; the S-Bahn reaches the lakes and the airport. Many people cycle all year."
+          }
+        },
+        {
+          "id": "culture",
+          "title": {
+            "en": "Culture"
+          },
+          "body": {
+            "en": "The Pinakothek museums, the Residenz palace, Nymphenburg Palace, the Deutsches Museum and the Viktualienmarkt."
+          }
+        },
+        {
+          "id": "sport",
+          "title": {
+            "en": "Sport"
+          },
+          "body": {
+            "en": "FC Bayern München plays at the Allianz Arena; TSV 1860 is the other, beloved club. Winter sports are a train ride away."
+          }
+        },
+        {
+          "id": "events",
+          "title": {
+            "en": "Through the year"
+          },
+          "body": {
+            "en": "Starkbierfest in Lent, Frühlingsfest in spring, Oktoberfest from late September, Tollwood festival in summer and winter, Christmas markets."
+          }
+        },
+        {
+          "id": "language",
+          "title": {
+            "en": "Local language"
+          },
+          "body": {
+            "en": "Bavarian: \"Servus\" (hi and bye), \"Grüß Gott\" (hello), \"a Mass\" (a litre of beer)."
+          }
+        },
+        {
+          "id": "trivia",
+          "title": {
+            "en": "Did you know?"
+          },
+          "body": {
+            "en": "The city area equals about 43,500 football pitches of the Allianz Arena."
+          }
+        }
+      ],
+      "sources": [
+        "https://www.muenchen.de/aktuell/2015-06/muenchen-einwohnerzahl-1-5-millionen.html",
+        "https://www.muenchen.de/sehenswuerdigkeiten/muenchen-in-zahlen.html",
+        "https://stadt.muenchen.de/dam/jcr%3A7192b6c9-c2ef-4325-b62e-78d12eb59974/LHM_Stat-Faltkarte_englisch_2025.pdf",
+        "https://de.wikipedia.org/wiki/M%C3%BCnchen"
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    "berlin": {
+      "name": "Berlin",
+      "tagline": "Germany's capital and biggest city — divided until 1989, now one of Europe's most international places.",
+      "sections": [
+        {
+          "id": "glance",
+          "title": {
+            "en": "At a glance"
+          },
+          "body": {
+            "en": ""
+          },
+          "facts": [
+            {
+              "label": {
+                "en": "People"
+              },
+              "value": {
+                "en": "3,700,577 (end of 2025)"
+              }
+            },
+            {
+              "label": {
+                "en": "Area"
+              },
+              "value": {
+                "en": "891 km²"
+              }
+            },
+            {
+              "label": {
+                "en": "State"
+              },
+              "value": {
+                "en": "Berlin is a city and a federal state"
+              }
+            },
+            {
+              "label": {
+                "en": "Rivers"
+              },
+              "value": {
+                "en": "Spree and Havel"
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "en": "The name"
+          },
+          "body": {
+            "en": "Probably from a Slavic word for swamp — \"berl\". The bear on the coat of arms came later, as a pun."
+          }
+        },
+        {
+          "id": "history",
+          "title": {
+            "en": "History in a nutshell"
+          },
+          "body": {
+            "en": "First documented in 1237. Capital of Prussia, then of the German Empire. After 1945 the city was divided; the Wall stood from 1961 to 9 November 1989. Since reunification Berlin is again the capital."
+          }
+        },
+        {
+          "id": "people",
+          "title": {
+            "en": "People today"
+          },
+          "body": {
+            "en": "The city grows mainly through people moving in from abroad. Over half of all households are single-person households."
+          }
+        },
+        {
+          "id": "economy",
+          "title": {
+            "en": "Economy"
+          },
+          "body": {
+            "en": "Government and administration, start-ups and tech, health (Charité), tourism, creative industries and research."
+          }
+        },
+        {
+          "id": "study",
+          "title": {
+            "en": "Study and science"
+          },
+          "body": {
+            "en": "Freie Universität, Humboldt-Universität, TU Berlin and the Charité — together the Berlin University Alliance — plus the University of the Arts."
+          }
+        },
+        {
+          "id": "nature",
+          "title": {
+            "en": "Nature and parks"
+          },
+          "body": {
+            "en": "Forests and lakes cover a large share of the city: Grunewald, Müggelsee, Wannsee. Tempelhofer Feld — a former airport — is now a huge park."
+          }
+        },
+        {
+          "id": "districts",
+          "title": {
+            "en": "Neighbourhoods"
+          },
+          "body": {
+            "en": "12 districts. Friedrichshain-Kreuzberg is the most densely populated; Neukölln and Wedding are young and mixed; Pankow (with Prenzlauer Berg) is the most populous."
+          }
+        },
+        {
+          "id": "transport",
+          "title": {
+            "en": "Getting around"
+          },
+          "body": {
+            "en": "U-Bahn, trams and buses by BVG; S-Bahn rings the centre. Zones A, B and C — the Deutschlandticket covers all of them."
+          }
+        },
+        {
+          "id": "culture",
+          "title": {
+            "en": "Culture"
+          },
+          "body": {
+            "en": "Museum Island (UNESCO), the East Side Gallery, three opera houses, the Berlinale film festival and a famous club scene."
+          }
+        },
+        {
+          "id": "sport",
+          "title": {
+            "en": "Sport"
+          },
+          "body": {
+            "en": "Football: Hertha BSC and 1. FC Union. Also Alba Berlin (basketball), the Eisbären (ice hockey) and the Berlin Marathon in September."
+          }
+        },
+        {
+          "id": "events",
+          "title": {
+            "en": "Through the year"
+          },
+          "body": {
+            "en": "Berlinale in February, Karneval der Kulturen in spring, Fête de la Musique on 21 June, the Marathon in September, Festival of Lights in October."
+          }
+        },
+        {
+          "id": "language",
+          "title": {
+            "en": "Local language"
+          },
+          "body": {
+            "en": "Berlinerisch: \"ick\" (I), \"wat\" (what), \"Schrippe\" (bread roll) — and famously direct \"Berliner Schnauze\"."
+          }
+        },
+        {
+          "id": "trivia",
+          "title": {
+            "en": "Did you know?"
+          },
+          "body": {
+            "en": "Berlin has more bridges than Venice."
+          }
+        }
+      ],
+      "sources": [
+        "https://www.statistik-berlin-brandenburg.de/094-2025",
+        "https://www.statistik-berlin-brandenburg.de/presse/2026/132-flaechenerhebung-berlin-2025",
+        "https://www.statistik-berlin-brandenburg.de/presse/2026/16-einwohnerregisterstatistik",
+        "https://de.wikipedia.org/wiki/Berlin",
+        "https://www.visitberlin.de/en"
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  }
+}

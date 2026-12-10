@@ -80,7 +80,7 @@ import {
   normalize,
   otherKey,
   toProfile,
-  toResearchPayload,
+  toSituation,
   visibleQuestions,
   type Answers,
 } from './questionnaire'
@@ -154,14 +154,16 @@ describe('questionnaire logic', () => {
     expect(eu.drives).toBeUndefined()
   })
 
-  it('research payload has the month only and no free text', () => {
-    const p = toResearchPayload({ ...base, purpose: 'other', [otherKey('purpose')]: 'secret words' })
-    expect(p.plan.arrival_month).toBe('2026-11')
+  it('situation row has no ID, the month only and no free text', () => {
+    const p = toSituation({ ...base, purpose: 'other', [otherKey('purpose')]: 'secret words' })
+    expect(p.arrival_month).toBe('2026-11')
+    expect(Object.keys(p)).not.toContain('anon_id')
     expect(JSON.stringify(p)).not.toContain('2026-11-20')
     expect(JSON.stringify(p)).not.toContain('secret words')
     expect(JSON.stringify(p)).not.toContain('2027-02-18')
     expect(JSON.stringify(p)).not.toContain('2026-11-22')
-    expect(p.plan.citizenship).toBe('other')
+    expect(p.citizenship).toBe('other')
+    expect(p.research).toEqual({})
   })
 
   it('normalises city names', () => {

@@ -131,26 +131,32 @@ export function doneFromAnswers(answers: Answers): string[] {
   return Array.isArray(a) ? a : []
 }
 
-/** Coarse, consent-only payload for the `responses` table. Never free text, never the exact date. */
-export function toResearchPayload(answers: Answers) {
+/**
+ * Coarse, unlinked row for the `situations` table: no ID, no free text, arrival as month only,
+ * never names, dates, diet or taste. Research answers (when that part is on) only with consent.
+ */
+export function toSituation(answers: Answers, withResearch = false) {
   const p = toProfile(answers)
   return {
     questionnaire_version: questionnaire.version,
-    plan: {
-      purpose: p.purpose,
-      eu: p.eu,
-      citizenship: p.citizenship ?? null,
-      status: p.status ?? null,
-      arrival_month: p.arrival.slice(0, 7),
-      state: p.state,
-      city_id: p.cityId ?? null,
-      household: p.household ?? null,
-      german_level: p.germanLevel ?? null,
-      housing: p.housing ?? null,
-      drives: p.drives ?? null,
-      done_already: doneFromAnswers(answers),
-    },
-    research: {},
+    purpose: p.purpose,
+    citizenship: p.citizenship ?? null,
+    status: p.status ?? null,
+    state: p.state,
+    city_id: p.cityId ?? null,
+    arrival_month: p.arrival.slice(0, 7),
+    household: p.household ?? null,
+    housing: p.housing ?? null,
+    german_level: p.germanLevel ?? null,
+    drives: p.drives ?? null,
+    done_already: doneFromAnswers(answers),
+    research: withResearch
+      ? Object.fromEntries(
+          questionnaire.questions
+            .filter((q) => q.part === 'research' && q.type !== 'email' && answers[q.id] !== undefined)
+            .map((q) => [q.id, answers[q.id]]),  // option ids only — typed text lives under otherKey() and is never sent
+        )
+      : {},
   }
 }
 

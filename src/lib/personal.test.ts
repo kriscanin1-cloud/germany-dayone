@@ -63,3 +63,21 @@ describe('local layer', () => {
     expect(tripsFor('muenchen', {}, nov).map((t) => t.id)).not.toContain('m-fuenfseen') // summer only
   })
 })
+
+import { cityGuide, guideCityIds } from './cities'
+describe('city guides', () => {
+  it('each pilot city has 10–15 chapters with text, facts and sources', () => {
+    expect(guideCityIds.sort()).toEqual(['berlin', 'dresden', 'duesseldorf', 'koeln', 'leipzig', 'muenchen'])
+    const cityIds = new Set(places.cities.map((c) => c.id))
+    for (const id of guideCityIds) {
+      const g = cityGuide(id)!
+      expect(cityIds.has(id)).toBe(true)
+      expect(g.sections.length).toBeGreaterThanOrEqual(10)
+      expect(g.sections.length).toBeLessThanOrEqual(15)
+      expect(g.sections[0].facts?.length).toBeGreaterThanOrEqual(3)
+      for (const s of g.sections.slice(1)) expect(s.body.en.length, `${id}/${s.id}`).toBeGreaterThan(30)
+      expect(g.sources.every((u) => u.startsWith('https://'))).toBe(true)
+    }
+    expect(cityGuide('hamburg')).toBeUndefined()
+  })
+})

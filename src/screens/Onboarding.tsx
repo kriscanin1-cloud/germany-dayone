@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { isStandalone, submitResponses, track } from '../lib/analytics'
+import { isStandalone, submitSituation, track } from '../lib/analytics'
 import { cities, states } from '../lib/content'
 import { t } from '../lib/i18n'
 import {
@@ -12,7 +12,7 @@ import {
   otherKey,
   questionnaire,
   toProfile,
-  toResearchPayload,
+  toSituation,
   visibleQuestions,
   type Answers,
   type Place,
@@ -29,6 +29,8 @@ function isoToday(offsetDays = 0): string {
   d.setDate(d.getDate() + offsetDays)
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
 }
+
+const RESEARCH_ON = questionnaire.parts.some((p) => p.id === 'research' && p.enabled)
 
 export function Onboarding() {
   const navigate = useNavigate()
@@ -76,26 +78,10 @@ export function Onboarding() {
       // replace previous "already done" picks, keep tasks ticked inside the app
       done: [...new Set([...s.done.filter((id) => !DONE_OPTION_IDS.has(id)), ...done])],
     }))
-    const days = Math.round((Date.now() - new Date(profile.arrival).getTime()) / 86_400_000)
-    // Segment fields (purpose, passport group, status, state, timing) only with research consent —
-    // that is what the Me tab promises. Without it we count the completion, nothing about the person.
-    track(
-      'onboarding_completed',
-      consent
-        ? {
-            consent: true,
-            purpose: profile.purpose,
-            eu: profile.eu,
-            citizenship: profile.citizenship ?? null,
-            status: profile.status ?? null,
-            state: profile.state,
-            city_listed: Boolean(profile.cityId),
-            days_since_arrival: days,
-            is_standalone: isStandalone(),
-          }
-        : { consent: false, is_standalone: isStandalone() },
-    )
-    if (consent && CONSENT_ID) void submitResponses(toResearchPayload(answers), CONSENT_ID)
+    // The event carries nothing about the person's situation, so it can't be joined to the
+    // anonymous situation row below (which has no ID at all).
+    track('onboarding_completed', { is_standalone: isStandalone() })
+    if (!saved.noStats) void submitSituation(toSituation(answers, consent))
     navigate('/timeline', { replace: true })
   }
 
@@ -132,7 +118,8 @@ export function Onboarding() {
           <section>
             <h1 className="font-sign text-[28px] leading-tight font-bold">{t('onb.consent.title')}</h1>
             <p className="mt-3 text-muted">{t('onb.consent.body')}</p>
-            {CONSENT_ID && (
+            <p className="mt-4 border-l-4 border-sign pl-3 text-sm">{t('onb.stats')}</p>
+            {CONSENT_ID && RESEARCH_ON && (
               <label className="mt-6 flex cursor-pointer gap-3 rounded-md border-2 border-ink p-4">
                 <input
                   type="checkbox"
@@ -143,7 +130,7 @@ export function Onboarding() {
                 <span>{questionnaire.consents[CONSENT_ID].text}</span>
               </label>
             )}
-            <p className="mt-4 text-sm text-muted">{t('onb.consent.optional')}</p>
+            {RESEARCH_ON && <p className="mt-4 text-sm text-muted">{t('onb.consent.optional')}</p>}
           </section>
         )}
       </main>

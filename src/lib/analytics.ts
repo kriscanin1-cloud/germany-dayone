@@ -32,24 +32,22 @@ export async function track(name: string, props: Props = {}): Promise<void> {
   }
 }
 
-/** Consent-only: coarse questionnaire answers → `responses` (see migrations/002). */
-export async function submitResponses(payload: {
-  questionnaire_version: string
-  plan: Record<string, unknown>
-  research: Record<string, unknown>
-}, consent: string): Promise<void> {
+/**
+ * Anonymous situation statistics → `situations` (see migrations/005).
+ * Deliberately WITHOUT anon_id: the row can't be linked to the person, their events or their phone.
+ */
+export async function submitSituation(row: Record<string, unknown>): Promise<void> {
   const c = db()
   if (!c) {
-    if (import.meta.env.DEV) console.debug('[responses]', payload)
+    if (import.meta.env.DEV) console.debug('[situation]', row)
     return
   }
   try {
-    await c.from('responses').insert({ anon_id: load().anonId, consent, ...payload })
+    await c.from('situations').insert(row)
   } catch {
-    /* never block the person on research data */
+    /* statistics must never block the person */
   }
 }
-
 export function isStandalone(): boolean {
   try {
     return (
