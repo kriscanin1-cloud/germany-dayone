@@ -1,7 +1,9 @@
 import { createHashRouter, Navigate, RouterProvider } from 'react-router-dom'
 import { Layout } from './components/Layout'
 import { load } from './lib/storage'
+import { Install } from './screens/Install'
 import { Me } from './screens/Me'
+import { About } from './screens/About'
 import { Onboarding } from './screens/Onboarding'
 import { NewMeetup } from './screens/NewMeetup'
 import { People } from './screens/People'
@@ -20,6 +22,7 @@ function Start() {
 // HashRouter-style URLs (/#/timeline) because GitHub Pages cannot serve SPA routes.
 const router = createHashRouter([
   { path: '/', element: <Start />, errorElement: <ErrorScreen /> },
+  { path: '/install', element: <Install />, errorElement: <ErrorScreen /> },
   { path: '/onboarding', element: <Onboarding />, errorElement: <ErrorScreen /> },
   {
     element: <Layout />,
@@ -31,6 +34,7 @@ const router = createHashRouter([
       { path: '/people', element: <People /> },
       { path: '/people/new', element: <NewMeetup /> },
       { path: '/me', element: <Me /> },
+      { path: '/about', element: <About /> },
       { path: '/discover/personalise', element: <Personalise /> },
     ],
   },

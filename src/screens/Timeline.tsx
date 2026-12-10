@@ -2,6 +2,7 @@ import { useMemo } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ConfirmDialog } from '../components/ConfirmDialog'
 import { CATEGORIES, suggestions, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
+import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
 import { cities, scenario, SHOW_DRAFTS } from '../lib/content'
 import { spotsFor, tripsFor, type Spot, type Trip } from '../lib/local'
@@ -13,19 +14,8 @@ import { t, type Key } from '../lib/i18n'
 import { toProfile } from '../lib/questionnaire'
 import { update, type Saved } from '../lib/storage'
 import { useDone } from '../lib/useDone'
-import type { Profile } from '../lib/types'
 
-// Until onboarding is done, the timeline previews a sample profile.
-const SAMPLE: Profile = {
-  purpose: 'study', eu: false, citizenship: 'other', status: 'national_visa',
-  arrival: isoDaysAgo(4), state: 'DE-BE', cityId: 'berlin',
-}
 
-function isoDaysAgo(n: number): string {
-  const d = new Date()
-  d.setDate(d.getDate() - n)
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-}
 
 /** Weeks 1–8 are shown one by one; anything later is listed by month. */
 const WEEKS_SHOWN = 8
@@ -35,7 +25,7 @@ export function Timeline() {
   const { saved, setSaved, ask, asking, confirm, close } = useDone()
   // profiles saved before questionnaire v3 have no citizenship: rebuild them from the saved answers
   const profile =
-    saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? SAMPLE)
+    saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())
 
   const plan = useMemo(
     () => planTasks(scenario.tasks, profile, saved.done, { showDrafts: SHOW_DRAFTS }),
@@ -73,7 +63,7 @@ export function Timeline() {
   // two views: what you must do, and what you can discover; kept in the URL so Back returns to the same view
   const [params, setParams] = useSearchParams()
   const view: 'todo' | 'discover' = params.get('view') === 'discover' ? 'discover' : 'todo'
-  const openTasks = plan.filter((p) => !p.done && p.week <= currentWeek).length
+  const openTasks = plan.filter((p) => !p.done).length
   const cat: Category = CATEGORIES.find((c) => c === params.get('cat')) ?? 'food'
 
   const persist = (change: (s: Saved) => Saved) => setSaved(update(change))
@@ -109,14 +99,6 @@ export function Timeline() {
               </Link>
             )
           })}
-      {!saved.profile && (
-        <div className="mt-3">
-          <p className="text-muted">{t('timeline.sample')}</p>
-          <Link to="/onboarding" className="mt-3 inline-block rounded-md bg-ink px-4 py-2.5 font-semibold text-paper">
-            {t('timeline.cta')}
-          </Link>
-        </div>
-      )}
 
       <div role="tablist" aria-label={t('timeline.title')} className="mt-5 grid grid-cols-2 rounded-md border-2 border-ink p-1">
         {(['todo', 'discover'] as const).map((v) => (
@@ -152,12 +134,17 @@ export function Timeline() {
         const open = tasks.filter((p) => !p.done)
         return (
           <div key={week} className="mt-8">
-            <h2 className="flex items-baseline justify-between border-b-2 border-ink pb-1.5">
-              <span className="font-sign text-2xl font-bold">{t('week.n', { n: String(week) })}</span>
-              {week === currentWeek && <span className="bg-sign px-2 py-0.5 text-sm font-semibold">{t('week.this')}</span>}
-              {isPast && open.length > 0 && <span className="text-sm font-semibold">{t('week.stillOpen')}</span>}
-              {tasks.length > 0 && open.length === 0 && <span className="text-sm font-semibold">{t('week.allDone')}</span>}
-              {week === currentWeek + 1 && <span className="text-sm text-muted">{t('week.next')}</span>}
+            <h2 className="flex items-center justify-between gap-3 border-b-2 border-ink pb-1.5">
+              <span className="flex items-center gap-2.5">
+                <span className="font-sign text-2xl font-bold">{t('week.n', { n: String(week) })}</span>
+                {week === currentWeek && <span className="rounded bg-sign px-2 py-0.5 text-sm font-semibold">{t('week.this')}</span>}
+                {week === currentWeek + 1 && <span className="text-sm text-muted">{t('week.next')}</span>}
+              </span>
+              {open.length === 0 ? (
+                <span className="text-sm font-semibold">{t('week.allDone')}</span>
+              ) : (
+                isPast && <span className="text-sm font-semibold text-alert">{t('week.stillOpen')}</span>
+              )}
             </h2>
             {tasks.length > 0 && (
               <ol>

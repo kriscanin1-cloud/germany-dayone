@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
 import { cities, states } from '../lib/content'
 import { t } from '../lib/i18n'
@@ -18,7 +19,6 @@ import { toProfile } from '../lib/questionnaire'
 import { load, update, type Saved } from '../lib/storage'
 import type { Profile } from '../lib/types'
 
-const SAMPLE: Profile = { purpose: 'study', eu: false, arrival: new Date().toISOString().slice(0, 10), state: 'DE-SN', cityId: 'leipzig' }
 const fmt = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
 
 export function placeName(p: Profile): string {
@@ -28,7 +28,7 @@ export function placeName(p: Profile): string {
 export function People() {
   const [saved, setSaved] = useState<Saved>(() => load())
   const profile =
-    saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? SAMPLE)
+    saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())
   const [filters, setFilters] = useState<Set<Filter>>(new Set())
   const [language, setLanguage] = useState<string>('')
   const place = placeName(profile)

@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { t } from '../lib/i18n'
+import { shouldOfferInstall } from '../lib/install'
 
 export function Welcome() {
   return (
@@ -17,12 +18,18 @@ export function Welcome() {
 
       <div className="safe-bottom mt-auto pt-10">
         <Link
-          to="/onboarding"
+          to={shouldOfferInstall() ? '/install' : '/onboarding'}
           className="block rounded-md bg-ink py-4 text-center text-lg font-semibold text-paper"
         >
           {t('welcome.cta')}
         </Link>
-        <p className="mt-4 text-center text-sm text-muted">{t('me.disclaimer')}</p>
+        <Link to="/timeline" className="mt-3 block rounded-md border-2 border-ink py-3.5 text-center font-semibold">
+          {t('welcome.example')}
+        </Link>
+        <p className="mt-4 text-center text-sm text-muted">
+          {t('me.disclaimer')}{' '}
+          <Link to="/about#checking" className="underline">{t('about.nav.checking')}</Link>
+        </p>
       </div>
     </div>
   )

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { applies } from '../lib/engine'
@@ -7,17 +7,14 @@ import { t } from '../lib/i18n'
 import { safeUrl } from '../lib/url'
 import { toProfile } from '../lib/questionnaire'
 import { load } from '../lib/storage'
-import type { Entitlement, EntitlementCategory, Profile } from '../lib/types'
+import type { Entitlement, EntitlementCategory } from '../lib/types'
 
-const SAMPLE: Profile = {
-  purpose: 'study', eu: false, citizenship: 'other', status: 'national_visa', arrival: '2026-11-20', state: 'DE-BE', cityId: 'berlin',
-}
 const CATEGORIES: (EntitlementCategory | 'all')[] = ['all', 'money', 'discount', 'learning', 'help']
 
 export function Entitled() {
   const saved = load()
   const profile =
-    saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? SAMPLE)
+    saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())
   const [cat, setCat] = useState<EntitlementCategory | 'all'>('all')
 
   const { mine, other } = useMemo(() => {
@@ -34,11 +31,6 @@ export function Entitled() {
     <section>
       <h1 className="font-sign text-[32px] leading-none font-bold">{t('entitled.title')}</h1>
       <p className="mt-3 text-muted">{t('entitled.intro')}</p>
-      {!saved.profile && (
-        <Link to="/onboarding" className="mt-3 inline-block rounded-md bg-ink px-4 py-2.5 font-semibold text-paper">
-          {t('timeline.cta')}
-        </Link>
-      )}
 
       <div role="tablist" aria-label={t('entitled.filter')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">
         {CATEGORIES.map((c) => (

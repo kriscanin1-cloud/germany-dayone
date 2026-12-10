@@ -198,7 +198,12 @@ export function Me() {
         )}
       </Block>
 
-      <p className="mt-10 text-sm text-muted">{t('me.disclaimer')}</p>
+      <p className="mt-10 flex flex-wrap gap-x-4 gap-y-1 text-[15px] font-semibold">
+        <Link to="/about" className="underline">{t('about.nav.about')}</Link>
+        <Link to="/about#checking" className="underline">{t('about.nav.checking')}</Link>
+        <Link to="/about#privacy" className="underline">{t('about.nav.privacy')}</Link>
+      </p>
+      <p className="mt-4 text-sm text-muted">{t('me.disclaimer')}</p>
       <p className="mt-1 text-xs text-muted">
         Installed: {installed ? 'yes' : 'no'}. Analytics: {analyticsEnabled ? 'on' : 'off'}.
       </p>

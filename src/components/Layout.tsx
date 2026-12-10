@@ -1,7 +1,8 @@
 import { useEffect } from 'react'
-import { NavLink, Outlet, useLocation } from 'react-router-dom'
+import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { SHOW_DRAFTS } from '../lib/content'
 import { t } from '../lib/i18n'
+import { load } from '../lib/storage'
 
 const tabs = [
   { to: '/timeline', label: t('nav.timeline') },
@@ -22,6 +23,14 @@ export function Layout() {
     <div className="mx-auto flex min-h-full max-w-md flex-col bg-paper">
       {SHOW_DRAFTS && (
         <p className="border-b border-ink/15 bg-sign-soft px-4 py-1.5 text-center text-sm">{t('draft.banner')}</p>
+      )}
+      {!load().profile && pathname !== '/about' && (
+        <div className="flex items-center justify-between gap-3 bg-ink px-4 py-2.5 text-paper">
+          <p className="text-sm leading-snug">{t('sample.banner')}</p>
+          <Link to="/" className="shrink-0 rounded-md bg-sign px-3 py-1.5 text-sm font-semibold text-ink">
+            {t('sample.cta')}
+          </Link>
+        </div>
       )}
       <main className="flex-1 px-5 pt-6 pb-28">
         <Outlet />
