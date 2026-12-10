@@ -2,6 +2,7 @@ import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
 import { HAS_DRAFTS, SHOW_DRAFTS } from '../lib/content'
 import { t } from '../lib/i18n'
+import { InstallBar } from './InstallBar'
 import { load } from '../lib/storage'
 
 const tabs = [
@@ -24,6 +25,7 @@ export function Layout() {
       {SHOW_DRAFTS && HAS_DRAFTS && (
         <p className="border-b border-ink/15 bg-sign-soft px-4 py-1.5 text-center text-sm">{t('draft.banner')}</p>
       )}
+      <InstallBar />
       {!load().profile && pathname !== '/about' && (
         <div className="flex items-center justify-between gap-3 bg-ink px-4 py-2.5 text-paper">
           <p className="text-sm leading-snug">{t('sample.banner')}</p>

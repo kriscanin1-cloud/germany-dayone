@@ -27,6 +27,8 @@ export interface Saved {
   me?: MeInfo
   /** Discover → Personalise. Diet/alcohol can reveal religion (GDPR Art. 9): device only, never sent */
   taste?: Taste
+  /** install screen answer: installed, later (shows a small bar) or dismissed (bar closed) */
+  install?: 'installed' | 'later' | 'dismissed'
   createdAt: string
 }
 
@@ -92,6 +94,7 @@ export function sanitize(raw: unknown): Saved | null {
       interests: strings(raw.me.interests, 30),
       passportEnd: typeof raw.me.passportEnd === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.me.passportEnd) ? raw.me.passportEnd : undefined,
     }
+  out.install = oneOf(raw.install, ['installed', 'later', 'dismissed'] as const)
   if (isObj(raw.taste))
     out.taste = {
       diet: oneOf(raw.taste.diet, ['all', 'vegetarian', 'vegan', 'halal', 'no_pork'] as const),

@@ -42,6 +42,8 @@ export function Timeline() {
   const lastWeek = Math.max(WEEKS_SHOWN, currentWeek + 1)
   const weeks = Array.from({ length: lastWeek }, (_, i) => i + 1)
 
+  // the sample plan can be explored, not ticked
+  const example = !saved.profile
   const cityName = cities.find((c) => c.id === profile.cityId)?.name
   // the person's portrait: taste survey + interests + household + what they already tried (device only)
   const portrait: Portrait = useMemo(
@@ -149,7 +151,7 @@ export function Timeline() {
             {tasks.length > 0 && (
               <ol>
                 {tasks.map((p) => (
-                  <TaskRow key={p.task.id} p={p} titles={titles} onToggle={() => ask(p.task.id, p.task.title.en)} />
+                  <TaskRow key={p.task.id} p={p} titles={titles} locked={example} onToggle={() => ask(p.task.id, p.task.title.en)} />
                 ))}
               </ol>
             )}
@@ -163,6 +165,7 @@ export function Timeline() {
           <ol>
             {later.map((p) => (
               <TaskRow
+                locked={example}
                 key={p.task.id}
                 p={p}
                 titles={titles}
@@ -267,6 +270,7 @@ export function Timeline() {
                 cityName={cityName}
                 hideAlt={saved.taste?.alcohol === 'yes'}
                 tried={tried.has(sug.activity.id)}
+                locked={example}
                 onTried={() => toggleTried(sug.activity.id)}
                 onRemove={() => remove(sug.activity.id)}
               />
@@ -316,16 +320,21 @@ function TaskRow({
   p,
   titles,
   label,
+  locked,
   onToggle,
 }: {
   p: PlannedTask
   titles: Map<string, string>
   label?: string
+  locked?: boolean
   onToggle: () => void
 }) {
   const { task, done, blockedBy } = p
   return (
     <li className="flex gap-3 border-b border-ink/15 py-3.5">
+      {locked ? (
+        <span aria-hidden className="mt-0.5 h-7 w-7 shrink-0 rounded-full border-2 border-dashed border-ink/30" />
+      ) : (
       <button
         type="button"
         role="checkbox"
@@ -338,6 +347,7 @@ function TaskRow({
       >
         {done ? '✓' : ''}
       </button>
+      )}
       <div className="min-w-0">
         {label && <p className="text-sm font-semibold">{label}</p>}
         <Link
@@ -367,9 +377,11 @@ function ActivityCard({
   cityName,
   hideAlt,
   tried,
+  locked,
   onTried,
   onRemove,
 }: {
+  locked?: boolean
   s: Suggestion
   spots: Spot[]
   cityName?: string
@@ -410,15 +422,17 @@ function ActivityCard({
           </ul>
         </details>
       )}
-      <button
-        type="button"
-        role="checkbox"
-        aria-checked={tried}
-        onClick={onTried}
-        className="mt-2.5 rounded-md border-2 border-ink px-3 py-1 text-sm font-semibold"
-      >
-        {tried ? t('fun.tried') : t('fun.try')}
-      </button>
+      {!locked && (
+        <button
+          type="button"
+          role="checkbox"
+          aria-checked={tried}
+          onClick={onTried}
+          className="mt-2.5 rounded-md border-2 border-ink px-3 py-1 text-sm font-semibold"
+        >
+          {tried ? t('fun.tried') : t('fun.try')}
+        </button>
+      )}
       <Link
         to={`/people/new?activity=${a.id}`}
         onClick={() => track('meetup_create_opened', { from: 'activity', activity: a.id })}

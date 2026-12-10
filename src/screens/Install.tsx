@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
 import { track } from '../lib/analytics'
 import { t } from '../lib/i18n'
 import { canPrompt, onInstallChange, platform, promptInstall } from '../lib/install'
+import { update } from '../lib/storage'
 
 /** Between Welcome and the questionnaire: put Day One on the home screen first. */
-export function Install() {
+export function Install({ onDone }: { onDone?: () => void } = {}) {
   const navigate = useNavigate()
   const os = platform()
   const [nativeReady, setNativeReady] = useState(canPrompt())
@@ -18,7 +19,18 @@ export function Install() {
   const install = async () => {
     const outcome = await promptInstall()
     track('install_prompt', { outcome })
-    if (outcome === 'accepted') setInstalled(true)
+    if (outcome === 'accepted') markInstalled()
+  }
+  const markInstalled = () => {
+    update((s) => ({ ...s, install: 'installed' }))
+    track('install_confirmed', { platform: os })
+    setInstalled(true)
+  }
+  const later = () => {
+    update((s) => ({ ...s, install: s.install === 'dismissed' ? 'dismissed' : 'later' }))
+    track('install_later', { platform: os })
+    if (onDone) onDone()
+    else navigate('/', { replace: true })
   }
 
   return (
@@ -38,7 +50,7 @@ export function Install() {
           <Step n={3}>{t('install.ios.3')}</Step>
         </ol>
       ) : nativeReady ? (
-        <button type="button" onClick={install} className="mt-8 w-full rounded-md bg-ink py-4 text-lg font-semibold text-paper">
+        <button type="button" onClick={install} className="mt-8 w-full rounded-md border-2 border-ink bg-sign py-4 text-lg font-semibold">
           {t('install.button')}
         </button>
       ) : (
@@ -51,20 +63,21 @@ export function Install() {
 
       <p className="mt-8 border-l-4 border-sign pl-3 text-sm">{t('install.note')}</p>
 
-      <div className="safe-bottom mt-auto pt-10">
-        <button
-          type="button"
-          onClick={() => {
-            track('install_skipped', { platform: os })
-            navigate('/onboarding')
-          }}
-          className="block w-full rounded-md border-2 border-ink py-3.5 text-center font-semibold"
-        >
-          {t('install.skip')}
-        </button>
-        <Link to="/" className="mt-4 block text-center text-sm underline">
-          {t('install.back')}
-        </Link>
+      <div className="safe-bottom mt-auto space-y-3 pt-10">
+        {installed ? (
+          <button type="button" onClick={() => (onDone ? onDone() : navigate('/', { replace: true }))} className="block w-full rounded-md border-2 border-ink py-3.5 text-center font-semibold">
+            {t('install.continueHere')}
+          </button>
+        ) : (
+          <>
+            <button type="button" onClick={markInstalled} className="block w-full rounded-md bg-ink py-4 text-center text-lg font-semibold text-paper">
+              {t('install.installed')}
+            </button>
+            <button type="button" onClick={later} className="block w-full rounded-md border-2 border-ink py-3.5 text-center font-semibold">
+              {t('install.later')}
+            </button>
+          </>
+        )}
       </div>
     </div>
   )

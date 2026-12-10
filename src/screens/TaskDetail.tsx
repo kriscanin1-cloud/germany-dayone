@@ -124,13 +124,19 @@ export function TaskDetail() {
         {t('me.disclaimer')}
       </p>
 
-      <button
-        type="button"
-        onClick={() => ask(task.id, task.title.en)}
-        className={`mt-6 w-full rounded-md py-4 text-lg font-semibold ${done ? 'border-2 border-ink' : 'bg-ink text-paper'}`}
-      >
-        {done ? t('task.isDone') : t('task.markDoneCta')}
-      </button>
+      {saved.profile ? (
+        <button
+          type="button"
+          onClick={() => ask(task.id, task.title.en)}
+          className={`mt-6 w-full rounded-md py-4 text-lg font-semibold ${done ? 'border-2 border-ink' : 'bg-ink text-paper'}`}
+        >
+          {done ? t('task.isDone') : t('task.markDoneCta')}
+        </button>
+      ) : (
+        <Link to="/" className="mt-6 block w-full rounded-md bg-ink py-4 text-center text-lg font-semibold text-paper">
+          {t('task.exampleCta')}
+        </Link>
+      )}
 
       <DoneDialog asking={asking} confirm={confirm} close={close} />
     </article>

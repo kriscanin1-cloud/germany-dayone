@@ -11,6 +11,6 @@ function isoDaysAgo(n: number): string {
 export function sampleProfile(): Profile {
   return {
     purpose: 'study', eu: false, citizenship: 'other', status: 'national_visa',
-    arrival: isoDaysAgo(10), state: 'DE-SN', cityId: 'leipzig', housing: 'flat', household: 'alone',
+    arrival: isoDaysAgo(10), state: 'DE-SN', cityId: 'leipzig', housing: 'moved_in', household: 'alone',
   } as Profile
 }

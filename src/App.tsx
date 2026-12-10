@@ -1,5 +1,7 @@
+import { useState } from 'react'
 import { createHashRouter, Navigate, RouterProvider } from 'react-router-dom'
 import { Layout } from './components/Layout'
+import { shouldOfferInstall } from './lib/install'
 import { load } from './lib/storage'
 import { Install } from './screens/Install'
 import { Me } from './screens/Me'
@@ -16,7 +18,12 @@ import { Welcome } from './screens/Welcome'
 
 /** Decided on every visit, not once at start-up: after onboarding "/" goes to the plan. */
 function Start() {
-  return load().profile ? <Navigate to="/timeline" replace /> : <Welcome />
+  const saved = load()
+  // on a phone browser, the very first screen is “put Day One on your home screen”
+  const [askInstall, setAskInstall] = useState(() => !saved.install && shouldOfferInstall())
+  if (saved.profile) return <Navigate to="/timeline" replace />
+  if (askInstall) return <Install onDone={() => setAskInstall(false)} />
+  return <Welcome />
 }
 
 // HashRouter-style URLs (/#/timeline) because GitHub Pages cannot serve SPA routes.

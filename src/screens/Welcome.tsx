@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom'
 import { t } from '../lib/i18n'
-import { shouldOfferInstall } from '../lib/install'
+import { InstallBar } from '../components/InstallBar'
 
 export function Welcome() {
   return (
-    <div className="mx-auto flex min-h-full max-w-md flex-col bg-paper px-6 pt-14 pb-8">
+    <div className="mx-auto flex min-h-full max-w-md flex-col bg-paper">
+      <InstallBar />
+      <div className="flex flex-1 flex-col px-6 pt-14 pb-8">
       {/* Hero: a town-entrance sign that says Germany, day one */}
       <div className="ortsschild" aria-hidden>
         <div className="px-5 pt-5 pb-4">
@@ -18,7 +20,7 @@ export function Welcome() {
 
       <div className="safe-bottom mt-auto pt-10">
         <Link
-          to={shouldOfferInstall() ? '/install' : '/onboarding'}
+          to="/onboarding"
           className="block rounded-md bg-ink py-4 text-center text-lg font-semibold text-paper"
         >
           {t('welcome.cta')}
@@ -30,6 +32,7 @@ export function Welcome() {
           {t('me.disclaimer')}{' '}
           <Link to="/about#checking" className="underline">{t('about.nav.checking')}</Link>
         </p>
+      </div>
       </div>
     </div>
   )

@@ -264,10 +264,8 @@
   "install.android.2": "Tap “Install app” or “Add to Home screen”.",
   "install.android.3": "Open Day One from your home screen and answer the questions there.",
   "install.button": "Install Day One",
-  "install.done": "Installed. Open Day One from your home screen to continue.",
+  "install.done": "Great — now open Day One from your home screen and start there. You can close this browser tab.",
   "install.note": "Your plan is saved on this phone. On iPhone the installed app and Safari keep separate data — so install first, then answer the questions in the app.",
-  "install.skip": "Continue in the browser",
-  "install.back": "Back",
   "install.shareIcon": "Share icon",
   "about.back": "‹ Back",
   "about.title": "About Day One",
@@ -301,7 +299,13 @@
   "privacy.pilot": "This is a pilot. A full privacy policy and legal notice (Impressum) will be published before the public launch.",
   "about.feedback": "Report a mistake or give feedback",
   "me.aboutLinks": "About Day One · How we check · Privacy",
-  "sample.banner": "Example: a student from outside the EU, 10 days in Leipzig.",
+  "sample.banner": "Example plan: a student from outside the EU, 10 days in Leipzig. Open anything — ticking off works in your own plan.",
   "sample.cta": "Get my plan",
-  "welcome.example": "See an example first"
+  "welcome.example": "See an example first",
+  "install.installed": "I've installed it",
+  "install.later": "Later",
+  "install.continueHere": "Continue here instead",
+  "installBar.text": "Put Day One on your home screen — how",
+  "installBar.close": "Close",
+  "task.exampleCta": "Get my own plan to tick things off"
 }

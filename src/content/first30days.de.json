@@ -1320,6 +1320,437 @@
         "https://www.migrationsberatung.org",
         "https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/beauftragte/integration/beratung/artikel.829420.php"
       ]
+    },
+    {
+      "id": "emergency-numbers",
+      "category": "everyday",
+      "title": {
+        "en": "Save the emergency and doctor numbers"
+      },
+      "summary": {
+        "en": "112 for ambulance and fire, 110 for police, and 116 117 when you need a doctor but it's not life-threatening — day and night."
+      },
+      "why": {
+        "en": "In a stressful moment you won't want to search. 116 117 also finds the nearest out-of-hours practice."
+      },
+      "steps": [
+        {
+          "en": "Save 112, 110 and 116 117 in your phone."
+        },
+        {
+          "en": "Install the 116117 app — it can also book appointments."
+        }
+      ],
+      "documents": [],
+      "deadline": {
+        "offsetDays": 1,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "116117: doctors on call and appointments"
+          },
+          "url": "https://www.116117.de",
+          "official": true
+        }
+      ],
+      "tips": [
+        {
+          "en": "112 and 110 work from any phone, even without credit."
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117",
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/termin-beim-facharzt-nach-4-wochen-so-vermittelt-sie-die-nummer-116-117-12494"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "family-doctor",
+      "category": "everyday",
+      "title": {
+        "en": "Find a family doctor (Hausarzt)"
+      },
+      "summary": {
+        "en": "Your Hausarzt is your first stop for illness, sick notes and referrals to specialists."
+      },
+      "why": {
+        "en": "Practices are often full; finding one before you're ill saves a lot of stress. With a referral, 116 117 must find you a specialist appointment."
+      },
+      "steps": [
+        {
+          "en": "Search for a GP near you in your health insurer's app or on 116117.de."
+        },
+        {
+          "en": "Call and ask if they take new patients (\"Nehmen Sie neue Patienten?\")"
+        },
+        {
+          "en": "Bring your health insurance card to the first visit."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Health insurance card"
+        }
+      ],
+      "deadline": {
+        "offsetDays": 21,
+        "hard": false
+      },
+      "dependsOn": [
+        "health-insurance"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "116117: find a practice"
+          },
+          "url": "https://www.116117.de",
+          "official": true
+        }
+      ],
+      "tips": [
+        {
+          "en": "116 117 can also help you find a permanent GP or paediatrician."
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/termin-beim-facharzt-nach-4-wochen-so-vermittelt-sie-die-nummer-116-117-12494",
+        "https://www.bayernportal.de/dokumente/leistung/961751912557"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "liability-insurance",
+      "category": "money",
+      "title": {
+        "en": "Get personal liability insurance (Haftpflicht)"
+      },
+      "summary": {
+        "en": "Not mandatory, but the one insurance consumer experts call essential. Very good policies start at about €48 a year."
+      },
+      "why": {
+        "en": "If you accidentally damage someone's property or injure someone — a kitchen fire in a rented flat, a cycling accident — you are liable for the full cost."
+      },
+      "steps": [
+        {
+          "en": "Compare policies; look for at least €10 million cover."
+        },
+        {
+          "en": "Choose a family policy if you live with a partner or kids."
+        },
+        {
+          "en": "Keep the policy number — landlords sometimes ask for proof."
+        }
+      ],
+      "documents": [],
+      "deadline": {
+        "offsetDays": 28,
+        "hard": false
+      },
+      "dependsOn": [
+        "bank-account"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Stiftung Warentest: liability insurance"
+          },
+          "url": "https://www.test.de/haftpflicht",
+          "official": false
+        }
+      ],
+      "tips": [
+        {
+          "en": "It is far more important than contents insurance (Hausrat)."
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.test.de/haftpflicht",
+        "https://www.test.de/analyse-haftpflicht"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "student-work-limits",
+      "category": "money",
+      "title": {
+        "en": "Know how much you may work as a student"
+      },
+      "summary": {
+        "en": "On a study permit you may work 140 full days or 280 half days a year — or as a working student up to 20 hours a week during the semester, without limit in the holidays."
+      },
+      "why": {
+        "en": "Working more than your permit allows can put your residence permit at risk."
+      },
+      "steps": [
+        {
+          "en": "Check the note on your residence permit (Zusatzblatt)."
+        },
+        {
+          "en": "Days with up to 4 hours count as half days."
+        },
+        {
+          "en": "Voluntary internships count towards the 140 days; mandatory ones don't."
+        }
+      ],
+      "documents": [],
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "study"
+        ],
+        "euCitizen": false
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Make it in Germany: study and work"
+          },
+          "url": "https://www.make-it-in-germany.com/en/study-vocational-training/studying-in-germany/work",
+          "official": true
+        }
+      ],
+      "tips": [
+        {
+          "en": "The minimum wage is €13.90 an hour in 2026 — it applies to students too."
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/studium-ausbildung/studieren-in-deutschland/arbeit",
+        "https://www.make-it-in-germany.com/de/beratung-hilfe/newsletter-nr-2-2026",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__16b.html",
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2026-2364720"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "blocked-account",
+      "category": "money",
+      "title": {
+        "en": "Start the monthly payouts from your blocked account"
+      },
+      "summary": {
+        "en": "If you financed your visa with a blocked account (Sperrkonto), it releases a fixed amount each month — €992 in 2026 — to a normal bank account."
+      },
+      "why": {
+        "en": "You can only withdraw the monthly amount, so the payouts need a German or EU account to go to."
+      },
+      "steps": [
+        {
+          "en": "Open your normal account first."
+        },
+        {
+          "en": "Give your blocked-account provider the new IBAN and verify your identity in their app."
+        },
+        {
+          "en": "Plan your budget: real student costs are often higher than €992."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Passport"
+        },
+        {
+          "en": "IBAN of your normal account"
+        }
+      ],
+      "deadline": {
+        "offsetDays": 10,
+        "hard": false
+      },
+      "dependsOn": [
+        "bank-account"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "study"
+        ],
+        "euCitizen": false
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Federal Foreign Office: blocked account"
+          },
+          "url": "https://www.auswaertiges-amt.de/en/sperrkonto/388600",
+          "official": true
+        }
+      ],
+      "tips": [
+        {
+          "en": "Blocked-account fees are charged on top of the blocked amount."
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.auswaertiges-amt.de/tn-de/sperrkonto-375488",
+        "https://www.study-abroad.org/de/blog/sperrkonto-leitfaden-internationale-studierende/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "electricity-internet",
+      "category": "everyday",
+      "title": {
+        "en": "Set up electricity and internet"
+      },
+      "summary": {
+        "en": "If no contract is set up, you're automatically supplied by the local default supplier (Grundversorgung) — which is usually expensive."
+      },
+      "why": {
+        "en": "Switching early saves money, and new internet connections can take weeks."
+      },
+      "steps": [
+        {
+          "en": "On move-in day, photograph the meter number and reading."
+        },
+        {
+          "en": "Compare electricity tariffs and sign up — you can leave the default supply with 14 days' notice."
+        },
+        {
+          "en": "Order internet early; ask the landlord which provider the building uses."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Meter number and reading"
+        },
+        {
+          "en": "IBAN"
+        }
+      ],
+      "deadline": {
+        "offsetDays": 5,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [
+        "bank-account"
+      ],
+      "appliesTo": {
+        "purposes": "all",
+        "match": {
+          "housing": [
+            "moved_in",
+            "soon"
+          ]
+        }
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Bundesnetzagentur: default supply FAQ"
+          },
+          "url": "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/faq_table.html",
+          "official": true
+        }
+      ],
+      "tips": [
+        {
+          "en": "Never give your meter ID (MaLo-ID) to door-to-door sellers or callers."
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://verwaltung.bund.de/leistungsverzeichnis/de/rechte-und-pflichten/102837948",
+        "https://www.bundesnetzagentur.de/DE/Vportal/Energie/Vertragsarten/Grundversorgung/faq_table.html",
+        "https://www.berliner-mieterverein.de/magazin/online/panorama/stromanbieterwechsel.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kita-school",
+      "category": "people",
+      "title": {
+        "en": "Register your children for Kita or school"
+      },
+      "summary": {
+        "en": "From their first birthday, children have a legal right to a place in a Kita or with a childminder. School is compulsory — register school-age children with your local school or school office right away."
+      },
+      "why": {
+        "en": "Kita waiting lists are long; registering early is the best way to get a place."
+      },
+      "steps": [
+        {
+          "en": "Register your Kita need on your city's online portal (search \"Kita-Platz\" + your city)."
+        },
+        {
+          "en": "If you only get rejections, write to the youth office (Jugendamt) — the legal right is against them."
+        },
+        {
+          "en": "For school-age children, contact the school office (Schulamt) or nearest school."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Child's birth certificate"
+        },
+        {
+          "en": "Registration certificate"
+        },
+        {
+          "en": "Vaccination record (measles)"
+        }
+      ],
+      "deadline": {
+        "offsetDays": 14,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [
+        "anmeldung"
+      ],
+      "appliesTo": {
+        "purposes": "all",
+        "match": {
+          "household": [
+            "children"
+          ]
+        }
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Federal law: right to childcare (§ 24 SGB VIII)"
+          },
+          "url": "https://www.gesetze-im-internet.de/sgb_8/__24.html",
+          "official": true
+        }
+      ],
+      "tips": [
+        {
+          "en": "Ask the Kita about the fee — many states charge little or nothing."
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.gesetze-im-internet.de/sgb_8/__24.html",
+        "https://www.bildungsserver.de/rechtsanspruch-auf-kindertagesbetreuung-1850-de.html",
+        "https://www.kita.de/wissen/rechtsanspruch-auf-einen-kita-platz/"
+      ],
+      "status": "verified"
     }
   ],
   "entitlements": [
@@ -2557,6 +2988,320 @@
         "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
         "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe"
       ]
+    },
+    {
+      "id": "minimum-wage",
+      "category": "help",
+      "title": {
+        "en": "Your minimum wage and rights at work"
+      },
+      "valueHint": {
+        "en": "€13.90 an hour in 2026, €14.60 from January 2027"
+      },
+      "who": {
+        "en": "All employees aged 18 and over — also part-time, mini-jobs and students."
+      },
+      "conditions": [
+        {
+          "en": "Mini-jobs: up to €603 a month in 2026."
+        },
+        {
+          "en": "Underpaid? The federal minimum wage hotline takes complaints: 030 60 28 00 28."
+        }
+      ],
+      "howTo": {
+        "en": "Check your hourly pay on your payslip; ask your union or Faire Integration if it's too low."
+      },
+      "appliesTo": {
+        "purposes": [
+          "work",
+          "chancenkarte",
+          "study"
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Federal Government: minimum wage FAQ"
+          },
+          "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/mindestlohn-faq-1688186",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-2026-2364720",
+        "https://www.bundesregierung.de/breg-de/service/fragen-und-antworten/mindestlohn-faq-1688186"
+      ],
+      "status": "verified",
+      "law": "MiLoG"
+    },
+    {
+      "id": "unemployment-benefit",
+      "category": "money",
+      "title": {
+        "en": "Unemployment benefit (Arbeitslosengeld I)"
+      },
+      "valueHint": {
+        "en": "Usually 60% of your previous net pay (67% with children)"
+      },
+      "who": {
+        "en": "People who paid into unemployment insurance for at least 12 months in the last 30 months."
+      },
+      "conditions": [
+        {
+          "en": "12 months of contributions give 6 months of benefit; 24 months give 12."
+        },
+        {
+          "en": "If your job ends, register as job-seeking at least 3 months before — or within 3 days of hearing about it."
+        },
+        {
+          "en": "Check with counselling first how it affects your residence permit."
+        }
+      ],
+      "howTo": {
+        "en": "Register online at the Federal Employment Agency (arbeitsagentur.de)."
+      },
+      "appliesTo": {
+        "purposes": [
+          "work",
+          "chancenkarte",
+          "family",
+          "other"
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Federal Employment Agency: unemployment benefit"
+          },
+          "url": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.arbeitsagentur.de/en/node/6070",
+        "https://www.arbeitsagentur.de/datei/merkblatt-fuer-arbeitslose_ba015368.pdf",
+        "https://finanztip.de/bezugsdauer-arbeitslosengeld/"
+      ],
+      "status": "verified",
+      "law": "§ 142 SGB III"
+    },
+    {
+      "id": "beratungshilfe",
+      "category": "help",
+      "title": {
+        "en": "Legal advice for €15 (Beratungshilfe)"
+      },
+      "valueHint": {
+        "en": "A lawyer of your choice for €15 — the state pays the rest"
+      },
+      "who": {
+        "en": "People with a low income and little savings."
+      },
+      "conditions": [
+        {
+          "en": "Covers advice outside court in almost any area of law — rent, work, benefits, residence."
+        },
+        {
+          "en": "The lawyer may waive the €15."
+        }
+      ],
+      "howTo": {
+        "en": "Apply at the local court (Amtsgericht) where you are registered and bring proof of income; you get a voucher (Beratungshilfeschein)."
+      },
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Federal law: Beratungshilfe"
+          },
+          "url": "https://www.gesetze-im-internet.de/berathig/",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.gesetze-im-internet.de/berhfv/anlage_1.html",
+        "https://service.berlin.de/dienstleistung/326037/"
+      ],
+      "status": "verified",
+      "law": "BerHG"
+    },
+    {
+      "id": "law-clinic",
+      "category": "help",
+      "title": {
+        "en": "Free legal advice from law students (Law Clinics)"
+      },
+      "valueHint": {
+        "en": "Free advice on asylum and residence law"
+      },
+      "who": {
+        "en": "Refugees and other migrants — especially on asylum and residence questions."
+      },
+      "conditions": [
+        {
+          "en": "Run by trained law students at many universities, often with supervising lawyers."
+        },
+        {
+          "en": "Many have weekly open office hours."
+        }
+      ],
+      "howTo": {
+        "en": "Search for \"Refugee Law Clinic\" + your city (e.g. Dresden, Hamburg, Cologne)."
+      },
+      "appliesTo": {
+        "purposes": "all",
+        "euCitizen": false
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Refugee Law Clinic Dresden (example)"
+          },
+          "url": "https://tu-dresden.de/gsw/zis/kooperation/refugee-law-clinic-dresden/copy2_of_index",
+          "official": false
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.jura.uni-hamburg.de/studium/lehrprojekte/law-clinics/refugee-law-clinic/faq.html",
+        "https://www.wolterskluwer.com/de-de/news/interview-jonathan-thiele-refugee-law-clinics"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tafel",
+      "category": "help",
+      "title": {
+        "en": "Food banks (Tafel)"
+      },
+      "valueHint": {
+        "en": "Groceries for a small contribution, often €1–3"
+      },
+      "who": {
+        "en": "People with a low income who can show proof, e.g. a Bürgergeld, housing benefit or BAföG decision."
+      },
+      "conditions": [
+        {
+          "en": "Each Tafel sets its own income limit and sign-up process."
+        },
+        {
+          "en": "About a third of Tafeln have waiting lists."
+        }
+      ],
+      "howTo": {
+        "en": "Find your local Tafel on tafel.de, bring your ID and proof of income, and get a Tafel card."
+      },
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Tafel Deutschland: find a Tafel"
+          },
+          "url": "https://www.tafel.de",
+          "official": false
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.gegen-hartz.de/?p=236018",
+        "https://web.de/magazine/ratgeber/finanzen-verbraucher/tafel-anmelden-38941506"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "vhs-lernportal",
+      "category": "learning",
+      "title": {
+        "en": "Free online German course (vhs-Lernportal)"
+      },
+      "valueHint": {
+        "en": "Free A1–B2 courses, instructions in 19 languages"
+      },
+      "who": {
+        "en": "Everyone, whatever your status."
+      },
+      "conditions": [
+        {
+          "en": "Funded by the federal government; also used in official integration courses."
+        },
+        {
+          "en": "Online tutors, videos and a vocabulary trainer; works on a phone."
+        }
+      ],
+      "howTo": {
+        "en": "Register for free on vhs-lernportal.de and pick your level."
+      },
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "vhs-Lernportal"
+          },
+          "url": "https://www.vhs-lernportal.de",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.bamf.de/EN/Themen/MigrationAufenthalt/ZuwandererDrittstaaten/Migrathek/Vorintegration/vorintegration-node.html",
+        "https://beruf.vhs-lernportal.de/wws/bin/4007242-4008322-1-infoblatt_a1-b1.pdf"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "doctor-appointments",
+      "category": "help",
+      "title": {
+        "en": "Doctor appointments via 116 117"
+      },
+      "valueHint": {
+        "en": "Free help to get a GP or specialist appointment"
+      },
+      "who": {
+        "en": "Everyone with statutory health insurance; the out-of-hours service is for everyone."
+      },
+      "conditions": [
+        {
+          "en": "With a referral, the appointment service must find you a specialist appointment."
+        },
+        {
+          "en": "At night and on weekends, 116 117 sends you to the nearest on-call practice."
+        },
+        {
+          "en": "Life-threatening emergency: call 112."
+        }
+      ],
+      "howTo": {
+        "en": "Call 116 117, use 116117.de or the 116117 app."
+      },
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [
+        {
+          "label": {
+            "en": "116117"
+          },
+          "url": "https://www.116117.de",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "sources": [
+        "https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117",
+        "https://www.bayernportal.de/dokumente/leistung/961751912557"
+      ],
+      "status": "verified"
     }
   ],
   "milestones": [
