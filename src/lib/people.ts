@@ -1,3 +1,4 @@
+import { cities, states } from './content'
 // People tab: meetups people propose in their city, and how well they match you.
 // Fake door for now: examples + your own meetups and RSVPs stay on this device.
 import { addDays } from './engine'
@@ -90,4 +91,9 @@ export function filterMeetups(list: Meetup[], p: Profile, filters: Set<Filter>, 
 
 export function isUpcoming(m: Meetup, now: Date = new Date()): boolean {
   return new Date(m.startsAt) >= addDays(now, -1)
+}
+
+/** City name if listed, else the state, else a neutral fallback. */
+export function placeName(p: Profile): string {
+  return cities.find((c) => c.id === p.cityId)?.name ?? states.find((s) => s.code === p.state)?.name ?? 'your area'
 }

@@ -2,9 +2,9 @@ import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
-import { cities, states } from '../lib/content'
 import { t } from '../lib/i18n'
 import {
+  placeName,
   AUDIENCES,
   commonGround,
   exampleMeetups,
@@ -21,9 +21,6 @@ import type { Profile } from '../lib/types'
 
 const fmt = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
 
-export function placeName(p: Profile): string {
-  return cities.find((c) => c.id === p.cityId)?.name ?? states.find((s) => s.code === p.state)?.name ?? 'your area'
-}
 
 export function People() {
   const [saved, setSaved] = useState<Saved>(() => load())

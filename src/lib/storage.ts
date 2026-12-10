@@ -52,7 +52,7 @@ let memory: Saved | null = null
 const oneOf = <V extends string>(v: unknown, allowed: readonly V[]): V | undefined =>
   typeof v === 'string' && (allowed as readonly string[]).includes(v) ? (v as V) : undefined
 
-function newId(): string {
+export function newId(): string {
   try {
     return crypto.randomUUID()
   } catch {
@@ -74,6 +74,19 @@ const strings = (v: unknown, max = 500): string[] | undefined =>
  * localStorage is input like any other: it can be edited, corrupted or from an older version.
  * Keep only fields of the expected type, so a bad value can't crash a screen.
  */
+/** Answers are option ids, dates, short free text, string lists or a place — anything else is dropped. */
+function cleanAnswers(raw: Record<string, unknown>): Saved['answers'] {
+  const out: NonNullable<Saved['answers']> = {}
+  for (const [k, v] of Object.entries(raw).slice(0, 100)) {
+    if (k.length > 64) continue
+    if (typeof v === 'string') out[k] = v.slice(0, 500)
+    else if (Array.isArray(v)) out[k] = v.filter((x): x is string => typeof x === 'string').slice(0, 30).map((x) => x.slice(0, 64))
+    else if (isObj(v) && typeof v.state === 'string' && /^DE-[A-Z]{2}$/.test(v.state))
+      out[k] = { state: v.state as never, ...(typeof v.cityId === 'string' ? { cityId: v.cityId.slice(0, 64) } : {}) }
+  }
+  return out
+}
+
 export function sanitize(raw: unknown): Saved | null {
   if (!isObj(raw) || typeof raw.anonId !== 'string' || !UUID.test(raw.anonId)) return null
   const out: Saved = {
@@ -83,7 +96,7 @@ export function sanitize(raw: unknown): Saved | null {
   }
   if (isObj(raw.profile) && typeof raw.profile.arrival === 'string' && typeof raw.profile.state === 'string' && typeof raw.profile.purpose === 'string')
     out.profile = raw.profile as unknown as Saved['profile']
-  if (isObj(raw.answers)) out.answers = raw.answers as Saved['answers']
+  if (isObj(raw.answers)) out.answers = cleanAnswers(raw.answers)
   if (typeof raw.consent === 'string') out.consent = raw.consent
   out.removed = strings(raw.removed)
   out.tried = strings(raw.tried)

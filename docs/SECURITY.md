@@ -22,3 +22,20 @@ Reviewed 26 Nov 2026. App: static PWA on GitHub Pages, data on the device, optio
 - Rate limits and moderation tooling before meetups go live; women-only cannot be verified technically.
 - Privacy policy and Impressum pages before public launch; DPIA-light because residence status is processed.
 - Pin GitHub Actions to commit SHAs.
+
+## Review 2026-12-10
+
+Checked: OWASP Top 10 (2021/2025), data protection, dependencies, CI, React best practice.
+
+Fixed
+- **A06 Vulnerable components:** `npm audit` showed 1 critical (cross-spawn, build tooling) and 4 moderate (glob/minimatch via vite-plugin-pwa → workbox-build). Updated; `glob` pinned to ^15 via `overrides`. Now 0 vulnerabilities in all dependencies.
+- **A08 Integrity / supply chain:** new `ci.yml` checks every pull request (incl. Dependabot) with audit, lint, tests and build before it can be merged. CI actions updated to current majors. Lint warnings now fail the build.
+- **A04 Insecure design — clickjacking:** GitHub Pages can't send `frame-ancestors`; the app now refuses to render inside a frame (tries to break out first).
+- **A03/A04 Untrusted local data:** saved questionnaire answers are now validated (types, lengths, state codes) like every other stored field, so a tampered or old localStorage can't crash screens.
+- **Privacy:** situations are stored without any ID (migration 005); usage events carry no situation fields; the meetup "women only" setting is no longer sent with an event.
+- **React:** one stable `today` per screen (no impure `Date` during render), memoised profile, helper moved out of a component file.
+
+Still open (need a host with real response headers — see BACKLOG, domain/hosting)
+- HSTS, `frame-ancestors`, `X-Content-Type-Options`, `Permissions-Policy` as HTTP headers (Cloudflare Pages `_headers`).
+- Pin GitHub Actions to commit SHAs.
+- Impressum and full privacy policy before public launch.

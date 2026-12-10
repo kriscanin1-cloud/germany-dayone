@@ -1,4 +1,4 @@
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ConfirmDialog } from '../components/ConfirmDialog'
 import { CATEGORIES, suggestions, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
@@ -25,8 +25,12 @@ const fmtHoliday = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'nu
 export function Timeline() {
   const { saved, setSaved, ask, asking, confirm, close } = useDone()
   // profiles saved before questionnaire v3 have no citizenship: rebuild them from the saved answers
-  const profile =
-    saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())
+  const profile = useMemo(
+    () => (saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())),
+    [saved.profile, saved.answers],
+  )
+  // one “today” per visit, so the plan doesn't shift while the screen is open
+  const [today] = useState(() => new Date())
 
   const plan = useMemo(
     () => planTasks(scenario.tasks, profile, saved.done, { showDrafts: SHOW_DRAFTS }),
@@ -38,7 +42,7 @@ export function Timeline() {
   )
   const titles = useMemo(() => new Map(scenario.tasks.map((x) => [x.id, x.title.en])), [])
 
-  const currentDay = Math.max(1, daysBetween(parseDate(profile.arrival), new Date()) + 1)
+  const currentDay = Math.max(1, daysBetween(parseDate(profile.arrival), today) + 1)
   const currentWeek = Math.ceil(currentDay / 7)
   const lastWeek = Math.max(WEEKS_SHOWN, currentWeek + 1)
   const weeks = Array.from({ length: lastWeek }, (_, i) => i + 1)
@@ -52,12 +56,12 @@ export function Timeline() {
     [saved.taste, saved.me?.interests, profile.household, saved.tried],
   )
   const fun = useMemo(
-    () => suggestions(profile, saved.anonId, saved.removed, new Date(), portrait, cityName),
-    [profile, saved.anonId, saved.removed, portrait, cityName],
+    () => suggestions(profile, saved.anonId, saved.removed, today, portrait, cityName),
+    [profile, saved.anonId, saved.removed, today, portrait, cityName],
   )
-  const dayTrips = useMemo(() => tripsFor(profile.cityId, portrait, new Date(), SHOW_DRAFTS).slice(0, 3), [profile.cityId, portrait])
+  const dayTrips = useMemo(() => tripsFor(profile.cityId, portrait, today, SHOW_DRAFTS).slice(0, 3), [profile.cityId, portrait, today])
   const personalised = Boolean(saved.taste && Object.values(saved.taste).some(Boolean))
-  const hols = useMemo(() => upcomingHolidays(profile).slice(0, 4), [profile])
+  const hols = useMemo(() => upcomingHolidays(profile, today).slice(0, 4), [profile, today])
 
   const later = plan.filter((p) => p.week > lastWeek)
   const doneCount = plan.filter((p) => p.done).length

@@ -4,8 +4,8 @@ import { activities, type Category } from '../lib/activities'
 import { track } from '../lib/analytics'
 import { t } from '../lib/i18n'
 import { AUDIENCES, LANGUAGES, MEETUP_TYPES, type Audience, type Meetup, type MeetupType } from '../lib/people'
-import { load, update } from '../lib/storage'
-import { placeName } from './People'
+import { load, newId, update } from '../lib/storage'
+import { placeName } from '../lib/people'
 
 const TYPE_FOR: Record<Category, MeetupType> = { food: 'food', routines: 'other', fun: 'other', outdoors: 'walk', traditions: 'holiday' }
 
@@ -39,7 +39,7 @@ export function NewMeetup() {
 
   const submit = () => {
     const m: Meetup = {
-      id: `mine-${Date.now()}`,
+      id: `mine-${newId()}`,
       type,
       title: title.trim(),
       startsAt: `${date}T${time}`,
@@ -59,7 +59,6 @@ export function NewMeetup() {
       type,
       audience: m.audience.join(','),
       max_people: maxPeople,
-      women_only: womenOnly,
       from_activity: activity?.id ?? null,
       city_listed: Boolean(saved.profile?.cityId),
     })

@@ -19,6 +19,7 @@ export function Me() {
   const navigate = useNavigate()
   const [saved, setSaved] = useState<Saved>(() => load())
   const [deletedId, setDeletedId] = useState<string | null>(null)
+  const [today] = useState(() => new Date())
   const [confirmDelete, setConfirmDelete] = useState(false)
   const installed = isStandalone()
   const me = saved.me ?? {}
@@ -45,7 +46,7 @@ export function Me() {
     )
   }
 
-  const week = profile ? Math.max(1, Math.ceil((daysBetween(parseDate(profile.arrival), new Date()) + 1) / 7)) : null
+  const week = profile ? Math.max(1, Math.ceil((daysBetween(parseDate(profile.arrival), today) + 1) / 7)) : null
   const taskIds = new Set(scenario.tasks.map((x) => x.id))
   const doneCount = saved.done.filter((id) => taskIds.has(id)).length
   const place = profile && (cities.find((c) => c.id === profile.cityId)?.name ?? states.find((s) => s.code === profile.state)?.name)

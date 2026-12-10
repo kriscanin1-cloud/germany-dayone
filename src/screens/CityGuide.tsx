@@ -52,14 +52,16 @@ export function CityGuide() {
 
           <p className="mt-6 text-sm text-muted">
             {t('city.checked', { date: fmtChecked(guide.lastVerified) })}{' '}
-            {guide.sources.map((u, i) => {
+            {guide.sources.flatMap((u, i) => {
               const href = safeUrl(u)
-              return href ? (
+              if (!href) return []
+              return [
+                i > 0 ? ', ' : '',
                 <a key={u} href={href} target="_blank" rel="noopener noreferrer" className="underline">
                   {i + 1}
-                </a>
-              ) : null
-            }).reduce<React.ReactNode[]>((acc, el) => (el ? [...acc, acc.length ? ', ' : '', el] : acc), [])}
+                </a>,
+              ]
+            })}
           </p>
         </>
       )}
