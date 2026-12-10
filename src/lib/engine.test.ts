@@ -58,9 +58,11 @@ describe('applies', () => {
 
 describe('planTasks', () => {
   it('hides drafts unless asked', () => {
-    const published = planTasks(s.tasks, student, [], { today })
+    // all content is verified now, so mark one task as draft for this test
+    const tasks = s.tasks.map((x) => (x.id === 'sim-card' ? { ...x, status: 'draft' as const } : x))
+    const published = planTasks(tasks, student, [], { today })
     expect(published.every((p) => p.task.status === 'verified')).toBe(true)
-    expect(planTasks(s.tasks, student, [], { today, showDrafts: true }).length).toBeGreaterThan(published.length)
+    expect(planTasks(tasks, student, [], { today, showDrafts: true }).length).toBeGreaterThan(published.length)
   })
 
   it('puts dependencies before dependants', () => {

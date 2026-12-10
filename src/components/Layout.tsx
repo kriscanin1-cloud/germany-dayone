@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
-import { SHOW_DRAFTS } from '../lib/content'
+import { HAS_DRAFTS, SHOW_DRAFTS } from '../lib/content'
 import { t } from '../lib/i18n'
 import { load } from '../lib/storage'
 
@@ -21,7 +21,7 @@ export function Layout() {
   const active = (to: string) => pathname.startsWith(to) || (to === '/timeline' && pathname.startsWith('/task/'))
   return (
     <div className="mx-auto flex min-h-full max-w-md flex-col bg-paper">
-      {SHOW_DRAFTS && (
+      {SHOW_DRAFTS && HAS_DRAFTS && (
         <p className="border-b border-ink/15 bg-sign-soft px-4 py-1.5 text-center text-sm">{t('draft.banner')}</p>
       )}
       {!load().profile && pathname !== '/about' && (

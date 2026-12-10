@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { sampleProfile } from '../lib/sample'
+import { fmtChecked } from '../lib/dates'
 import { track } from '../lib/analytics'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { applies } from '../lib/engine'
@@ -117,7 +118,7 @@ function Card({ e }: { e: Entitlement }) {
             </ul>
           )}
           <p className="mt-3 text-xs text-muted">
-            {e.status === 'verified' ? t('task.checked', { date: e.lastVerified }) : t('task.draftNote')}
+            {e.status === 'verified' ? t('task.checked', { date: fmtChecked(e.lastVerified) }) : t('task.draftNote')}
           </p>
         </div>
       </details>

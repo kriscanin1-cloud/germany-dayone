@@ -16,14 +16,17 @@
         "en": "Make sure you have health insurance"
       },
       "summary": {
-        "en": "Health insurance is mandatory in Germany. You usually need proof of it for your residence permit, your job or your university enrolment."
+        "en": "Health insurance is mandatory in Germany. You need proof of it for your visa or residence permit, your university enrolment and your job."
       },
       "why": {
         "en": "Without proof of insurance other steps (enrolment, employment, residence permit) can be blocked."
       },
       "steps": [
         {
-          "en": "Check whether you need public or private insurance for your situation."
+          "en": "Find out whether you will be in statutory (public) insurance — most employees and most students under 30 are."
+        },
+        {
+          "en": "If not, you need private insurance that covers at least the whole length of your visa."
         },
         {
           "en": "Choose a provider and apply; keep the membership confirmation (PDF)."
@@ -56,12 +59,25 @@
           "label": {
             "en": "Make it in Germany: health insurance"
           },
-          "url": "https://www.make-it-in-germany.com",
+          "url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance",
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "tips": [
+        {
+          "en": "Statutory insurance usually doesn't start the day you arrive. Travel or incoming insurance covers you until it does."
+        },
+        {
+          "en": "Once you choose private insurance, switching back to statutory insurance is hard."
+        }
+      ],
+      "sources": [
+        "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance",
+        "https://www.auswaertiges-amt.de/en/2804434-2804434",
+        "https://www.daad.de/en/studying-in-germany/living-in-germany/health-insurance/"
+      ]
     },
     {
       "id": "sim-card",
@@ -109,8 +125,8 @@
         "purposes": "all"
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft",
+      "lastVerified": "2026-12-10",
+      "status": "verified",
       "choices": {
         "title": {
           "en": "Three good ways to start"
@@ -132,7 +148,7 @@
                 "en": "Top up with vouchers in cash at the checkout"
               },
               {
-                "en": "Cheap: about €9 for 25 GB per 4 weeks"
+                "en": "Cheap: €8.99 for 25 GB per 4 weeks (Kombi-Paket S)"
               }
             ],
             "cons": [
@@ -166,7 +182,7 @@
                 "en": "No shops and no phone hotline — app and chat only"
               },
               {
-                "en": "Fewer options for calling abroad"
+                "en": "Calls to foreign numbers are not included"
               }
             ],
             "url": "https://www.fraenk.de"
@@ -178,13 +194,13 @@
             },
             "pros": [
               {
-                "en": "App and support in English"
+                "en": "Known for cheap calls abroad, with international minute bundles"
               },
               {
-                "en": "Cheap international calls and bundles"
+                "en": "Top up by credit card, PayPal or voucher in the MyLebara app"
               },
               {
-                "en": "Pay by international card or top up in cash"
+                "en": "eSIM available"
               }
             ],
             "cons": [
@@ -192,14 +208,14 @@
                 "en": "O2 coverage, as with Aldi Talk"
               },
               {
-                "en": "Data per euro is lower than the discount brands"
+                "en": "If you need a lot of data, other O2 brands are cheaper"
               }
             ],
             "url": "https://www.lebara.de"
           }
         ],
         "note": {
-          "en": "Prices as checked in November 2026. Networks: Telekom, Vodafone and O2 run their own; most cheap brands use one of them."
+          "en": "Prices checked in December 2026. Networks: Telekom, Vodafone and O2 run their own; most cheap brands use one of them."
         }
       },
       "tips": [
@@ -209,6 +225,15 @@
         {
           "en": "Put your German number into the bank and Anmeldung forms — offices often call or text."
         }
+      ],
+      "sources": [
+        "https://www.mobiflip.de/aldi-talk-reduziert-starter-set-mit-10-euro-guthaben/",
+        "https://www.simdealz.de/?p=4819733",
+        "https://www.mobiflip.de/shortnews/fraenk-mobilfunk-neuerungen-fuer-bestandskunden/amp/",
+        "https://www.appgefahren.de/fraenk-rufnummer-kann-jetzt-auch-auf-esim-mitgenommen-werden-317838.html",
+        "https://www.simdealz.de/lebara-erfahrungen/",
+        "https://apps.apple.com/de/app/mylebara/id1122491914",
+        "https://www.teltarif.de/a/lebara/"
       ]
     },
     {
@@ -434,8 +459,8 @@
         "purposes": "all"
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft",
+      "lastVerified": "2026-12-10",
+      "status": "verified",
       "choices": {
         "title": {
           "en": "Online or branch bank?"
@@ -448,13 +473,13 @@
             },
             "pros": [
               {
-                "en": "Opens in about 10 minutes by video call with your passport"
+                "en": "Opens in minutes by video call with your passport"
               },
               {
-                "en": "Often no Anmeldung needed — check for your nationality in the app"
+                "en": "N26 asks for a German address, not an Anmeldung"
               },
               {
-                "en": "Free basic account"
+                "en": "Free Standard account with a German IBAN"
               }
             ],
             "cons": [
@@ -465,7 +490,7 @@
                 "en": "Paying in cash is awkward"
               },
               {
-                "en": "Needs a phone number to sign up"
+                "en": "Not every passport is accepted — the app tells you"
               }
             ],
             "url": "https://n26.com/en-de"
@@ -473,25 +498,25 @@
           {
             "name": "bunq",
             "tag": {
-              "en": "Online bank · accepts more passport types"
+              "en": "Online bank · German IBAN if you live in Germany"
             },
             "pros": [
               {
-                "en": "Accepts more passports than most online banks"
+                "en": "bunq Free: no monthly fee"
               },
               {
-                "en": "No Anmeldung needed"
+                "en": "Sign-up in about 5 minutes in the app"
               },
               {
-                "en": "English app"
+                "en": "App in English"
               }
             ],
             "cons": [
               {
-                "en": "Monthly fee — no free plan for a full account"
+                "en": "Free plan: virtual card only, and cash withdrawals cost €2.99"
               },
               {
-                "en": "Dutch bank: some forms may ask for a German IBAN (they must accept any EU IBAN)"
+                "en": "A physical card needs a paid plan (Core from €3.99 a month)"
               }
             ],
             "url": "https://www.bunq.com"
@@ -527,7 +552,7 @@
           }
         ],
         "note": {
-          "en": "Checked in November 2026. Rules for opening without an Anmeldung differ by nationality — the bank's app tells you."
+          "en": "Checked in December 2026. Which passports and addresses are accepted differs by bank — the app tells you before you start."
         }
       },
       "tips": [
@@ -537,6 +562,14 @@
         {
           "en": "Employers and landlords must accept any EU IBAN for transfers and direct debits — a German one is not required by law."
         }
+      ],
+      "sources": [
+        "https://n26.com/de-de/blog/anmeldung",
+        "https://support.n26.com/de-de/konto-und-personliche-informationen/eroffnung-meines-kontos/wie-eroffne-ich-mein-n26-konto",
+        "https://help.bunq.com/d/48095-easy-savings",
+        "https://www.neuebanken.de/bunq/",
+        "https://www.gesetze-im-internet.de/zkg/__31.html",
+        "https://eur-lex.europa.eu/eli/reg/2012/260/oj"
       ]
     },
     {
@@ -546,17 +579,17 @@
         "en": "Sort out public transport"
       },
       "summary": {
-        "en": "Check if your university includes a semester ticket; otherwise compare monthly passes."
+        "en": "Students: your semester fee usually includes the Deutschland semester ticket. Everyone else: the Deutschlandticket costs €63 a month (€66.80 from January 2027)."
       },
       "why": {
         "en": "Saves money from week one."
       },
       "steps": [
         {
-          "en": "Students: check your semester ticket first."
+          "en": "Students: activate your semester ticket in the university app or portal."
         },
         {
-          "en": "Others: compare a nationwide subscription with local monthly passes."
+          "en": "Others: compare the Deutschlandticket with a local monthly pass — ask your employer about a job ticket."
         }
       ],
       "documents": [],
@@ -568,9 +601,20 @@
       "appliesTo": {
         "purposes": "all"
       },
-      "links": [],
-      "lastVerified": "",
-      "status": "draft"
+      "links": [
+        {
+          "label": {
+            "en": "Federal Government: Deutschlandticket FAQ"
+          },
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/deutschlandticket-2134074",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/deutschlandticket-2134074"
+      ]
     },
     {
       "id": "university-enrolment",
@@ -622,8 +666,12 @@
         ]
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.daad.de/en/studying-in-germany/living-in-germany/health-insurance/",
+        "https://gesund.bund.de/en/krankenversicherung-studierende"
+      ]
     },
     {
       "id": "employer-documents",
@@ -635,7 +683,7 @@
         "en": "Your employer needs your tax ID, social security number, health insurance and bank details to pay you correctly."
       },
       "why": {
-        "en": "Missing data can mean a higher emergency tax rate until it is fixed."
+        "en": "Without your tax ID your employer has to use the highest tax class (VI) until the data arrives."
       },
       "steps": [
         {
@@ -674,8 +722,12 @@
         ]
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.gesetze-im-internet.de/estg/__39c.html",
+        "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Sozialversicherungsausweis/Sozialversicherungsausweis.html"
+      ]
     },
     {
       "id": "tax-id",
@@ -742,7 +794,7 @@
         "en": "Register for the broadcasting fee"
       },
       "summary": {
-        "en": "Each home pays one broadcasting fee (Rundfunkbeitrag), €18.36 a month, however many people live there."
+        "en": "Each home pays one broadcasting fee (Rundfunkbeitrag) — €18.36 a month in 2026 — however many people live there."
       },
       "why": {
         "en": "Unregistered households get letters and back-payments later. If a flatmate already pays, you may not need to."
@@ -777,8 +829,17 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "tips": [
+        {
+          "en": "A rise to €18.64 from 2027 has been recommended but not decided yet."
+        }
+      ],
+      "sources": [
+        "https://www.vzhh.de/themen/rundfunkbeitrag/studieren-rundfunkbeitrag-zahlen",
+        "https://www.zdfheute.de/politik/deutschland/rundfunkbeitrag-kef-empfehlung-anhebung-ard-zdf-100.html"
+      ]
     },
     {
       "id": "meet-people",
@@ -807,8 +868,11 @@
         "purposes": "all"
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://kriscanin1-cloud.github.io/germany-dayone/#/people"
+      ]
     },
     {
       "id": "find-housing",
@@ -848,8 +912,12 @@
         }
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bmg/__19.html",
+        "https://www.gesetze-im-internet.de/bmg/__17.html"
+      ]
     },
     {
       "id": "residence-permit-visa-free",
@@ -939,7 +1007,7 @@
         "en": "Check what your tourist stay allows"
       },
       "summary": {
-        "en": "A tourist (Schengen) visa or visa-free short stay usually can't be turned into a residence permit inside Germany. Get advice before it runs out."
+        "en": "A Schengen (tourist) visa or a visa-free short stay usually can't be turned into a residence permit inside Germany — you'd normally apply from abroad. Get advice before your stay runs out."
       },
       "why": {
         "en": "Applying on a tourist visa doesn't extend your stay. Overstaying can block future visas."
@@ -972,12 +1040,22 @@
           "label": {
             "en": "Migration counselling (MBE)"
           },
-          "url": "https://www.bamf.de",
+          "url": "https://www.migrationsberatung.org",
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "tips": [
+        {
+          "en": "Citizens of Australia, Canada, Israel, Japan, New Zealand, South Korea, the UK and the US may apply for a residence permit inside Germany (§ 41 AufenthV)."
+        }
+      ],
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthv/__39.html",
+        "https://www.gesetze-im-internet.de/aufenthv/__41.html",
+        "https://www.migrationsrecht.net/kommentar-aufenthaltsverordnung-aufenthv-aufenthv/kommentierung-nationales-visum-aufenthaltserlaubnis.html"
+      ]
     },
     {
       "id": "social-security-number",
@@ -986,17 +1064,20 @@
         "en": "Get your social security number"
       },
       "summary": {
-        "en": "Employers need your social security number (Sozialversicherungsnummer) to pay you. It comes by post from the pension insurance once you have statutory health insurance."
+        "en": "Employers need your social security number (Versicherungsnummer). When you start your first job, your employer's registration with your health insurer triggers it, and the pension insurance sends it to you by post — free of charge."
       },
       "why": {
         "en": "Without it, your first payroll can be delayed."
       },
       "steps": [
         {
-          "en": "Ask your health insurer if it hasn't arrived after a few weeks."
+          "en": "Give your employer your health insurance details so they can register you."
         },
         {
-          "en": "Give it to your employer."
+          "en": "If the letter hasn't come after a few weeks, ask your health insurer or Deutsche Rentenversicherung — it's free."
+        },
+        {
+          "en": "Never pay a website to get it."
         }
       ],
       "documents": [],
@@ -1032,8 +1113,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2025/250709-versicherungsnummernachweis",
+        "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99114018012000"
+      ]
     },
     {
       "id": "chancenkarte-job-switch",
@@ -1042,7 +1127,7 @@
         "en": "Before a full-time job: switch your permit first"
       },
       "summary": {
-        "en": "With the Opportunity Card you may work up to 20 hours a week and do trial work. For a qualified full-time job you need a new residence permit — approved before you start."
+        "en": "With the Opportunity Card you may work up to 20 hours a week and do trial work of up to two weeks per employer. For a full-time job you need a new residence permit — applied for and approved before you start."
       },
       "why": {
         "en": "Starting the job before approval is not allowed."
@@ -1088,14 +1173,19 @@
       "links": [
         {
           "label": {
-            "en": "Make it in Germany: Opportunity Card"
+            "en": "Make it in Germany: employing Opportunity Card holders"
           },
-          "url": "https://www.make-it-in-germany.com",
+          "url": "https://www.make-it-in-germany.com/de/unternehmen/einreise/beschaeftigung-chancenkarte-inhabern",
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/unternehmen/einreise/beschaeftigung-chancenkarte-inhabern",
+        "https://service.berlin.de/dienstleistung/354301/",
+        "https://www.ihk.de/nordschwarzwald/welcome-center/fachkraefteeinwanderungsgesetz/chancenkarte-das-wichtigste-fuer-arbeitgeber-6708210"
+      ]
     },
     {
       "id": "driving-licence",
@@ -1224,8 +1314,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.migrationsberatung.org",
+        "https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/beauftragte/integration/beratung/artikel.829420.php"
+      ]
     }
   ],
   "entitlements": [
@@ -1287,7 +1381,7 @@
         "en": "Child supplement (Kinderzuschlag)"
       },
       "valueHint": {
-        "en": "Up to €297 a month per child, on top of Kindergeld"
+        "en": "Up to €297 a month per child (2026), on top of Kindergeld"
       },
       "who": {
         "en": "Working families with a low income who get Kindergeld."
@@ -1324,8 +1418,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/kinderzuschlag-zum-kindergeld-wann-besteht-ein-anspruch-90968",
+        "https://www.bundestag.de/resource/blob/1170600/WD-8-021-26.pdf"
+      ]
     },
     {
       "id": "elterngeld",
@@ -1439,8 +1537,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.gesetze-im-internet.de/estg/__46.html",
+        "https://www.elster.de"
+      ]
     },
     {
       "id": "bafoeg",
@@ -1600,14 +1702,14 @@
         "en": "Semester ticket"
       },
       "valueHint": {
-        "en": "Deutschlandticket at a student price, paid with your semester fee"
+        "en": "60% of the Deutschlandticket price — about €38 a month, paid with your semester fee"
       },
       "who": {
         "en": "Students at most universities."
       },
       "conditions": [
         {
-          "en": "The price is set per university and included in the semester contribution."
+          "en": "Your university and its student union must have joined; then every enrolled student pays it."
         },
         {
           "en": "Some universities still have a regional ticket instead."
@@ -1624,14 +1726,19 @@
       "links": [
         {
           "label": {
-            "en": "Federal Government: FAQ"
+            "en": "Federal Government: Deutschlandticket FAQ"
           },
-          "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/deutschlandticket-2134074",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/deutschlandticket-2134074",
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/deutschlandticket-2134074",
+        "https://www.studierendenwerke.de/beitrag/presse-statement-preis-des-deutschland-semestertickets-fuer-studierende-vom-preis-deutschlandticket-entkoppeln",
+        "https://www.monsterdealz.de/magazin/deutschlandticket-studenten"
+      ]
     },
     {
       "id": "student-discounts",
@@ -1673,8 +1780,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://studierendenwerke.de/themen/finanzierungsmoeglichkeiten/verguenstigungen"
+      ]
     },
     {
       "id": "broadcasting-exemption",
@@ -1686,11 +1796,17 @@
         "en": "Save €18.36 a month"
       },
       "who": {
-        "en": "People who get BAföG, Bürgergeld or certain other benefits — not students in general."
+        "en": "Students on BAföG who don't live with their parents, and people on Bürgergeld or certain other benefits — not students in general."
       },
       "conditions": [
         {
           "en": "You need the benefit decision letter as proof."
+        },
+        {
+          "en": "You can apply up to three years back."
+        },
+        {
+          "en": "It covers only you (and a spouse), not your flatmates."
         }
       ],
       "howTo": {
@@ -1708,8 +1824,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://studierendenwerke.de/themen/finanzierungsmoeglichkeiten/verguenstigungen",
+        "https://www.verbraucherzentrale.de/rundfunkbeitrag-fuer-studenten"
+      ]
     },
     {
       "id": "integration-course",
@@ -1855,8 +1975,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.anerkennung-in-deutschland.de"
+      ]
     },
     {
       "id": "scholarships",
@@ -1865,7 +1988,7 @@
         "en": "Scholarships"
       },
       "valueHint": {
-        "en": "From €300 a month (Deutschlandstipendium) to full grants"
+        "en": "€300 a month (Deutschlandstipendium) up to full grants"
       },
       "who": {
         "en": "Students, including international students."
@@ -1898,8 +2021,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www2.daad.de/deutschland/stipendium/datenbank/de/21148-stipendiendatenbank/?detail=10000207",
+        "https://www.daad.de/en/studying-in-germany/scholarships/"
+      ]
     },
     {
       "id": "university-language",
@@ -1927,8 +2054,11 @@
         ]
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.daad.de/en/studying-in-germany/"
+      ]
     },
     {
       "id": "vhs",
@@ -1962,8 +2092,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.volkshochschule.de"
+      ]
     },
     {
       "id": "migration-counselling",
@@ -1996,12 +2129,17 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft",
+      "lastVerified": "2026-12-10",
+      "status": "verified",
       "category": "help",
       "who": {
         "en": "Everyone who moved to Germany: MBE from 27, JMD for 12–27."
-      }
+      },
+      "sources": [
+        "https://www.caritas.de/glossare/migrationsberatung-fuer-erwachsene-zuwan",
+        "https://www.der-paritaetische.de/alle-meldungen/die/",
+        "https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/beauftragte/integration/beratung/artikel.829420.php"
+      ]
     },
     {
       "id": "faire-integration",
@@ -2068,7 +2206,7 @@
         "en": "Free, in many EU languages"
       },
       "who": {
-        "en": "Workers from EU countries."
+        "en": "Workers from other EU countries, especially Central and Eastern Europe."
       },
       "conditions": [
         {
@@ -2091,8 +2229,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.faire-mobilitaet.de"
+      ]
     },
     {
       "id": "work-hotline",
@@ -2101,14 +2242,17 @@
         "en": "Official hotline “Working and living in Germany”"
       },
       "valueHint": {
-        "en": "Free answers on visas, work and recognition"
+        "en": "Free advice on visas, work, recognition and learning German: +49 30 1815-1111"
       },
       "who": {
         "en": "Skilled workers, job seekers and students."
       },
       "conditions": [
         {
-          "en": "Run by the federal government; English and German."
+          "en": "Run by BAMF and the Federal Employment Agency; in English and German."
+        },
+        {
+          "en": "Monday–Thursday 9:00–16:00, Friday 9:00–12:00."
         }
       ],
       "howTo": {
@@ -2124,14 +2268,18 @@
       "links": [
         {
           "label": {
-            "en": "Make it in Germany: contact"
+            "en": "Make it in Germany: hotline"
           },
-          "url": "https://www.make-it-in-germany.com/en/service/contact",
+          "url": "https://www.make-it-in-germany.com/en/advice-support/hotline",
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.make-it-in-germany.com/en/advice-support/hotline",
+        "https://www.make-it-in-germany.com/de/beratung-hilfe/hotline"
+      ]
     },
     {
       "id": "studierendenwerk",
@@ -2167,8 +2315,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.studierendenwerke.de"
+      ]
     },
     {
       "id": "international-office",
@@ -2196,8 +2347,11 @@
         ]
       },
       "links": [],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.daad.de/en/studying-in-germany/"
+      ]
     },
     {
       "id": "trade-union",
@@ -2238,8 +2392,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.dgb.de"
+      ]
     },
     {
       "id": "mieterverein",
@@ -2259,7 +2416,7 @@
         }
       ],
       "howTo": {
-        "en": "Join your local Mieterverein — membership is usually under €10 a month."
+        "en": "Join your local Mieterverein — often around €6–12 a month, with a reduced rate for students and low incomes. Many have a minimum membership period."
       },
       "appliesTo": {
         "purposes": "all"
@@ -2273,8 +2430,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.berliner-mieterverein.de/?p=95044",
+        "https://www.mieterbund.de"
+      ]
     },
     {
       "id": "verbraucherzentrale",
@@ -2308,8 +2469,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.verbraucherzentrale.de"
+      ]
     },
     {
       "id": "refugee-council",
@@ -2346,8 +2510,11 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.proasyl.de"
+      ]
     },
     {
       "id": "crisis-line",
@@ -2356,7 +2523,7 @@
         "en": "When you feel low: Telefonseelsorge"
       },
       "valueHint": {
-        "en": "Free, anonymous, 24/7: 0800 111 0 111 or 0800 111 0 222"
+        "en": "Free, anonymous, 24/7: 0800 111 0 111, 0800 111 0 222 or 116 123"
       },
       "who": {
         "en": "Everyone, whatever your status."
@@ -2384,8 +2551,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/hilfs-und-krisentelefone-1873618",
+        "https://gesund.bund.de/wege-im-gesundheitswesen/dfsfd/default-acb501b0d0f8632093873bb2dabc0c1b/soforthilfe"
+      ]
     }
   ],
   "milestones": [
@@ -2496,7 +2667,7 @@
         "en": "Usually after 5 years"
       },
       "summary": {
-        "en": "A settlement permit usually needs about five years of residence, B1 German and pension contributions. Some groups qualify sooner."
+        "en": "A settlement permit usually needs five years with a residence permit, B1 German and 60 months of pension contributions. Some groups, like Blue Card holders, qualify sooner."
       },
       "appliesTo": {
         "purposes": "all",
@@ -2521,8 +2692,12 @@
           "official": true
         }
       ],
-      "lastVerified": "",
-      "status": "draft"
+      "lastVerified": "2026-12-10",
+      "status": "verified",
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthg/__9.html",
+        "https://www.gesetze-im-internet.de/aufenthg/__18c.html"
+      ]
     },
     {
       "id": "eu-permanent-right",

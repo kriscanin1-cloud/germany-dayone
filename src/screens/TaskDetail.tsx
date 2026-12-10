@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import { fmtChecked } from '../lib/dates'
 import { track } from '../lib/analytics'
 import { scenario } from '../lib/content'
 import { dueDate, daysBetween, parseDate } from '../lib/engine'
@@ -119,7 +120,7 @@ export function TaskDetail() {
       )}
 
       <p className="mt-6 text-sm text-muted">
-        {task.status === 'verified' ? t('task.checked', { date: task.lastVerified }) : t('task.draftNote')}{' '}
+        {task.status === 'verified' ? t('task.checked', { date: fmtChecked(task.lastVerified) }) : t('task.draftNote')}{' '}
         {t('me.disclaimer')}
       </p>
 

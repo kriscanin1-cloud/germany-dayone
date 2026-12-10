@@ -15,3 +15,10 @@ export function humanDays(days: number): string {
   const unit = a >= 60 ? `${Math.round(a / 30)} months` : a >= 14 ? `${Math.round(a / 7)} weeks` : `${a} day${a === 1 ? '' : 's'}`
   return days < 0 ? `${unit} ago` : `in ${unit}`
 }
+
+/** '2026-12-10' → '10 Dec 2026' (for “checked on …” notes) */
+export function fmtChecked(iso: string): string {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso)
+  if (!m) return iso
+  return new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(+m[1], +m[2] - 1, +m[3]))
+}
