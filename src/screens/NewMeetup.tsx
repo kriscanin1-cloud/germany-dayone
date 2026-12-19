@@ -90,7 +90,7 @@ export function NewMeetup() {
         <input value={title} onChange={(e) => setTitle(e.target.value)} maxLength={80} placeholder={t('meetup.namePh')} className={input} />
       </label>
 
-      <div className="grid grid-cols-2 gap-3">
+      <div className="grid grid-cols-1 gap-3 min-[360px]:grid-cols-2">
         <label className={label}>
           {t('meetup.date')}
           <input type="date" value={date} onChange={(e) => setDate(e.target.value)} className={input} />
