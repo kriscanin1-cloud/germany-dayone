@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { FeedbackCard } from '../components/FeedbackCard'
 import { analyticsEnabled, isStandalone, track } from '../lib/analytics'
 import { cities, scenario, states } from '../lib/content'
 import { countdown, humanDays, type Urgency } from '../lib/dates'
@@ -158,6 +159,13 @@ export function Me() {
         </p>
         {!installed && <p className="mt-4 border-l-4 border-sign pl-3 text-sm">{t('install.ios')}</p>}
       </Block>
+
+      {/* feedback, always available here; the card on Next steps asks only once */}
+      {saved.profile && (
+        <Block title={t('me.feedback')} note={t('me.feedbackNote')}>
+          <FeedbackCard onSent={() => setSaved(update((s) => ({ ...s, feedback: 'sent' })))} />
+        </Block>
+      )}
 
       {/* your data */}
       <Block title={t('me.data')}>

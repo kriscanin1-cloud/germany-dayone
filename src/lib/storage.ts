@@ -33,6 +33,8 @@ export interface Saved {
   phoneBarClosed?: boolean
   /** opted out of the anonymous situation statistics (default: included) */
   noStats?: boolean
+  /** feedback card on Next steps: sent, or closed with “Not now” — it is not shown again */
+  feedback?: 'sent' | 'dismissed'
   createdAt: string
 }
 
@@ -114,6 +116,7 @@ export function sanitize(raw: unknown): Saved | null {
   if (raw.phoneBarClosed === true) out.phoneBarClosed = true
   if (raw.noStats === true) out.noStats = true
   out.install = oneOf(raw.install, ['installed', 'later', 'dismissed'] as const)
+  out.feedback = oneOf(raw.feedback, ['sent', 'dismissed'] as const)
   if (isObj(raw.taste))
     out.taste = {
       diet: oneOf(raw.taste.diet, ['all', 'vegetarian', 'vegan', 'halal', 'no_pork'] as const),

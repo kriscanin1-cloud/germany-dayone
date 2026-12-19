@@ -53,6 +53,8 @@ export function About() {
         <p>{t('privacy.events')}</p>
         <p className="font-semibold">{t('privacy.research.h')}</p>
         <p>{t('privacy.research')}</p>
+        <p className="font-semibold">{t('privacy.feedback.h')}</p>
+        <p>{t('privacy.feedback')}</p>
         <p className="font-semibold">{t('privacy.never.h')}</p>
         <p>{t('privacy.never')}</p>
         <p className="font-semibold">{t('privacy.rights.h')}</p>

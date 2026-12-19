@@ -39,3 +39,10 @@ Still open (need a host with real response headers — see BACKLOG, domain/hosti
 - HSTS, `frame-ancestors`, `X-Content-Type-Options`, `Permissions-Policy` as HTTP headers (Cloudflare Pages `_headers`).
 - Pin GitHub Actions to commit SHAs.
 - Impressum and full privacy policy before public launch.
+
+## Changes 2026-12-19
+
+- **Feedback** (migration 006): the app sends rating and text without `anon_id`; the exact `created_at` is replaced by `created_on` (day only), like `situations`. Anon may insert `rating` and `message` only; empty rows and ratings outside 1–5 are rejected. Tested on a local Postgres 16 with an `anon` role: insert works, select and setting id/time are denied.
+- **`screen_viewed` event:** route name only (no task ids), plus whether the person is in example mode.
+- The privacy text in About now covers feedback.
+- **Real headers ready for Cloudflare Pages:** `DEPLOY_TARGET=cloudflare` builds from `/` and writes `dist/_headers` from the same CSP (plus `frame-ancestors 'none'`, X-Frame-Options, HSTS, nosniff, Permissions-Policy, COOP). Closes the header residual risks once the site runs there.

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ConfirmDialog } from '../components/ConfirmDialog'
+import { FeedbackCard } from '../components/FeedbackCard'
 import { CATEGORIES, suggestions, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
 import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
@@ -12,6 +13,7 @@ import { safeUrl } from '../lib/url'
 import { countdown, humanDays } from '../lib/dates'
 import { daysBetween, parseDate, planMilestones, planTasks, type PlannedTask } from '../lib/engine'
 import { t, type Key } from '../lib/i18n'
+import { shouldAskFeedback } from '../lib/feedback'
 import { toProfile } from '../lib/questionnaire'
 import { update, type Saved } from '../lib/storage'
 import { useDone } from '../lib/useDone'
@@ -31,6 +33,8 @@ export function Timeline() {
   )
   // one “today” per visit, so the plan doesn't shift while the screen is open
   const [today] = useState(() => new Date())
+  // decided once per visit, so the card stays (with its “thank you”) after it is sent
+  const [askFeedback, setAskFeedback] = useState(() => shouldAskFeedback(saved, today))
 
   const plan = useMemo(
     () => planTasks(scenario.tasks, profile, saved.done, { showDrafts: SHOW_DRAFTS }),
@@ -184,6 +188,19 @@ export function Timeline() {
 
       {plan.length === 0 && (
         <p className="mt-8 border-l-4 border-sign pl-3 text-muted">{t('timeline.empty')}</p>
+      )}
+
+      {askFeedback && (
+        <div className="mt-10">
+          <FeedbackCard
+            onSent={() => setSaved(update((s) => ({ ...s, feedback: 'sent' })))}
+            onLater={() => {
+              track('feedback_later')
+              setSaved(update((s) => ({ ...s, feedback: 'dismissed' })))
+              setAskFeedback(false)
+            }}
+          />
+        </div>
       )}
 
       {milestones.length > 0 && (

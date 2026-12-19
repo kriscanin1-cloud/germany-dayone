@@ -1,6 +1,10 @@
 # Day One Germany — MVP architecture (PWA)
 
-Working title. Goal of this version: an installable web app with a personal **"First 30 days in Germany"** timeline, ready for user tests and the Circle U. application (deadline 5 Dec 2026).
+> **Historical document (Nov 2026).** It describes the original MVP plan: 5–6 questions, a 30-day timeline, AI fake doors and files such as `profile.ts` and `supabase.ts` that no longer exist.
+> For the current app see `README.md`, `docs/QUESTIONNAIRE.md` (12 questions, data flow) and `docs/SECURITY.md`.
+> Still useful: the XYZ hypothesis below, the content model and the location model.
+
+Goal of the original version: an installable web app with a personal timeline for newcomers, ready for user tests and the Circle U. application (deadline 5 Dec 2026).
 
 The MVP must answer one question (XYZ hypothesis):
 
