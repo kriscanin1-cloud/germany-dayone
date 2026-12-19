@@ -28,6 +28,16 @@ Run lint, tests and build before every push. CI runs the same checks.
   - `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`: turn on anonymous analytics and feedback. Only the public anon key; never the service-role key.
   - `VITE_SHOW_DRAFTS`: show content that is still marked draft (default `true`).
 
+### Moving to Cloudflare Pages (own domain)
+
+The same code builds for both hosts. GitHub Pages stays the default.
+
+1. Cloudflare → Workers & Pages → Create → Pages → connect this repository.
+2. Build command `npm ci && npm run build`, output folder `dist`, Node 22.
+3. Environment variables: `DEPLOY_TARGET=cloudflare` (served from `/`, writes `dist/_headers` with CSP incl. `frame-ancestors`, HSTS, nosniff, Permissions-Policy), plus the three `VITE_*` variables above.
+4. Add the custom domain in the Pages project.
+5. Before testers start: change the old `github.io` link in `first30days.de.json` (task with the People link), and decide what happens to the GitHub Pages site. Plans saved there stay on that address.
+
 ## Structure
 
 ```

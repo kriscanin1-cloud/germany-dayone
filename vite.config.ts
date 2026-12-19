@@ -4,8 +4,10 @@ import tailwindcss from '@tailwindcss/vite'
 import { defineConfig } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
-// The site is served from https://<user>.github.io/germany-dayone/
-const BASE = '/germany-dayone/'
+// Where the site is served from. Default: GitHub Pages, https://<user>.github.io/germany-dayone/
+// Cloudflare Pages (own domain): build with DEPLOY_TARGET=cloudflare → served from / with real headers.
+const CLOUDFLARE = process.env.DEPLOY_TARGET === 'cloudflare'
+const BASE = CLOUDFLARE ? '/' : '/germany-dayone/'
 
 /**
  * Security headers as meta tags (GitHub Pages cannot set response headers). Build only:
@@ -26,6 +28,28 @@ const CSP = [
   "form-action 'none'",
 ].join('; ')
 
+/**
+ * Real response headers for Cloudflare Pages (`dist/_headers`), from the same CSP as the meta tag.
+ * Adds what a meta tag can't do: frame-ancestors, HSTS, nosniff, Permissions-Policy.
+ */
+const HEADERS = `/*
+  Content-Security-Policy: ${CSP}; frame-ancestors 'none'
+  X-Frame-Options: DENY
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+`
+
+const cloudflareHeaders = {
+  name: 'cloudflare-headers',
+  apply: 'build' as const,
+  generateBundle(this: { emitFile: (f: { type: 'asset'; fileName: string; source: string }) => void }) {
+    if (CLOUDFLARE) this.emitFile({ type: 'asset', fileName: '_headers', source: HEADERS })
+  },
+}
+
 const securityMeta = {
   name: 'security-meta',
   apply: 'build' as const,
@@ -39,6 +63,7 @@ export default defineConfig({
   base: BASE,
   plugins: [
     securityMeta,
+    cloudflareHeaders,
     react(),
     tailwindcss(),
     VitePWA({
