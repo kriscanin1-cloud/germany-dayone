@@ -1,7 +1,7 @@
 # Questionnaire and data flow
 
 Source of truth: `src/content/questionnaire.json` (version `2026-11-v3`).
-Database: `supabase/migrations/` (run 001, then 002).
+Database: `supabase/migrations/` (run in order; see README).
 Research behind v3: the "Steps by status" table (20 steps × 8 statuses, with sources).
 
 ## What is asked now
@@ -32,26 +32,34 @@ Only the **Your plan** part is enabled (~1–2 minutes). Answers are picked, the
 - Long-term **milestones** (job-search permit, settlement permits, EU permanent right, citizenship) appear under *Further ahead*.
 - Asylum/protection: still to add — point to free counselling.
 
-## Three data streams
+## Data streams
 
 ```
 Device (localStorage)
-  all answers, exact arrival date, free-text "something else", done tasks
+  all answers, exact dates, free text, done tasks, taste, name
   ──► builds the plan, never leaves the phone
 
-Supabase  events     (anonymous usage)
-  onboarding_completed {purpose, eu, state, city_listed}, task_done, …
-  ──► funnel and the 7-day activation metric
+Supabase  events      (anonymous usage, random anon_id)            001, 004
+  onboarding_step, onboarding_completed, screen_viewed {screen}, task_done, …
+  never situation fields, names, email or free text
+  ──► funnel, activation, week-2 return, use per part
 
-Supabase  responses  (only if the person ticked the consent box)
-  plan: purpose, eu, status, arrival month, state, city, household, German level, already done
-  ──► insights and segmentation
+Supabase  situations  (anonymous statistics, NO id, day only)       005
+  purpose, citizenship group, status, state, listed city, arrival month,
+  household, housing, German level, drives, already done
+  ──► who our newcomers are; publish only groups with ≥ 10 rows
+  switch off: Me → anonymous statistics
+
+Supabase  feedback    (only when the person sends it, NO id, day only)   006
+  rating 1–5, optional text (≤ 500 characters)
+
+Supabase  responses   (consented research part, currently disabled)  002
 ```
 
 Rules:
-- Never sent to the server: exact arrival date, names, nationality, free text.
+- Never sent to the server: exact dates, names, nationality, taste answers, free text from the questionnaire.
+- Rows without an ID can't be joined to events, and can't be found and deleted on request; the app says so.
 - Each question and option has a stable id. A changed meaning means a new id and a new questionnaire version; old rows keep their version.
-- Each submit inserts a new `responses` row; the `responses_latest` view gives one row per person.
 
 ## What consented data can be used for
 
