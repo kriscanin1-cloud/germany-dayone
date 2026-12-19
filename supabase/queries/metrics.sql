@@ -67,3 +67,54 @@ from public.events where name = 'app_error' group by 1 order by times desc;
 select date_trunc('day', created_at)::date as day, count(distinct anon_id) as active_users, count(*) as events
 from public.events where created_at > now() - interval '30 days'
 group by 1 order by 1;
+
+-- ── User testing (added Dec 2026) ─────────────────────────────────────────
+
+-- 13. The three first metrics: finish the questions, tick a task, come back in week 2
+with started as (
+  select distinct anon_id from public.events
+  where name = 'onboarding_started' and coalesce(props->>'editing', 'false') <> 'true'
+),
+completed as (select distinct anon_id from public.events where name = 'onboarding_completed'),
+ticked as (select distinct anon_id from public.events where name = 'task_done')
+select
+  (select count(*) from started)                                                      as started,
+  (select count(*) from completed)                                                    as completed,
+  round(100.0 * (select count(*) from completed) / nullif((select count(*) from started), 0), 1) as completed_pct,
+  (select count(*) from ticked t join completed c using (anon_id))                    as ticked_a_task,
+  round(100.0 * (select count(*) from ticked t join completed c using (anon_id))
+        / nullif((select count(*) from completed), 0), 1)                             as ticked_pct,
+  (select week2_return_pct from public.metric_week2_return)                           as week2_return_pct;
+
+-- 14. Which of the four parts people use (of those who finished onboarding)
+--     screen_viewed exists since Dec 2026; earlier users only count through actions.
+with onboarded as (select distinct anon_id from public.events where name = 'onboarding_completed'),
+parts as (
+  select anon_id,
+    case
+      when (name = 'screen_viewed' and props->>'screen' in ('timeline', 'task')) or name in ('task_opened', 'task_done') then '1 next steps'
+      when (name = 'screen_viewed' and props->>'screen' = 'entitled') or name = 'entitlement_opened' then '2 entitled'
+      when (name = 'next_steps_view' and props->>'view' = 'discover') or name in ('discover_category', 'taste_opened', 'city_guide_opened')
+        or (name = 'screen_viewed' and props->>'screen' like 'discover%') then '3 discover'
+      when (name = 'screen_viewed' and props->>'screen' like 'people%') or name like 'meetup%' or name = 'people_filter' then '4 people'
+    end as part
+  from public.events
+  where not (name = 'screen_viewed' and props->>'example' = 'true')
+)
+select part, count(distinct p.anon_id) as users,
+       round(100.0 * count(distinct p.anon_id) / nullif((select count(*) from onboarded), 0), 1) as pct_of_onboarded
+from parts p join onboarded o using (anon_id)
+where part is not null group by part order by part;
+
+-- 15. In-app feedback (no IDs, day only — needs migration 006)
+select rating, count(*) as answers from public.feedback group by 1 order by 1;
+
+select created_on, rating, message from public.feedback
+where message is not null order by created_on desc, id desc limit 50;
+
+-- 16. Installed to the home screen, and the feedback card closed with "Not now"
+select
+  count(distinct anon_id) filter (where name = 'app_opened' and props->>'is_standalone' = 'true') as opened_installed,
+  count(distinct anon_id) filter (where name = 'app_opened')                                      as opened_any,
+  count(distinct anon_id) filter (where name = 'feedback_later')                                   as feedback_not_now
+from public.events;

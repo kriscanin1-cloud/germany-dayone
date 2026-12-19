@@ -48,6 +48,25 @@ export async function submitSituation(row: Record<string, unknown>): Promise<voi
     /* statistics must never block the person */
   }
 }
+
+/**
+ * In-app feedback → `feedback` (see migrations/006). No anon_id and no event:
+ * the message can't be linked to the person's usage. Returns false if it could not be sent.
+ */
+export async function sendFeedback(row: { rating: number | null; message: string | null }): Promise<boolean> {
+  const c = db()
+  if (!c) {
+    if (import.meta.env.DEV) console.debug('[feedback]', row)
+    return true
+  }
+  try {
+    const { error } = await c.from('feedback').insert(row)
+    return !error
+  } catch {
+    return false
+  }
+}
+
 export function isStandalone(): boolean {
   try {
     return (

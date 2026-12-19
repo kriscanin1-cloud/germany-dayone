@@ -27,8 +27,10 @@ describe('sanitize — newer fields', () => {
     const s = sanitize({
       anonId: id, done: [],
       taste: { diet: 'vegan', alcohol: 'maybe', pace: 42 },
-      install: 'hacked', phoneBarClosed: 'yes', noStats: true,
+      install: 'hacked', phoneBarClosed: 'yes', noStats: true, feedback: 'spam',
     })!
+    expect(s.feedback).toBeUndefined()
+    expect(sanitize({ anonId: id, done: [], feedback: 'dismissed' })!.feedback).toBe('dismissed')
     expect(s.taste).toEqual({ diet: 'vegan', alcohol: undefined, company: undefined, pace: undefined, budget: undefined })
     expect(s.install).toBeUndefined()
     expect(s.phoneBarClosed).toBeUndefined()

@@ -5,6 +5,8 @@ import { t } from '../lib/i18n'
 import { PhoneBar } from './PhoneBar'
 import { InstallBar } from './InstallBar'
 import { load } from '../lib/storage'
+import { track } from '../lib/analytics'
+import { screenOf } from '../lib/screen'
 
 const tabs = [
   { to: '/timeline', label: t('nav.timeline') },
@@ -18,6 +20,11 @@ export function Layout() {
   // a new screen starts at the top
   useEffect(() => {
     window.scrollTo({ top: 0 })
+  }, [pathname])
+  // which parts people open: one event per screen change, route name only (no ids), example mode flagged
+  useEffect(() => {
+    const screen = screenOf(pathname)
+    if (screen) void track('screen_viewed', { screen, example: !load().profile })
   }, [pathname])
   // task pages belong to the Timeline tab
   const active = (to: string) => pathname.startsWith(to) || (to === '/timeline' && pathname.startsWith('/task/'))
