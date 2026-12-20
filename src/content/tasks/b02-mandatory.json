@@ -1,0 +1,415 @@
+{
+  "tasks": [
+    {
+      "id": "eu-right-of-residence",
+      "category": "status",
+      "title": {
+        "en": "Know your rights as an EU citizen"
+      },
+      "summary": {
+        "en": "As a citizen of the EU, the EEA or Switzerland you need no residence permit or visa. You register your address like everyone else, and that is it."
+      },
+      "why": {
+        "en": "Some offices, landlords or employers still ask for a residence permit. Knowing the rule saves time."
+      },
+      "steps": [
+        {
+          "en": "Register your address within two weeks of moving in (Anmeldung)."
+        },
+        {
+          "en": "Keep your passport or national ID card with you for offices, banks and the employer."
+        },
+        {
+          "en": "If someone asks for a residence permit, explain that EU citizens have free movement and do not get one."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Family members from outside the EU follow other rules and should check with the foreigners’ office."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If you are treated unfairly because of your EU nationality, the EU equal treatment office (EU-Gleichbehandlungsstelle) can advise you."
+        }
+      ],
+      "next": [
+        "anmeldung"
+      ],
+      "terms": [
+        "freizuegigkeit",
+        "anmeldung"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 13,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "euCitizen": true
+      },
+      "links": [
+        {
+          "label": {
+            "en": "EU equal treatment office: residence"
+          },
+          "url": "https://www.eu-gleichbehandlungsstelle.de/eugs-en/eu-citizens/information-center/residence",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.eu-gleichbehandlungsstelle.de/eugs-en/eu-citizens/information-center/residence",
+        "https://stadt.muenchen.de/en-old/info/eu-citizens-right-residence.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "student-insurance-proof",
+      "category": "status",
+      "title": {
+        "en": "Send your health insurance proof to the university"
+      },
+      "summary": {
+        "en": "You cannot enrol without proof of health insurance. A German public insurer sends it to your university electronically."
+      },
+      "why": {
+        "en": "Paper certificates are no longer used. Without the electronic notice your enrolment stops."
+      },
+      "steps": [
+        {
+          "en": "Choose a public health insurer and apply, often online. You can start before you arrive.",
+          "when": {
+            "en": "Before enrolment"
+          }
+        },
+        {
+          "en": "Tell the insurer which university you are enrolling at, so the notice reaches it."
+        },
+        {
+          "en": "From the EU? Show your European Health Insurance Card (EHIC) to a German public insurer, which then sends the notice."
+        },
+        {
+          "en": "Privately insured? A public insurer checks your policy and, if it qualifies, exempts you and sends the notice."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Passport"
+        },
+        {
+          "en": "Letter of admission"
+        },
+        {
+          "en": "European Health Insurance Card (EU students)"
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Travel insurance or a private policy from outside the EU usually does not count."
+        },
+        {
+          "en": "Language courses and the Studienkolleg have no statutory insurance duty: you need private cover there instead."
+        }
+      ],
+      "next": [
+        "university-enrolment",
+        "semester-fee"
+      ],
+      "terms": [
+        "immatrikulation",
+        "krankenkasse"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [
+        "health-insurance"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "study"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.krankenkassen.de/meine-krankenkasse/student/m10/",
+        "https://www.daad.de/en/studying-in-germany/living-in-germany/health-insurance/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "semester-fee",
+      "category": "money",
+      "title": {
+        "en": "Pay the semester fee on time"
+      },
+      "summary": {
+        "en": "Every semester you pay a fee for student services, the student union and usually the semester ticket. It is roughly €120 to €430."
+      },
+      "why": {
+        "en": "If you do not pay it, you can be removed from the university. Paying late can cost an extra fee."
+      },
+      "steps": [
+        {
+          "en": "Find the amount and the bank details in your university portal or enrolment letter."
+        },
+        {
+          "en": "Transfer the fee before the deadline. Use the exact reference given.",
+          "cost": {
+            "en": "About €120 to €430 a semester"
+          }
+        },
+        {
+          "en": "Check that your re-enrolment (Rückmeldung) shows as complete."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The semester ticket inside the fee is often the biggest part."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "Already removed for not paying? Paying is no longer enough: contact the student office straight away."
+        }
+      ],
+      "next": [
+        "public-transport"
+      ],
+      "terms": [
+        "semesterbeitrag"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [
+        "student-insurance-proof"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "study"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.studis-online.de/a-bis-z/semesterbeitrag.php"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tax-class-check",
+      "category": "money",
+      "title": {
+        "en": "Check your tax class on your payslip"
+      },
+      "summary": {
+        "en": "Your tax class decides how much income tax comes off your pay. Check it on your first payslip."
+      },
+      "why": {
+        "en": "A wrong class means too much or too little tax each month. Married couples can choose the split that suits them."
+      },
+      "steps": [
+        {
+          "en": "Find the tax class (Steuerklasse) on your first payslip."
+        },
+        {
+          "en": "Single: class I. Single parent: class II may apply. Married: IV/IV by default, or III/V by choice. Second job: class VI."
+        },
+        {
+          "en": "Wrong class? Change it with the tax office form or online.",
+          "where": {
+            "en": "Your tax office or ELSTER"
+          }
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Couples living in Germany are put into class IV automatically when they marry."
+        },
+        {
+          "en": "Choosing III/V usually means you must file a tax return."
+        }
+      ],
+      "next": [
+        "elster-account"
+      ],
+      "terms": [
+        "steuerklasse",
+        "steuer-id",
+        "elster"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 49,
+        "hard": false
+      },
+      "dependsOn": [
+        "tax-id"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "work",
+          "chancenkarte"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/steuerinfos/privatpersonen/arbeitnehmende/lohnsteuerklassen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kindergeld-apply",
+      "category": "money",
+      "title": {
+        "en": "Apply for child benefit (Kindergeld)"
+      },
+      "summary": {
+        "en": "Child benefit is €259 a month per child (2026). Apply to the Familienkasse once you and your child have tax IDs."
+      },
+      "why": {
+        "en": "It is paid only from the application, at most six months back. Waiting too long loses money."
+      },
+      "steps": [
+        {
+          "en": "Wait for your tax ID and your child’s. Both come by post after registration."
+        },
+        {
+          "en": "Fill in the application online, then print and sign it, or send it electronically.",
+          "where": {
+            "en": "Familienkasse of the Federal Employment Agency"
+          }
+        },
+        {
+          "en": "Ask for back payment in the form if you apply later: up to six months."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Your tax ID"
+        },
+        {
+          "en": "Your child’s tax ID"
+        },
+        {
+          "en": "Bank details (IBAN)"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Whether a non-EU citizen qualifies depends on the residence permit. Check the conditions before you apply."
+        }
+      ],
+      "next": [
+        "kita-school"
+      ],
+      "terms": [
+        "kindergeld",
+        "familienkasse",
+        "steuer-id"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [
+        "tax-id"
+      ],
+      "appliesTo": {
+        "purposes": "all",
+        "match": {
+          "household": [
+            "children"
+          ]
+        }
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://familienportal.de/familienportal/familienleistungen/kindergeld/faq"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "integration-course-check",
+      "category": "people",
+      "title": {
+        "en": "Find out if you must take an integration course"
+      },
+      "summary": {
+        "en": "The foreigners’ office tells you whether you may or must join an integration course: about 600 hours of German and 100 hours of orientation."
+      },
+      "why": {
+        "en": "If you must take part, the office expects you to go. If you may take part, it is a structured way to learn German, and part of the fee comes back if you pass in time."
+      },
+      "steps": [
+        {
+          "en": "Read the papers you got with your residence permit, or ask the foreigners’ office."
+        },
+        {
+          "en": "Get the permission to attend (Berechtigungsschein) from the foreigners’ office."
+        },
+        {
+          "en": "Find a course provider near you and ask for the next start date.",
+          "where": {
+            "en": "BAMF course search or a migration advice centre"
+          }
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Pass the final test within two years and you get half of your course fee back."
+        },
+        {
+          "en": "If you work and have no time, you can be released from the duty."
+        }
+      ],
+      "terms": [
+        "integrationskurs",
+        "auslaenderbehoerde"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [
+        "residence-permit"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "work",
+          "family"
+        ],
+        "euCitizen": false
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/leben-in-deutschland/deutsch-lernen/integrationskurse"
+      ],
+      "status": "verified"
+    }
+  ]
+}

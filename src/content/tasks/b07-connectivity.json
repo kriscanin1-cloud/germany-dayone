@@ -1,0 +1,352 @@
+{
+  "tasks": [
+    {
+      "id": "internet-contract-rights",
+      "category": "everyday",
+      "title": {
+        "en": "Know your rights on internet and phone contracts"
+      },
+      "summary": {
+        "en": "Contracts run at most 24 months, then you can cancel any time with one month’s notice. If you move where your provider cannot serve you, you can leave with one month’s notice."
+      },
+      "why": {
+        "en": "Long contracts are hard to leave. Knowing the rules helps you choose and plan."
+      },
+      "steps": [
+        {
+          "en": "Read the contract summary the provider must give you before you sign."
+        },
+        {
+          "en": "Note the end of the minimum term in your calendar."
+        },
+        {
+          "en": "Measure your speed with the official broadband test (Breitbandmessung) if the line is slow."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "If phone and internet are down completely, you get money back from the third day after you report it."
+        },
+        {
+          "en": "If the speed is regularly far below the contract, you may pay less or cancel. You need to prove it with measurements."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A contract sold to you by phone without a summary first only takes effect once you confirm it in writing."
+        }
+      ],
+      "next": [
+        "phone-contract-length"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 10,
+        "from": "moveIn",
+        "fallbackOffsetDays": 21,
+        "hard": false
+      },
+      "dependsOn": [
+        "electricity-internet"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fake-messages",
+      "category": "everyday",
+      "title": {
+        "en": "Ignore fake parcel and bank messages"
+      },
+      "summary": {
+        "en": "Text messages about a parcel, customs fee or missing address with a link are a common scam (smishing). Do not tap the link and do not reply."
+      },
+      "why": {
+        "en": "The link can install an app that steals data, or sign you up for paid services."
+      },
+      "steps": [
+        {
+          "en": "Delete the message and block the sender."
+        },
+        {
+          "en": "Expecting a parcel? Type the tracking number into the carrier’s own site yourself."
+        },
+        {
+          "en": "Ask your mobile provider to switch on the third-party billing block (Drittanbietersperre)."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Customs fees are collected at the door by the carrier, not through a link beforehand."
+        },
+        {
+          "en": "On Android, keep \"install apps from unknown sources\" switched off."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "Tapped and installed something? Switch to flight mode, take screenshots and report it to the police."
+        },
+        {
+          "en": "Paid a \"fee\" by card? Tell your bank, block the card and ask about a chargeback."
+        }
+      ],
+      "next": [
+        "instant-transfers"
+      ],
+      "terms": [
+        "drittanbietersperre"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 3,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/paketdienstsms-vorsicht-abzocke-58988"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "roaming-home-sim",
+      "category": "everyday",
+      "title": {
+        "en": "Check costs on your home SIM"
+      },
+      "summary": {
+        "en": "With a SIM from another EU country you pay home prices in Germany at first. If you use it mostly in Germany for months, your provider may add surcharges."
+      },
+      "why": {
+        "en": "If you keep your home number, a surprise bill is easy to avoid."
+      },
+      "steps": [
+        {
+          "en": "From the EU: your provider can check your use over four months and then ask you to explain within 14 days."
+        },
+        {
+          "en": "From outside the EU: ask your home provider about prices in Germany before you use data."
+        },
+        {
+          "en": "Get a German SIM for everyday use, and keep the home SIM for codes and calls home."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Providers must stop roaming charges at an extra €50, or at a limit you choose."
+        }
+      ],
+      "next": [
+        "sim-card"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 1,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/consumers/internet-telecoms/mobile-roaming-costs/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "online-id",
+      "category": "status",
+      "title": {
+        "en": "Set up your online ID"
+      },
+      "summary": {
+        "en": "Your residence permit card, a German ID card or the EU eID card has a chip. With a six-digit PIN and the free AusweisApp you can prove your identity online."
+      },
+      "why": {
+        "en": "Online services of offices, such as online address changes, need it. Setting the PIN early saves a trip to the office."
+      },
+      "steps": [
+        {
+          "en": "Keep the PIN letter that comes with your card. It holds the starting PIN (Transport-PIN)."
+        },
+        {
+          "en": "Install the AusweisApp and set your own six-digit PIN.",
+          "where": {
+            "en": "Phone with NFC or a card reader"
+          }
+        },
+        {
+          "en": "Create a BundID account if your city’s online services use it."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Berlin’s online address registration works with a German ID card or the EU eID card, not with the residence permit card."
+        },
+        {
+          "en": "EU citizens whose country has no online ID can apply for the German eID card."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not use your birth date as the PIN."
+        }
+      ],
+      "next": [
+        "elster-account"
+      ],
+      "terms": [
+        "online-ausweis",
+        "bundid",
+        "aufenthaltstitel"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 90,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.hamburg.de/service/online-ausweisfunktion-947906",
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "elster-account",
+      "category": "money",
+      "title": {
+        "en": "Open your ELSTER tax account"
+      },
+      "summary": {
+        "en": "ELSTER is the tax office’s online portal. You need it for tax returns and to change your tax class. Part of the login comes by post, so start early."
+      },
+      "why": {
+        "en": "You need it for a tax return or a tax class change. Setting it up takes time, because a code is sent by post."
+      },
+      "steps": [
+        {
+          "en": "Register on elster.de.",
+          "where": {
+            "en": "elster.de"
+          }
+        },
+        {
+          "en": "Wait for the activation code by post. An activation ID comes by email."
+        },
+        {
+          "en": "Enter both, set a password and save the certificate file. You need it to log in."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Email address"
+        }
+      ],
+      "next": [
+        "tax-class-check"
+      ],
+      "terms": [
+        "elster",
+        "finanzamt",
+        "steuer-id"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [
+        "tax-id"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/registrierung-mein-elster",
+        "https://www.finanzamt.nrw.de/steuerinfos/privatpersonen/arbeitnehmende/lohnsteuerklassen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "instant-transfers",
+      "category": "money",
+      "title": {
+        "en": "Send money safely by instant transfer"
+      },
+      "summary": {
+        "en": "Instant transfers arrive in seconds and may not cost more than a normal transfer. They are also much harder to get back."
+      },
+      "why": {
+        "en": "Scammers prefer instant transfers. Checking before you send is the only real protection."
+      },
+      "steps": [
+        {
+          "en": "Check the name the bank shows for the IBAN before you confirm."
+        },
+        {
+          "en": "If the bank warns that the name does not match, stop and check."
+        },
+        {
+          "en": "Never send money because of a link in an email or a text message."
+        }
+      ],
+      "documents": [],
+      "next": [
+        "fake-messages"
+      ],
+      "terms": [
+        "echtzeitueberweisung",
+        "girokonto"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [
+        "bank-account"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/so-funktioniert-die-echtzeitueberweisung-in-10-sekunden-102485"
+      ],
+      "status": "verified"
+    }
+  ]
+}

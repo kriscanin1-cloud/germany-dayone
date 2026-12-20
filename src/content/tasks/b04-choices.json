@@ -1,0 +1,714 @@
+{
+  "tasks": [
+    {
+      "id": "choose-health-insurance-type",
+      "category": "status",
+      "title": {
+        "en": "Choose public or private health insurance"
+      },
+      "summary": {
+        "en": "Health insurance is mandatory. Employees and students are usually insured with a public insurer. Private insurance is open to employees only above €84,150 a year (2027)."
+      },
+      "why": {
+        "en": "The choice decides what you pay and which proof you can show for your job, your studies and your residence permit."
+      },
+      "steps": [
+        {
+          "en": "Check which group you are in: employee, student, self-employed or job seeker."
+        },
+        {
+          "en": "Compare the extra rate (Zusatzbeitrag) of public insurers: it is the main price difference."
+        },
+        {
+          "en": "Apply before your job or studies start, so the proof is ready in time."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Three kinds of cover"
+        },
+        "intro": {
+          "en": "Guidance, not advice on a specific policy."
+        },
+        "items": [
+          {
+            "name": "Public (gesetzliche Krankenkasse)",
+            "tag": {
+              "en": "For most employees and students"
+            },
+            "pros": [
+              {
+                "en": "Accepted for work, studies and residence permits"
+              },
+              {
+                "en": "The insurer sends your proof to the university electronically"
+              }
+            ],
+            "cons": [
+              {
+                "en": "The extra rate differs between insurers"
+              }
+            ],
+            "url": "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance",
+            "price": {
+              "en": "A share of your income. Extra rate 2.9% on average in 2027"
+            }
+          },
+          {
+            "name": "Private (private Krankenversicherung)",
+            "tag": {
+              "en": "For higher earners, self-employed people, some students"
+            },
+            "pros": [
+              {
+                "en": "Open to self-employed people and, above the income limit, to employees"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Employees qualify only above €84,150 a year (2027)"
+              }
+            ],
+            "url": "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html",
+            "price": {
+              "en": "Depends on age, health and tariff"
+            }
+          },
+          {
+            "name": "Travel or guest insurance",
+            "tag": {
+              "en": "Only for short stays and language courses"
+            },
+            "pros": [
+              {
+                "en": "Quick to buy, often before you travel"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Usually not accepted for university enrolment"
+              },
+              {
+                "en": "Once you work in Germany you need German insurance"
+              }
+            ],
+            "url": "https://www.krankenkassen.de/meine-krankenkasse/student/m10/"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "most-people",
+            "label": {
+              "en": "Fits most newcomers"
+            }
+          },
+          {
+            "id": "short-course",
+            "label": {
+              "en": "Language course or Studienkolleg"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "most-people",
+            "item": "Public (gesetzliche Krankenkasse)",
+            "why": {
+              "en": "Accepted everywhere you need proof, and the price follows your income."
+            }
+          },
+          {
+            "criterion": "short-course",
+            "item": "Travel or guest insurance",
+            "why": {
+              "en": "Language courses and the Studienkolleg have no statutory insurance duty."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "tips": [
+        {
+          "en": "Students from the EU can use their European Health Insurance Card with a German public insurer."
+        }
+      ],
+      "next": [
+        "health-insurance",
+        "student-insurance-proof"
+      ],
+      "terms": [
+        "krankenkasse",
+        "zusatzbeitrag"
+      ],
+      "block": "B04",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance",
+        "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html",
+        "https://www.bmas.de/DE/Service/Gesetze-und-Gesetzesvorhaben/sozialversicherungs-rechengroessenverordnung-2027.html",
+        "https://www.krankenkassen.de/meine-krankenkasse/student/m10/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "intercity-travel",
+      "category": "everyday",
+      "title": {
+        "en": "Pick the right way to travel between cities"
+      },
+      "summary": {
+        "en": "Regional trains are covered by the Deutschlandticket. ICE and IC trains are faster but need their own ticket. Long-distance buses are often cheaper than IC and ICE."
+      },
+      "why": {
+        "en": "The same trip can cost very different amounts depending on the train type and how early you book."
+      },
+      "steps": [
+        {
+          "en": "Check the route and the train types in the DB Navigator app."
+        },
+        {
+          "en": "With a Deutschlandticket, see if regional trains (RE, RB) get you there."
+        },
+        {
+          "en": "For longer trips compare ICE or IC prices with a long-distance bus."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Three ways to go"
+        },
+        "items": [
+          {
+            "name": "Regional trains (RE, RB)",
+            "tag": {
+              "en": "Covered by the Deutschlandticket"
+            },
+            "pros": [
+              {
+                "en": "No extra ticket if you have a Deutschlandticket"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Slower, more changes on long trips"
+              }
+            ],
+            "url": "https://www.bahn.de",
+            "price": {
+              "en": "€66.80 a month for the Deutschlandticket (from Jan 2027)"
+            }
+          },
+          {
+            "name": "ICE and IC trains",
+            "tag": {
+              "en": "Long-distance trains"
+            },
+            "pros": [
+              {
+                "en": "Direct trips between big cities"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Costs more; local tickets are not valid"
+              }
+            ],
+            "url": "https://www.bahn.de"
+          },
+          {
+            "name": "Long-distance bus",
+            "tag": {
+              "en": "Fernbus"
+            },
+            "pros": [
+              {
+                "en": "Often cheaper than IC and ICE"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Not covered by the Deutschlandticket"
+              }
+            ],
+            "url": "https://www.fernbusse.de"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "have-ticket",
+            "label": {
+              "en": "You already have a Deutschlandticket"
+            }
+          },
+          {
+            "id": "cheapest",
+            "label": {
+              "en": "Cheapest without a pass"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "have-ticket",
+            "item": "Regional trains (RE, RB)",
+            "why": {
+              "en": "Your monthly pass already covers them."
+            }
+          },
+          {
+            "criterion": "cheapest",
+            "item": "Long-distance bus",
+            "why": {
+              "en": "Often cheaper than IC and ICE for the same trip."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "next": [
+        "train-delay-compensation",
+        "deutschlandticket-basics"
+      ],
+      "terms": [
+        "deutschlandticket"
+      ],
+      "block": "B04",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 21,
+        "hard": false
+      },
+      "dependsOn": [
+        "public-transport"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/12246",
+        "https://www.bahn.de/faq/deutschlandticket-aenderungen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "temporary-housing-options",
+      "category": "everyday",
+      "title": {
+        "en": "Choose where to live first"
+      },
+      "summary": {
+        "en": "Two common starts are a student dorm and a room in a shared flat (WG). Whatever you choose, you need a landlord confirmation to register."
+      },
+      "why": {
+        "en": "Without a place where you can register, the Anmeldung, the tax ID and often the bank account wait."
+      },
+      "steps": [
+        {
+          "en": "Students: apply for a dorm at the Studierendenwerk as early as possible."
+        },
+        {
+          "en": "Everyone: look for rooms in shared flats, and ask before signing if you will get the landlord confirmation."
+        },
+        {
+          "en": "Never pay before a viewing and a signed contract."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Two common starts"
+        },
+        "items": [
+          {
+            "name": "Student dorm (Studierendenwerk)",
+            "tag": {
+              "en": "For enrolled students"
+            },
+            "pros": [
+              {
+                "en": "Some Studierendenwerke give international students priority or a service package"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Places go quickly; some cities use a lottery or waiting order"
+              }
+            ],
+            "url": "https://studierendenwerke.de/themen/wohnen/studierendenwohnheime/bewerbung",
+            "needs": [
+              {
+                "en": "Admission or enrolment at a university in that city"
+              }
+            ]
+          },
+          {
+            "name": "Room in a shared flat (WG)",
+            "tag": {
+              "en": "Open to everyone"
+            },
+            "pros": [
+              {
+                "en": "Open to students and workers"
+              },
+              {
+                "en": "The flat pays one broadcasting fee"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Watch out for fake listings: never pay in advance"
+              }
+            ],
+            "url": "https://www.wg-gesucht.de"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "students",
+            "label": {
+              "en": "Best for students"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "students",
+            "item": "Student dorm (Studierendenwerk)",
+            "why": {
+              "en": "Made for students, and some offer packages for international students."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "next": [
+        "find-housing",
+        "rental-scams",
+        "landlord-confirmation"
+      ],
+      "terms": [
+        "wg",
+        "wohnungsgeberbestaetigung"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 3,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://studierendenwerke.de/themen/wohnen/studierendenwohnheime/bewerbung",
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576",
+        "https://www.gesetze-im-internet.de/bmg/__19.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "phone-contract-length",
+      "category": "everyday",
+      "title": {
+        "en": "Choose prepaid, monthly or a 24-month contract"
+      },
+      "summary": {
+        "en": "Start with prepaid. Once you have an address and a bank account, a monthly plan is usually cheaper. Contracts can run up to 24 months."
+      },
+      "why": {
+        "en": "A long contract is hard to leave if your plans change in your first months."
+      },
+      "steps": [
+        {
+          "en": "Begin with a prepaid SIM, you only need your passport."
+        },
+        {
+          "en": "Read the contract summary the provider must give you before you sign."
+        },
+        {
+          "en": "After the minimum term, you can cancel any time with one month’s notice."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Three kinds of contract"
+        },
+        "items": [
+          {
+            "name": "Prepaid",
+            "tag": {
+              "en": "Pay in advance, no contract"
+            },
+            "pros": [
+              {
+                "en": "Passport is enough"
+              },
+              {
+                "en": "No credit check"
+              }
+            ],
+            "cons": [
+              {
+                "en": "You must top up"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
+          },
+          {
+            "name": "Monthly plan",
+            "tag": {
+              "en": "Cancel with one month’s notice"
+            },
+            "pros": [
+              {
+                "en": "Flexible if your plans change"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Renews every month until you cancel"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
+          },
+          {
+            "name": "24-month contract",
+            "tag": {
+              "en": "Longest term allowed"
+            },
+            "pros": [
+              {
+                "en": "After the term, you can leave with one month’s notice"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Hard to leave early"
+              },
+              {
+                "en": "Usually needs a credit check (Schufa)"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "first-months",
+            "label": {
+              "en": "Best for your first months"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "first-months",
+            "item": "Prepaid",
+            "why": {
+              "en": "No paperwork beyond your passport, and you can switch later."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "next": [
+        "fake-messages"
+      ],
+      "terms": [
+        "schufa"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [
+        "sim-card"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ways-to-pay",
+      "category": "money",
+      "title": {
+        "en": "Know how people pay in Germany"
+      },
+      "summary": {
+        "en": "Cash is still common, the girocard is the usual debit card, and paying by phone is growing. Online, PayPal leads."
+      },
+      "why": {
+        "en": "Not every shop takes every card. Knowing the habits saves awkward moments at the till."
+      },
+      "steps": [
+        {
+          "en": "Keep some cash for small shops and kiosks."
+        },
+        {
+          "en": "Once you have a German account, ask for a girocard or a debit card that works with phone payment."
+        },
+        {
+          "en": "For online shopping, PayPal is the most used internet payment method."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Four ways to pay"
+        },
+        "items": [
+          {
+            "name": "Cash",
+            "tag": {
+              "en": "Euro notes and coins"
+            },
+            "pros": [
+              {
+                "en": "Accepted in 94% of in-person purchases (2025)"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Less accepted on public transport and at self-checkout"
+              }
+            ],
+            "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+          },
+          {
+            "name": "girocard",
+            "tag": {
+              "en": "The German debit card"
+            },
+            "pros": [
+              {
+                "en": "By far the most common debit card"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Comes only with a German bank account"
+              }
+            ],
+            "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+          },
+          {
+            "name": "Phone payment",
+            "tag": {
+              "en": "Apple Pay, Google Pay and others"
+            },
+            "pros": [
+              {
+                "en": "10% of payments in 2025, growing"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Not every small shop takes it"
+              }
+            ],
+            "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+          },
+          {
+            "name": "PayPal",
+            "tag": {
+              "en": "For online shopping"
+            },
+            "pros": [
+              {
+                "en": "About 86% of payments made with internet payment methods"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Needs an account linked to a card or bank account"
+              }
+            ],
+            "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "everywhere",
+            "label": {
+              "en": "Works almost everywhere"
+            }
+          },
+          {
+            "id": "online",
+            "label": {
+              "en": "Best for online shopping"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "everywhere",
+            "item": "Cash",
+            "why": {
+              "en": "Still accepted in 94% of in-person purchases."
+            }
+          },
+          {
+            "criterion": "online",
+            "item": "PayPal",
+            "why": {
+              "en": "It dominates internet payment methods in Germany."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "next": [
+        "bank-account",
+        "arrival-cash"
+      ],
+      "terms": [
+        "girokonto"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 1,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+      ],
+      "status": "verified"
+    }
+  ]
+}

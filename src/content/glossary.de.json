@@ -1,0 +1,1217 @@
+{
+  "terms": [
+    {
+      "id": "anmeldung",
+      "term": "Anmeldung",
+      "say": "AHN-mel-doong",
+      "short": {
+        "en": "Registering your address with the city."
+      },
+      "explain": {
+        "en": "Everyone who moves into a home in Germany registers the address at the citizens’ office within two weeks, EU citizens too. In Berlin it is free and needs an appointment. You bring your passport and the landlord confirmation. Afterwards you get the registration certificate."
+      },
+      "seeAlso": [
+        "buergeramt",
+        "wohnungsgeberbestaetigung",
+        "meldebescheinigung"
+      ],
+      "tasks": [
+        "anmeldung",
+        "arrival-book-registration"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/",
+        "https://www.gesetze-im-internet.de/bmg/__17.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "buergeramt",
+      "term": "Bürgeramt",
+      "say": "BUER-ger-amt",
+      "short": {
+        "en": "The citizens’ office of your city or district."
+      },
+      "explain": {
+        "en": "The local office for address registration and other everyday paperwork. Most offices work with booked appointments. Some cities call it Bürgerbüro or Kundenzentrum."
+      },
+      "seeAlso": [
+        "anmeldung",
+        "termin"
+      ],
+      "tasks": [
+        "anmeldung",
+        "arrival-book-registration"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "meldebescheinigung",
+      "term": "Meldebescheinigung",
+      "say": "MEL-de-be-shy-ni-goong",
+      "short": {
+        "en": "Proof that your address is registered."
+      },
+      "explain": {
+        "en": "The paper you get after the Anmeldung. Banks, employers and other offices may ask for it. Keep it with your passport."
+      },
+      "seeAlso": [
+        "anmeldung"
+      ],
+      "tasks": [
+        "anmeldung"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wohnungsgeberbestaetigung",
+      "term": "Wohnungsgeberbestätigung",
+      "say": "VOH-noongs-gay-ber-be-shtay-ti-goong",
+      "short": {
+        "en": "The landlord’s written confirmation that you moved in."
+      },
+      "explain": {
+        "en": "The landlord or a person they authorise must give it to you for your Anmeldung. It names the landlord, the move-in date, the address and the people who moved in. A rental contract does not replace it. If the landlord refuses, tell the registration office."
+      },
+      "seeAlso": [
+        "anmeldung",
+        "mietvertrag"
+      ],
+      "tasks": [
+        "landlord-confirmation",
+        "anmeldung"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bmg/__19.html",
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "termin",
+      "term": "Termin",
+      "say": "ter-MEEN",
+      "short": {
+        "en": "An appointment."
+      },
+      "explain": {
+        "en": "Many German offices and doctors only see you with a booked appointment. In Berlin, for example, address registration in person needs one. Book early, because free slots can be scarce."
+      },
+      "seeAlso": [
+        "buergeramt"
+      ],
+      "tasks": [
+        "arrival-book-registration"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "auslaenderbehoerde",
+      "term": "Ausländerbehörde",
+      "say": "OUS-len-der-be-hur-de",
+      "short": {
+        "en": "The foreigners’ office."
+      },
+      "explain": {
+        "en": "The local office that issues and extends residence permits for non-EU citizens. It also tells you if you may or must join an integration course."
+      },
+      "seeAlso": [
+        "aufenthaltstitel",
+        "fiktionsbescheinigung"
+      ],
+      "tasks": [
+        "residence-permit"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html",
+        "https://www.make-it-in-germany.com/de/leben-in-deutschland/deutsch-lernen/integrationskurse"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "aufenthaltstitel",
+      "term": "Aufenthaltstitel",
+      "say": "OUF-ent-halts-tee-tel",
+      "short": {
+        "en": "Your residence permit."
+      },
+      "explain": {
+        "en": "The permission for non-EU citizens to live in Germany, usually a card (eAT). It states the purpose of your stay and whether you may work. EU citizens do not need one."
+      },
+      "seeAlso": [
+        "auslaenderbehoerde",
+        "fiktionsbescheinigung",
+        "online-ausweis"
+      ],
+      "tasks": [
+        "residence-permit"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html",
+        "https://www.hamburg.de/service/online-ausweisfunktion-947906"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fiktionsbescheinigung",
+      "term": "Fiktionsbescheinigung",
+      "say": "fick-tsee-OHNS-be-shy-ni-goong",
+      "short": {
+        "en": "Paper that keeps your stay legal while your permit is processed."
+      },
+      "explain": {
+        "en": "If you applied for a residence permit in time and the office has not decided yet, it can issue this certificate. It shows that your right to stay continues. Keep it with your passport."
+      },
+      "seeAlso": [
+        "aufenthaltstitel",
+        "auslaenderbehoerde"
+      ],
+      "tasks": [
+        "residence-permit"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html",
+        "https://www.stadt-koeln.de/leben-in-koeln/soziales/auslaenderamt/informationen-zu-fiktionsbescheinigungen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "blaue-karte",
+      "term": "Blaue Karte EU",
+      "say": "BLAU-e KAR-te ay-OO",
+      "short": {
+        "en": "EU Blue Card, a residence permit for skilled workers."
+      },
+      "explain": {
+        "en": "A residence permit for people with a university degree, or a comparable qualification, and a job offer of at least six months above a set salary. The salary limits are announced every year."
+      },
+      "seeAlso": [
+        "aufenthaltstitel"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/blaue-karte-eu"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "chancenkarte",
+      "term": "Chancenkarte",
+      "say": "SHAHN-sen-kar-te",
+      "short": {
+        "en": "Opportunity Card: a permit to look for work in Germany."
+      },
+      "explain": {
+        "en": "A job-search permit for up to 12 months. You may work up to 20 hours a week on average and do trial work of up to two weeks per employer. For a full-time job you need a new residence permit."
+      },
+      "seeAlso": [
+        "aufenthaltstitel",
+        "auslaenderbehoerde"
+      ],
+      "tasks": [
+        "chancenkarte-job-switch"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/unternehmen/einreise/beschaeftigung-chancenkarte-inhabern",
+        "https://service.berlin.de/dienstleistung/354301/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "freizuegigkeit",
+      "term": "Freizügigkeit",
+      "say": "FRY-tsue-gig-kite",
+      "short": {
+        "en": "Free movement for EU citizens."
+      },
+      "explain": {
+        "en": "Citizens of the EU, the EEA and Switzerland may live and work in Germany without a residence permit. They register their address like everyone else."
+      },
+      "seeAlso": [
+        "anmeldung"
+      ],
+      "tasks": [
+        "eu-right-of-residence"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.eu-gleichbehandlungsstelle.de/eugs-en/eu-citizens/information-center/residence",
+        "https://stadt.muenchen.de/en-old/info/eu-citizens-right-residence.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "krankenkasse",
+      "term": "Krankenkasse",
+      "say": "KRAN-ken-kas-se",
+      "short": {
+        "en": "A public health insurer."
+      },
+      "explain": {
+        "en": "Health insurance is mandatory in Germany. Krankenkasse means a public (gesetzliche) insurer, as opposed to a private one. The insurer gives you a health card, which you show at every doctor’s visit."
+      },
+      "seeAlso": [
+        "zusatzbeitrag",
+        "versichertenkarte"
+      ],
+      "tasks": [
+        "health-insurance",
+        "choose-health-insurance-type"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance",
+        "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "zusatzbeitrag",
+      "term": "Zusatzbeitrag",
+      "say": "TSOO-zats-be-eye-trahg",
+      "short": {
+        "en": "The extra contribution each public insurer sets."
+      },
+      "explain": {
+        "en": "On top of the general rate, every public health insurer charges its own extra percentage. The average set by the health ministry for 2027 is 2.9 percent. Comparing it is the main price difference between insurers."
+      },
+      "seeAlso": [
+        "krankenkasse"
+      ],
+      "tasks": [
+        "choose-health-insurance-type"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "versichertenkarte",
+      "term": "Versichertenkarte",
+      "say": "fer-ZIH-shert-en-kar-te",
+      "short": {
+        "en": "Your health insurance card."
+      },
+      "explain": {
+        "en": "The card your health insurer sends you. Show it at every visit to a doctor or hospital. Also called Gesundheitskarte or eGK."
+      },
+      "seeAlso": [
+        "krankenkasse",
+        "hausarzt"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/en/arriving-living/getting-started/health-insurance"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hausarzt",
+      "term": "Hausarzt",
+      "say": "HOUSE-artst",
+      "short": {
+        "en": "Your family doctor."
+      },
+      "explain": {
+        "en": "Your first stop when you are ill. The family doctor writes sick notes and refers you to specialists. For an appointment or a doctor at night, call 116 117."
+      },
+      "seeAlso": [
+        "versichertenkarte",
+        "notdienst"
+      ],
+      "tasks": [
+        "family-doctor"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerztinnen-und-kliniken/termin-beim-facharzt-nach-4-wochen-so-vermittelt-sie-die-nummer-116-117-12494",
+        "https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "apotheke",
+      "term": "Apotheke",
+      "say": "ah-po-TAY-ke",
+      "short": {
+        "en": "Pharmacy."
+      },
+      "explain": {
+        "en": "The only place that sells most medicines, including many simple ones. At night and on Sundays one pharmacy in each area is on duty."
+      },
+      "seeAlso": [
+        "notdienst"
+      ],
+      "tasks": [
+        "arrival-pharmacy-night"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.aponet.de/die-apotheke/notdienstgebuehr.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "notdienst",
+      "term": "Notdienst",
+      "say": "NOHT-deenst",
+      "short": {
+        "en": "Emergency or out-of-hours service."
+      },
+      "explain": {
+        "en": "Pharmacies and doctors take turns to stay open at night, on Sundays and on public holidays. A duty pharmacy may charge a €2.50 fee at those times. You find the nearest one on aponet.de."
+      },
+      "seeAlso": [
+        "apotheke",
+        "hausarzt"
+      ],
+      "tasks": [
+        "arrival-pharmacy-night",
+        "emergency-numbers"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.aponet.de/die-apotheke/notdienstgebuehr.html",
+        "https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "steuer-id",
+      "term": "Steuer-ID",
+      "say": "SHTOY-er ee-dee",
+      "short": {
+        "en": "Your personal tax number."
+      },
+      "explain": {
+        "en": "It usually comes by post a few weeks after your first address registration. Your employer needs it to pay you correctly, and the Familienkasse needs it for child benefit."
+      },
+      "seeAlso": [
+        "finanzamt",
+        "steuerklasse",
+        "kindergeld"
+      ],
+      "tasks": [
+        "tax-id",
+        "kindergeld-apply"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.hamburg.com/publicservice/info/11949679/n0/",
+        "https://familienportal.de/familienportal/familienleistungen/kindergeld/faq"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "steuerklasse",
+      "term": "Steuerklasse",
+      "say": "SHTOY-er-klas-se",
+      "short": {
+        "en": "Your wage tax class, from I to VI."
+      },
+      "explain": {
+        "en": "It decides how much income tax your employer takes from each payslip. Single people are in class I, single parents can get class II, married couples choose IV/IV or III/V, and a second job runs in class VI. You can change it at the tax office or online in ELSTER."
+      },
+      "seeAlso": [
+        "steuer-id",
+        "finanzamt",
+        "elster"
+      ],
+      "tasks": [
+        "tax-class-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/steuerinfos/privatpersonen/arbeitnehmende/lohnsteuerklassen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "finanzamt",
+      "term": "Finanzamt",
+      "say": "fi-NANTS-amt",
+      "short": {
+        "en": "The tax office."
+      },
+      "explain": {
+        "en": "The local tax authority. It handles your tax class, tax returns and refunds. Most things can be done online through ELSTER."
+      },
+      "seeAlso": [
+        "elster",
+        "steuerklasse"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/steuerinfos/privatpersonen/arbeitnehmende/lohnsteuerklassen",
+        "https://www.finanzamt.nrw.de/registrierung-mein-elster"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "elster",
+      "term": "ELSTER",
+      "say": "EL-ster",
+      "short": {
+        "en": "The tax office’s online portal."
+      },
+      "explain": {
+        "en": "The official portal for tax returns and tax class changes. After you register, an activation code comes to you by post, so set it up before you need it."
+      },
+      "seeAlso": [
+        "finanzamt",
+        "steuer-id"
+      ],
+      "tasks": [
+        "elster-account"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/registrierung-mein-elster",
+        "https://www.finanzamt.nrw.de/steuerinfos/privatpersonen/arbeitnehmende/lohnsteuerklassen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "sozialversicherungsnummer",
+      "term": "Sozialversicherungsnummer",
+      "say": "zo-tsee-AHL-fer-zih-sher-oongs-noo-mer",
+      "short": {
+        "en": "Your social security number."
+      },
+      "explain": {
+        "en": "The number for pension and social insurance. The pension insurance sends it to you by post, usually when your first job starts. Employers need it."
+      },
+      "seeAlso": [
+        "steuer-id"
+      ],
+      "tasks": [
+        "social-security-number"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Allgemeine-Informationen/Sozialversicherungsausweis/Sozialversicherungsausweis.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rundfunkbeitrag",
+      "term": "Rundfunkbeitrag",
+      "say": "ROONT-foonk-be-eye-trahg",
+      "short": {
+        "en": "The broadcasting fee, one per home."
+      },
+      "explain": {
+        "en": "Every home pays it, whether or not you own a TV or radio. It is €18.36 a month, and a shared flat pays it once. It is collected by the Beitragsservice in Cologne."
+      },
+      "seeAlso": [
+        "wg"
+      ],
+      "tasks": [
+        "broadcasting-fee"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/fernsehen/wissenswertes-zum-rundfunkbeitrag-beitragspflicht-und-meldung-5793"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "girokonto",
+      "term": "Girokonto",
+      "say": "JEE-ro-kon-to",
+      "short": {
+        "en": "A current account for everyday payments."
+      },
+      "explain": {
+        "en": "The normal bank account for salary, rent and direct debits. Anyone who lives legally in the EU has the right to a basic account (Basiskonto)."
+      },
+      "seeAlso": [
+        "schufa",
+        "echtzeitueberweisung"
+      ],
+      "tasks": [
+        "bank-account"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/zkg/__31.html",
+        "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "sperrkonto",
+      "term": "Sperrkonto",
+      "say": "SHPER-kon-to",
+      "short": {
+        "en": "A blocked account that proves you can pay your living costs."
+      },
+      "explain": {
+        "en": "Many non-EU students and job seekers put money into a blocked account for their visa. It releases a fixed amount each month to a normal account."
+      },
+      "seeAlso": [
+        "girokonto"
+      ],
+      "tasks": [
+        "blocked-account"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.auswaertiges-amt.de/tn-de/sperrkonto-375488"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "schufa",
+      "term": "SCHUFA",
+      "say": "SHOO-fa",
+      "short": {
+        "en": "Germany’s main credit agency."
+      },
+      "explain": {
+        "en": "It collects data on loans and payments and gives a credit score. Landlords may ask for a credit report when you apply for a flat. You can get a free copy of your own data, without giving a reason."
+      },
+      "seeAlso": [
+        "girokonto",
+        "mietvertrag"
+      ],
+      "tasks": [
+        "schufa-copy"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/scoring",
+        "https://www.wg-gesucht.de/service/bonitaetscheck/schufa-fuer-vermieter"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kaltmiete",
+      "term": "Kaltmiete",
+      "say": "KALT-mee-te",
+      "short": {
+        "en": "Rent without heating and service costs."
+      },
+      "explain": {
+        "en": "The base rent for the flat itself. What you pay each month is higher, because heating and building costs come on top. The deposit is counted from the base rent."
+      },
+      "seeAlso": [
+        "warmmiete",
+        "nebenkosten",
+        "kaution"
+      ],
+      "tasks": [
+        "rent-terms"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__551.html",
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "warmmiete",
+      "term": "Warmmiete",
+      "say": "VARM-mee-te",
+      "short": {
+        "en": "Rent including heating and service costs."
+      },
+      "explain": {
+        "en": "Base rent plus advance payments for heating, water and other building costs. This is closer to what you pay each month. Electricity and internet are usually separate contracts."
+      },
+      "seeAlso": [
+        "kaltmiete",
+        "nebenkosten"
+      ],
+      "tasks": [
+        "rent-terms"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__556.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "nebenkosten",
+      "term": "Nebenkosten",
+      "say": "NAY-ben-kos-ten",
+      "short": {
+        "en": "Building service costs on top of the base rent."
+      },
+      "explain": {
+        "en": "You pay them in advance each month. Once a year the landlord sends a statement and you get money back or pay the difference. Also called Betriebskosten."
+      },
+      "seeAlso": [
+        "warmmiete",
+        "kaltmiete"
+      ],
+      "tasks": [
+        "rent-terms",
+        "utility-statement"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__556.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kaution",
+      "term": "Kaution",
+      "say": "kow-TSYOHN",
+      "short": {
+        "en": "The rent deposit."
+      },
+      "explain": {
+        "en": "At most three months of base rent. If you pay it in cash, you may pay it in three monthly parts, the first at the start of the tenancy. The landlord must keep it apart from their own money."
+      },
+      "seeAlso": [
+        "kaltmiete",
+        "mietvertrag"
+      ],
+      "tasks": [
+        "rent-deposit"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__551.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mietvertrag",
+      "term": "Mietvertrag",
+      "say": "MEET-fer-trahg",
+      "short": {
+        "en": "Rental contract."
+      },
+      "explain": {
+        "en": "The contract with your landlord. Read the rent, the deposit, the notice rules and what you pay on top before you sign. You still need the landlord confirmation for your Anmeldung."
+      },
+      "seeAlso": [
+        "kaution",
+        "kuendigung",
+        "wohnungsgeberbestaetigung"
+      ],
+      "tasks": [
+        "rent-terms"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__551.html",
+        "https://www.gesetze-im-internet.de/bgb/__573c.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wg",
+      "term": "WG (Wohngemeinschaft)",
+      "say": "vay-GAY",
+      "short": {
+        "en": "A shared flat."
+      },
+      "explain": {
+        "en": "Several people share one flat, each with their own room, and share the kitchen and bathroom. The flat pays the broadcasting fee only once."
+      },
+      "seeAlso": [
+        "mietvertrag",
+        "rundfunkbeitrag"
+      ],
+      "tasks": [
+        "temporary-housing-options"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/fernsehen/wissenswertes-zum-rundfunkbeitrag-beitragspflicht-und-meldung-5793"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "uebergabeprotokoll",
+      "term": "Übergabeprotokoll",
+      "say": "UE-ber-gah-be-pro-to-kol",
+      "short": {
+        "en": "The handover record when you move in or out."
+      },
+      "explain": {
+        "en": "A written record of the flat’s condition, room by room, with defects and keys, signed by everyone present. It is not required by law, but it is your proof if there is a dispute about damage and your deposit."
+      },
+      "seeAlso": [
+        "kaution",
+        "mietvertrag"
+      ],
+      "tasks": [
+        "move-in-handover"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.hausundgrund.de/wohnungsuebergabeprotokoll"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kuendigung",
+      "term": "Kündigung",
+      "say": "KUEN-dee-goong",
+      "short": {
+        "en": "Notice to end a contract."
+      },
+      "explain": {
+        "en": "Used for flats, jobs, phone plans and more. Tenants usually give three months’ notice, in writing, by the third working day of a month."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "notice-period"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__573c.html",
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-91-kuendigungfristen-fuer-wohnung-und-mietverhaeltnis-durch-mieter-und-vermieter/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mietpreisbremse",
+      "term": "Mietpreisbremse",
+      "say": "MEET-price-brem-ze",
+      "short": {
+        "en": "Rent brake: a cap on rent for new tenancies."
+      },
+      "explain": {
+        "en": "In areas with tight housing markets, the rent at the start of a tenancy may be at most 10 percent above the local comparative rent. It runs until the end of 2029. Flats first rented out after 1 October 2014 are not covered."
+      },
+      "seeAlso": [
+        "kaltmiete"
+      ],
+      "tasks": [
+        "rent-brake-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/verlaengerung-mietpreisbremse-2350648"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "haftpflichtversicherung",
+      "term": "Haftpflichtversicherung",
+      "say": "HAFT-pflikht-fer-zih-she-roong",
+      "short": {
+        "en": "Personal liability insurance."
+      },
+      "explain": {
+        "en": "Pays when you damage someone else’s property or hurt someone by accident. Not mandatory, but consumer experts call it essential."
+      },
+      "tasks": [
+        "liability-insurance"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.test.de/haftpflicht"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pfand",
+      "term": "Pfand",
+      "say": "pfant",
+      "short": {
+        "en": "The deposit on bottles and cans."
+      },
+      "explain": {
+        "en": "You pay it when you buy a drink and get it back when you return the empty. Single-use bottles and cans carry €0.25. Reusable bottles usually €0.15, beer bottles €0.08."
+      },
+      "seeAlso": [
+        "gelbe-tonne"
+      ],
+      "tasks": [
+        "arrival-bottle-deposit"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/mehrweg-oder-einweg-unterschiede-und-regeln-bei-getraenken-11504"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "gelbe-tonne",
+      "term": "Gelbe Tonne / Gelber Sack",
+      "say": "GEL-be TON-ne",
+      "short": {
+        "en": "The yellow bin or bag for packaging."
+      },
+      "explain": {
+        "en": "For empty plastic, metal and carton packaging, such as yoghurt pots, cans and drink cartons. Rinsing is not needed. Paper, glass, food waste and the rest have their own bins."
+      },
+      "seeAlso": [
+        "pfand"
+      ],
+      "tasks": [
+        "arrival-waste-sorting"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/muelltrennung"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ruhezeit",
+      "term": "Ruhezeit",
+      "say": "ROO-e-tsite",
+      "short": {
+        "en": "Quiet hours."
+      },
+      "explain": {
+        "en": "Night quiet runs from about 22:00 to 6:00 or 7:00, and Sundays and public holidays are quiet all day. Some buildings also have a midday rest in the house rules."
+      },
+      "tasks": [
+        "arrival-quiet-hours"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.immobilienscout24.de/wissen/mieten/ruhezeiten.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "deutschlandticket",
+      "term": "Deutschlandticket",
+      "say": "DOYTCH-lant-tick-et",
+      "short": {
+        "en": "A monthly pass for all local transport in Germany."
+      },
+      "explain": {
+        "en": "Valid on buses, trams, the U-Bahn, S-Bahn and regional trains across the country, not on ICE or IC trains. It costs €66.80 a month from January 2027 and renews each month until you cancel."
+      },
+      "seeAlso": [
+        "entwerten",
+        "fahrgastrechte"
+      ],
+      "tasks": [
+        "public-transport",
+        "deutschlandticket-basics"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/faq/deutschlandticket-aenderungen",
+        "https://www.verbraucherzentrale.de/node/12246"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "entwerten",
+      "term": "entwerten",
+      "say": "ent-VER-ten",
+      "short": {
+        "en": "To stamp (validate) a ticket."
+      },
+      "explain": {
+        "en": "Some paper tickets are only valid once you stamp them in a small machine at the stop or on board. Most single tickets from machines are already validated. If unsure, ask the driver."
+      },
+      "seeAlso": [
+        "schwarzfahren"
+      ],
+      "tasks": [
+        "arrival-first-ticket"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/12246"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "schwarzfahren",
+      "term": "Schwarzfahren",
+      "say": "SHVARTS-fah-ren",
+      "short": {
+        "en": "Riding without a valid ticket."
+      },
+      "explain": {
+        "en": "Inspectors check tickets on buses and trains. Without a valid ticket you pay an increased fare of €60. If you forgot a personal season ticket, you can usually show it later for a small fee."
+      },
+      "seeAlso": [
+        "entwerten"
+      ],
+      "tasks": [
+        "arrival-first-ticket",
+        "ticket-inspection"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/unfreiwillige-schwarzfahrer-auch-mit-falschem-ticket-kanns-teuer-werden-10421",
+        "https://www.verbraucherzentrale.de/node/12246"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fahrgastrechte",
+      "term": "Fahrgastrechte",
+      "say": "FAR-gast-resh-te",
+      "short": {
+        "en": "Passenger rights on trains."
+      },
+      "explain": {
+        "en": "If you arrive 60 minutes late or more, you get 25 percent of the fare back, from 120 minutes 50 percent. Claim within three months. Strikes do not cancel these rights."
+      },
+      "seeAlso": [
+        "deutschlandticket"
+      ],
+      "tasks": [
+        "train-delay-compensation",
+        "rail-strike"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.evz.de/de/bahn/fahrgastrechte/",
+        "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/bahnstreik-diese-fahrgastrechte-gelten-wenn-die-zuege-stillstehen-32226"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kindergeld",
+      "term": "Kindergeld",
+      "say": "KIN-der-gelt",
+      "short": {
+        "en": "Monthly child benefit."
+      },
+      "explain": {
+        "en": "A monthly payment per child, €259 in 2026. You apply to the Familienkasse and need your tax ID and your child’s. It can be paid up to six months back."
+      },
+      "seeAlso": [
+        "familienkasse",
+        "steuer-id"
+      ],
+      "tasks": [
+        "kindergeld-apply"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://familienportal.de/familienportal/familienleistungen/kindergeld/faq"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "familienkasse",
+      "term": "Familienkasse",
+      "say": "fa-MEE-lee-en-kas-se",
+      "short": {
+        "en": "The office that pays child benefit."
+      },
+      "explain": {
+        "en": "Part of the Federal Employment Agency. You send it your child benefit application online or on paper."
+      },
+      "seeAlso": [
+        "kindergeld"
+      ],
+      "tasks": [
+        "kindergeld-apply"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://familienportal.de/familienportal/familienleistungen/kindergeld/faq"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "integrationskurs",
+      "term": "Integrationskurs",
+      "say": "in-te-gra-TSYOHNS-koors",
+      "short": {
+        "en": "State German course with an orientation part."
+      },
+      "explain": {
+        "en": "About 600 hours of German and 100 hours on law, history and life in Germany. The foreigners’ office tells you if you may or must take part. If you pass the final test within two years, you get half your course fee back."
+      },
+      "seeAlso": [
+        "auslaenderbehoerde"
+      ],
+      "tasks": [
+        "integration-course-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/leben-in-deutschland/deutsch-lernen/integrationskurse"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "immatrikulation",
+      "term": "Immatrikulation",
+      "say": "im-ma-tree-koo-la-TSYOHN",
+      "short": {
+        "en": "University enrolment."
+      },
+      "explain": {
+        "en": "Becoming a registered student. You need proof of health insurance, which the insurer sends to the university electronically."
+      },
+      "seeAlso": [
+        "semesterbeitrag",
+        "krankenkasse"
+      ],
+      "tasks": [
+        "university-enrolment",
+        "student-insurance-proof"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.krankenkassen.de/meine-krankenkasse/student/m10/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "semesterbeitrag",
+      "term": "Semesterbeitrag",
+      "say": "ze-MES-ter-be-eye-trahg",
+      "short": {
+        "en": "The fee students pay every semester."
+      },
+      "explain": {
+        "en": "It pays for the student services, the student union and usually the semester ticket. It is roughly €120 to €430 depending on the university. If you do not pay it, you can be removed from the university."
+      },
+      "seeAlso": [
+        "immatrikulation",
+        "deutschlandticket"
+      ],
+      "tasks": [
+        "semester-fee"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.studis-online.de/a-bis-z/semesterbeitrag.php"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "online-ausweis",
+      "term": "Online-Ausweisfunktion",
+      "say": "ON-line OUS-vise-foonk-tsyohn",
+      "short": {
+        "en": "Proving your identity online with your ID card."
+      },
+      "explain": {
+        "en": "German ID cards, the EU eID card and the electronic residence permit have a chip. With a six-digit PIN, the free AusweisApp and a phone with NFC you can use it for online services."
+      },
+      "seeAlso": [
+        "aufenthaltstitel",
+        "bundid"
+      ],
+      "tasks": [
+        "online-id"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.hamburg.de/service/online-ausweisfunktion-947906"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bundid",
+      "term": "BundID",
+      "say": "BOONT-ee-dee",
+      "short": {
+        "en": "The federal account for online government services."
+      },
+      "explain": {
+        "en": "An account for online government services. Berlin, for example, uses it for online address registration. You sign in with the online ID function of your card."
+      },
+      "seeAlso": [
+        "online-ausweis"
+      ],
+      "tasks": [
+        "online-id"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.hamburg.de/service/online-ausweisfunktion-947906",
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "drittanbietersperre",
+      "term": "Drittanbietersperre",
+      "say": "DRIT-an-bee-ter-shper-re",
+      "short": {
+        "en": "A block on third-party charges to your phone bill."
+      },
+      "explain": {
+        "en": "Stops other companies from billing services through your mobile contract. Ask your provider to switch it on. It protects you if you tap a scam link."
+      },
+      "tasks": [
+        "fake-messages"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/paketdienstsms-vorsicht-abzocke-58988"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "echtzeitueberweisung",
+      "term": "Echtzeitüberweisung",
+      "say": "ESHT-tsite-ue-ber-vy-zoong",
+      "short": {
+        "en": "Instant bank transfer."
+      },
+      "explain": {
+        "en": "Money arrives in seconds. It may not cost more than a normal transfer. It is much harder to get back, so scammers like it."
+      },
+      "seeAlso": [
+        "girokonto"
+      ],
+      "tasks": [
+        "instant-transfers"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/so-funktioniert-die-echtzeitueberweisung-in-10-sekunden-102485"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "nachsendeauftrag",
+      "term": "Nachsendeauftrag",
+      "say": "NAHKH-zen-de-ouf-trahg",
+      "short": {
+        "en": "Mail forwarding when you move."
+      },
+      "explain": {
+        "en": "Deutsche Post forwards letters from your old address for six months. It costs a fee. Order it at least five working days before, ideally two to three weeks, and only from the post itself."
+      },
+      "seeAlso": [
+        "anmeldung"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.nrw/wissen/vertraege-reklamation/kundenrechte/nachsendeauftrag-wann-er-sinnvoll-ist-und-was-sie-beachten-muessen-29305"
+      ],
+      "status": "verified"
+    }
+  ]
+}

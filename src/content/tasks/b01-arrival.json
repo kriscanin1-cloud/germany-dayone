@@ -1,0 +1,499 @@
+{
+  "tasks": [
+    {
+      "id": "arrival-cash",
+      "category": "money",
+      "title": {
+        "en": "Carry some cash in the first days"
+      },
+      "summary": {
+        "en": "Cards work in most places now, but cash is still used for almost half of all payments in Germany. Keep some euros on you."
+      },
+      "why": {
+        "en": "In 2025 cash was accepted in 94% of in-person purchases, cards and phones in 86%. So some places still take cash only."
+      },
+      "steps": [
+        {
+          "en": "Withdraw some euros at a bank cash machine (Geldautomat).",
+          "where": {
+            "en": "Arrival hall at the airport or the main station"
+          }
+        },
+        {
+          "en": "Pay by card where you can, and keep cash for small shops and bakeries."
+        },
+        {
+          "en": "Ask before you order if you are not sure: \"Kann ich mit Karte zahlen?\" (Can I pay by card?)"
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The girocard is by far the most common debit card in Germany."
+        },
+        {
+          "en": "Paying by phone is growing fast, but not every small shop takes it."
+        }
+      ],
+      "next": [
+        "ways-to-pay",
+        "bank-account"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-sunday-shopping",
+      "category": "everyday",
+      "title": {
+        "en": "Plan for Sundays: most shops are closed"
+      },
+      "summary": {
+        "en": "On Sundays and public holidays almost all shops stay closed. Buy food on Saturday, or use shops at train stations and airports."
+      },
+      "why": {
+        "en": "Many newcomers land on a weekend and find nothing open. Shops at stations and airports may open every day, and pharmacies take turns on duty."
+      },
+      "steps": [
+        {
+          "en": "Do a food shop before Sunday, ideally on Saturday."
+        },
+        {
+          "en": "If you need something on a Sunday, try the shops in a main train station or the airport.",
+          "where": {
+            "en": "Main station (Hauptbahnhof) or airport"
+          }
+        },
+        {
+          "en": "Check if the day is a public holiday: these differ by state."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "In Berlin, late-night shops (Spätis) may open on Sundays for a limited range of goods and hours."
+        },
+        {
+          "en": "A few Sundays a year shops may open for local events (verkaufsoffener Sonntag)."
+        }
+      ],
+      "next": [
+        "arrival-pharmacy-night"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.ergo.de/de/rechtsportal/rechtsfrage-des-tages/duerfen-laeden-sonntags-oefnnen",
+        "https://www.berlin.de/special/neu-in-berlin/4971123-744080-spaeti-meeting-point-and-supermarket.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-first-ticket",
+      "category": "everyday",
+      "title": {
+        "en": "Buy your first bus or train ticket"
+      },
+      "summary": {
+        "en": "Buy the ticket before you get on trams, the U-Bahn and S-Bahn: often there are no tickets on board. Without a valid ticket you pay €60."
+      },
+      "why": {
+        "en": "Tickets are checked on buses and trains, and not knowing the local rules does not protect you from the fare charge."
+      },
+      "steps": [
+        {
+          "en": "Buy at the ticket machine at the stop or station, or in the local transport app.",
+          "where": {
+            "en": "Machine on the platform or the local transport app"
+          }
+        },
+        {
+          "en": "If the ticket needs stamping, stamp it in the small machine before you ride (entwerten). Most single tickets from machines are already valid."
+        },
+        {
+          "en": "Unsure which zone you need? Ask the bus driver or other passengers."
+        },
+        {
+          "en": "Staying more than a few days? Look at the Deutschlandticket."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Local tickets and the Deutschlandticket are not valid on ICE and IC long-distance trains."
+        },
+        {
+          "en": "If the ticket machine is broken, note the time, place and machine number and tell staff straight away. That can save you the charge."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If you get a €60 fare charge you think is unfair, object in writing to the company named on the slip before its deadline, with the case number."
+        }
+      ],
+      "next": [
+        "deutschlandticket-basics",
+        "public-transport"
+      ],
+      "terms": [
+        "entwerten",
+        "schwarzfahren"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/12246",
+        "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/unfreiwillige-schwarzfahrer-auch-mit-falschem-ticket-kanns-teuer-werden-10421"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-book-registration",
+      "category": "status",
+      "title": {
+        "en": "Book your registration appointment now"
+      },
+      "summary": {
+        "en": "Address registration (Anmeldung) must happen within two weeks of moving in. Appointments can be scarce, so book one in your first days."
+      },
+      "why": {
+        "en": "You need the registration certificate for your tax ID, a bank account at many banks and your residence permit. A late slot can push everything back."
+      },
+      "steps": [
+        {
+          "en": "Find your city’s Bürgeramt booking page and book the first free slot.",
+          "where": {
+            "en": "Your city’s online booking page"
+          },
+          "when": {
+            "en": "In your first days"
+          }
+        },
+        {
+          "en": "Ask your landlord now for the landlord confirmation (Wohnungsgeberbestätigung)."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Passport"
+        },
+        {
+          "en": "Landlord confirmation (Wohnungsgeberbestätigung)"
+        }
+      ],
+      "tips": [
+        {
+          "en": "In Berlin registration is free. German and EU citizens with the online ID function can also register online."
+        }
+      ],
+      "next": [
+        "anmeldung",
+        "landlord-confirmation"
+      ],
+      "terms": [
+        "anmeldung",
+        "buergeramt",
+        "termin"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 1,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/",
+        "https://www.gesetze-im-internet.de/bmg/__17.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-pharmacy-night",
+      "category": "everyday",
+      "title": {
+        "en": "Know where to get medicine at night"
+      },
+      "summary": {
+        "en": "At night, on Sundays and on public holidays one pharmacy in each area is on duty. Find it on aponet.de. For a doctor, call 116 117."
+      },
+      "why": {
+        "en": "Most medicines, even simple ones, are sold only in pharmacies. It helps to know the system before you need it."
+      },
+      "steps": [
+        {
+          "en": "Search the duty pharmacy (Notdienst) by postcode.",
+          "where": {
+            "en": "aponet.de"
+          }
+        },
+        {
+          "en": "Expect a €2.50 duty fee at night, on Sundays and on public holidays.",
+          "cost": {
+            "en": "€2.50"
+          }
+        },
+        {
+          "en": "For a doctor outside opening hours call 116 117. In an emergency call 112."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "If a doctor marks a prescription as urgent (\"noctu\"), your health insurer pays the duty fee."
+        }
+      ],
+      "next": [
+        "emergency-numbers",
+        "family-doctor"
+      ],
+      "terms": [
+        "apotheke",
+        "notdienst"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 1,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.aponet.de/die-apotheke/notdienstgebuehr.html",
+        "https://www.kbv.de/positionen/dossiers/notfallversorgung/patientenservice-116117"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-bottle-deposit",
+      "category": "everyday",
+      "title": {
+        "en": "Return bottles for the deposit (Pfand)"
+      },
+      "summary": {
+        "en": "Most drink bottles and cans carry a deposit: €0.25 on single-use, usually €0.15 on reusable and €0.08 on beer bottles. You get it back in the shop."
+      },
+      "why": {
+        "en": "It adds up quickly, and empties with Pfand do not belong in the bin."
+      },
+      "steps": [
+        {
+          "en": "Collect empty bottles and cans with the Pfand logo."
+        },
+        {
+          "en": "Put them into the return machine in a supermarket and take the receipt.",
+          "where": {
+            "en": "Supermarket return machine (Pfandautomat)"
+          }
+        },
+        {
+          "en": "Hand the receipt in at the checkout or use it against your shopping."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Shops must take back single-use bottles and cans with the deposit logo."
+        },
+        {
+          "en": "Reusable bottles from another shop are not always taken back, but many shops accept them."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "\"PET-CYCLE\" means single-use, even when the bottles come in a crate."
+        }
+      ],
+      "next": [
+        "arrival-waste-sorting"
+      ],
+      "terms": [
+        "pfand"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 2,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall/mehrweg-oder-einweg-unterschiede-und-regeln-bei-getraenken-11504"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-waste-sorting",
+      "category": "everyday",
+      "title": {
+        "en": "Sort your rubbish"
+      },
+      "summary": {
+        "en": "Germany separates waste: packaging, paper, food waste, glass and the rest. Neighbours and landlords notice if bins are wrong."
+      },
+      "why": {
+        "en": "Wrong sorting can mean the bin is not emptied, or extra costs for the whole building."
+      },
+      "steps": [
+        {
+          "en": "Packaging (plastic, metal, cartons) goes in the yellow bin or bag.",
+          "where": {
+            "en": "Yellow bin or yellow bag"
+          }
+        },
+        {
+          "en": "Paper and cardboard go in the blue bin. Flatten large boxes.",
+          "where": {
+            "en": "Blue bin"
+          }
+        },
+        {
+          "en": "Food waste goes in the brown bio bin.",
+          "where": {
+            "en": "Brown bin"
+          }
+        },
+        {
+          "en": "Glass goes in public containers, by colour: white, brown and green.",
+          "where": {
+            "en": "Glass containers in the street"
+          }
+        },
+        {
+          "en": "Batteries and old electronics go back to shops or the recycling centre, never in the bin."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Receipts and tickets are thermal paper: they go in the residual bin, not with paper."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "\"Compostable\" plastic bags do not belong in the bio bin."
+        }
+      ],
+      "next": [
+        "arrival-bottle-deposit"
+      ],
+      "terms": [
+        "gelbe-tonne"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 2,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/muelltrennung"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-quiet-hours",
+      "category": "everyday",
+      "title": {
+        "en": "Respect quiet hours"
+      },
+      "summary": {
+        "en": "Night quiet runs from about 22:00 to 6:00 or 7:00, and Sundays and public holidays are quiet all day."
+      },
+      "why": {
+        "en": "Noise is a common reason for trouble with neighbours and landlords. Repeated noise can lead to a warning."
+      },
+      "steps": [
+        {
+          "en": "Keep music and TV at room volume at night."
+        },
+        {
+          "en": "Do drilling, vacuuming and moving furniture on working days."
+        },
+        {
+          "en": "Read your house rules (Hausordnung): some buildings add a midday rest."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Everyday noise is fine: showering, footsteps and children playing are part of normal life."
+        }
+      ],
+      "terms": [
+        "ruhezeit"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 3,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.immobilienscout24.de/wissen/mieten/ruhezeiten.html"
+      ],
+      "status": "verified"
+    }
+  ]
+}

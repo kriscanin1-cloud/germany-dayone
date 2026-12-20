@@ -1,0 +1,593 @@
+{
+  "tasks": [
+    {
+      "id": "landlord-confirmation",
+      "category": "status",
+      "title": {
+        "en": "Get the landlord confirmation"
+      },
+      "summary": {
+        "en": "For your Anmeldung you need a written confirmation from the landlord that you moved in (Wohnungsgeberbestätigung). A rental contract does not replace it."
+      },
+      "why": {
+        "en": "Without it the Bürgeramt cannot register you. Landlords are required by law to give it."
+      },
+      "steps": [
+        {
+          "en": "Ask the landlord, or the person they authorise, for the confirmation when you sign or get the keys."
+        },
+        {
+          "en": "Check it names the landlord, the move-in date, the address and everyone who moves in."
+        },
+        {
+          "en": "Take it to your registration appointment."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Your passport details for the landlord"
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Selling or giving an address only for registration, with nobody living there, is forbidden."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If the landlord refuses or is late, tell the registration office straight away."
+        }
+      ],
+      "next": [
+        "anmeldung"
+      ],
+      "terms": [
+        "wohnungsgeberbestaetigung",
+        "anmeldung"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bmg/__19.html",
+        "https://service.berlin.de/dienstleistung/120686/standort/122304/en/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rental-scams",
+      "category": "everyday",
+      "title": {
+        "en": "Spot fake flat listings"
+      },
+      "summary": {
+        "en": "Fake listings are a common trap. Never pay for a viewing, a key or a reservation, and never pay a deposit before you sign."
+      },
+      "why": {
+        "en": "A fake landlord can take your money and your ID data. People new to the city cannot easily check a street or a building."
+      },
+      "steps": [
+        {
+          "en": "Search the photos with a reverse image search, and a sentence from the text in a search engine."
+        },
+        {
+          "en": "Compare the rent with the local rent index (Mietspiegel). Far too cheap is a warning sign."
+        },
+        {
+          "en": "Only pay after a viewing and a signed contract."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "The \"landlord\" is abroad and will send the keys by post after you pay."
+        },
+        {
+          "en": "You are rushed: \"many others want it, pay today\"."
+        },
+        {
+          "en": "Payment through Airbnb, eBay or booking sites: they do not handle long-term rentals."
+        },
+        {
+          "en": "Do not send a copy of your ID by email."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "Tell your bank at once and ask it to recall the transfer."
+        },
+        {
+          "en": "Report it to the police, online is possible, and to the listing site."
+        }
+      ],
+      "next": [
+        "rent-deposit",
+        "find-housing"
+      ],
+      "terms": [
+        "kaution",
+        "mietvertrag"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 3,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rent-terms",
+      "category": "money",
+      "title": {
+        "en": "Read a rent listing: cold, warm and extra costs"
+      },
+      "summary": {
+        "en": "Kaltmiete is the base rent. Warmmiete adds heating and building costs. Electricity and internet usually come on top."
+      },
+      "why": {
+        "en": "Comparing base rents only makes flats look cheaper than they are."
+      },
+      "steps": [
+        {
+          "en": "Find both figures in the listing: Kaltmiete and Nebenkosten (or Warmmiete)."
+        },
+        {
+          "en": "Add electricity, internet and the broadcasting fee to get your real monthly cost."
+        },
+        {
+          "en": "Ask how high the deposit is: at most three months of base rent."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Missing warm rent or energy certificate in a listing is a warning sign."
+        }
+      ],
+      "next": [
+        "rent-deposit",
+        "utility-statement"
+      ],
+      "terms": [
+        "kaltmiete",
+        "warmmiete",
+        "nebenkosten"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 5,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__551.html",
+        "https://www.gesetze-im-internet.de/bgb/__556.html",
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rent-deposit",
+      "category": "money",
+      "title": {
+        "en": "Pay the deposit the right way"
+      },
+      "summary": {
+        "en": "The deposit (Kaution) is at most three months of base rent. You may pay it in three monthly parts, the first when the tenancy starts."
+      },
+      "why": {
+        "en": "Paying more, or paying early, is a common way to lose money."
+      },
+      "steps": [
+        {
+          "en": "Check the amount: at most three months of base rent, without heating and service costs."
+        },
+        {
+          "en": "Pay only after you sign the contract.",
+          "when": {
+            "en": "When the tenancy starts"
+          }
+        },
+        {
+          "en": "If you want, pay in three equal monthly parts."
+        },
+        {
+          "en": "Keep the transfer receipt."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The landlord must keep the deposit apart from their own money, in a bank account with interest. The interest is yours."
+        }
+      ],
+      "next": [
+        "move-in-handover"
+      ],
+      "terms": [
+        "kaution",
+        "kaltmiete"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__551.html",
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "schufa-copy",
+      "category": "money",
+      "title": {
+        "en": "Get your free credit report copy"
+      },
+      "summary": {
+        "en": "Many landlords ask for a SCHUFA credit report. You can get your own data free of charge, without a reason."
+      },
+      "why": {
+        "en": "If you just arrived, you may have no German credit history yet. Knowing what is on file helps you answer the landlord."
+      },
+      "steps": [
+        {
+          "en": "Request the free data copy (\"Datenkopie nach Art. 15 DSGVO\") on SCHUFA’s site.",
+          "cost": {
+            "en": "Free"
+          }
+        },
+        {
+          "en": "Do not send a copy of your ID by default: name, address and date of birth are enough."
+        },
+        {
+          "en": "Landlords often prefer a short credit certificate. That one costs money; decide if you need it."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Some sites charge for what you can get free. Check the label before you pay."
+        }
+      ],
+      "next": [
+        "rental-scams"
+      ],
+      "terms": [
+        "schufa"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/scoring",
+        "https://www.wg-gesucht.de/service/bonitaetscheck/schufa-fuer-vermieter"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "move-in-handover",
+      "category": "everyday",
+      "title": {
+        "en": "Record the flat’s condition when you move in"
+      },
+      "summary": {
+        "en": "Walk through the flat with the landlord and write down every defect, room by room. Both sign. Add photos."
+      },
+      "why": {
+        "en": "When you move out, this record is your proof of which damage was already there. It protects your deposit."
+      },
+      "steps": [
+        {
+          "en": "Go through each room: floors, walls, windows, doors, kitchen and bathroom."
+        },
+        {
+          "en": "Note every scratch, stain or broken part, and take dated photos."
+        },
+        {
+          "en": "Note the keys you receive."
+        },
+        {
+          "en": "Photograph the electricity, gas and water meters with their numbers."
+        },
+        {
+          "en": "Both sign the record and keep a copy."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A handover record is not required by law, but without it a dispute is your word against the landlord’s."
+        }
+      ],
+      "next": [
+        "electricity-internet"
+      ],
+      "terms": [
+        "uebergabeprotokoll",
+        "kaution"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.hausundgrund.de/wohnungsuebergabeprotokoll"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rent-brake-check",
+      "category": "money",
+      "title": {
+        "en": "Check if your rent is too high"
+      },
+      "summary": {
+        "en": "In cities with a tight housing market, new rents may be at most 10% above the local comparative rent. The rule runs until the end of 2029."
+      },
+      "why": {
+        "en": "If your rent breaks the rule, you may be able to pay less. A tenants’ association can check it."
+      },
+      "steps": [
+        {
+          "en": "Find out if your city has the rent brake (Mietpreisbremse)."
+        },
+        {
+          "en": "Compare your base rent with the local rent index (Mietspiegel)."
+        },
+        {
+          "en": "If it looks too high, get advice before you complain to the landlord."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Flats first rented out after 1 October 2014 are not covered."
+        }
+      ],
+      "next": [
+        "notice-period"
+      ],
+      "terms": [
+        "mietpreisbremse",
+        "kaltmiete"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "moveIn",
+        "fallbackOffsetDays": 45,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/verlaengerung-mietpreisbremse-2350648"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "utility-statement",
+      "category": "money",
+      "title": {
+        "en": "Check the yearly service-cost statement"
+      },
+      "summary": {
+        "en": "Once a year the landlord sends a statement of service costs (Nebenkostenabrechnung). You get money back or pay the difference."
+      },
+      "why": {
+        "en": "It is worth checking line by line. You have 12 months after you receive it to object."
+      },
+      "steps": [
+        {
+          "en": "Check the period, your share and each cost line."
+        },
+        {
+          "en": "Ask to see the receipts if something looks wrong."
+        },
+        {
+          "en": "Object in writing within 12 months of receiving it."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The landlord must send it within 12 months after the end of the billing period. If it comes later, the landlord usually cannot ask for more money."
+        }
+      ],
+      "terms": [
+        "nebenkosten",
+        "warmmiete"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 180,
+        "from": "moveIn",
+        "fallbackOffsetDays": 180,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__556.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "notice-period",
+      "category": "everyday",
+      "title": {
+        "en": "Know how to give notice on your flat"
+      },
+      "summary": {
+        "en": "Tenants usually give three months’ notice. It must reach the landlord in writing by the third working day of a month."
+      },
+      "why": {
+        "en": "Notice that arrives late or in the wrong form can cost you an extra month’s rent."
+      },
+      "steps": [
+        {
+          "en": "Check your contract for a fixed term or a waiver of notice (up to four years is allowed)."
+        },
+        {
+          "en": "Write the notice, sign it and send it so it arrives by the third working day of the month.",
+          "when": {
+            "en": "By the third working day of a month"
+          }
+        },
+        {
+          "en": "Keep proof that it arrived."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A furnished room in the landlord’s own flat has a shorter notice period."
+        },
+        {
+          "en": "Moving? Order mail forwarding from the post at least five working days ahead."
+        }
+      ],
+      "next": [
+        "utility-statement"
+      ],
+      "terms": [
+        "kuendigung",
+        "nachsendeauftrag"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 90,
+        "from": "moveIn",
+        "fallbackOffsetDays": 90,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__573c.html",
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-91-kuendigungfristen-fuer-wohnung-und-mietverhaeltnis-durch-mieter-und-vermieter/",
+        "https://www.verbraucherzentrale.nrw/wissen/vertraege-reklamation/kundenrechte/nachsendeauftrag-wann-er-sinnvoll-ist-und-was-sie-beachten-muessen-29305"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "letterbox-name",
+      "category": "everyday",
+      "title": {
+        "en": "Put your name on the letterbox"
+      },
+      "summary": {
+        "en": "Letters without a matching name on the letterbox can go back to the sender. Banks, offices and your tax ID all arrive by post."
+      },
+      "why": {
+        "en": "A missing name can delay official letters, bank cards and PINs."
+      },
+      "steps": [
+        {
+          "en": "Put your full name on the letterbox and the doorbell, as it appears in your passport."
+        },
+        {
+          "en": "In a shared flat, add your name next to the others."
+        },
+        {
+          "en": "A parcel card in the box means the item waits at the post office.",
+          "when": {
+            "en": "For 7 working days"
+          }
+        }
+      ],
+      "documents": [],
+      "next": [
+        "tax-id"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 1,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.deutschepost.de/de/hilfe-kundenservice/empfangen/zustellung.html"
+      ],
+      "status": "verified"
+    }
+  ]
+}
