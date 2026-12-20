@@ -1212,6 +1212,330 @@
         "https://www.verbraucherzentrale.nrw/wissen/vertraege-reklamation/kundenrechte/nachsendeauftrag-wann-er-sinnvoll-ist-und-was-sie-beachten-muessen-29305"
       ],
       "status": "verified"
+    },
+    {
+      "id": "probezeit",
+      "term": "Probezeit",
+      "say": "pro-BE-tsite",
+      "short": {
+        "en": "Trial period at the start of a job."
+      },
+      "explain": {
+        "en": "It exists only if your contract says so. During it either side can end the job with two weeks’ notice. Up to six months is customary."
+      },
+      "seeAlso": [
+        "kuendigung"
+      ],
+      "tasks": [
+        "probation-notice"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.ihk.de/rhein-neckar/recht/arbeitsrecht/arbeitsrecht-a-z/probezeit-7040746"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arbeitsvertrag",
+      "term": "Arbeitsvertrag",
+      "say": "AR-bites-fer-trahg",
+      "short": {
+        "en": "Employment contract."
+      },
+      "explain": {
+        "en": "The employer must put the main terms in writing and sign them. Check pay, working hours, leave and probation."
+      },
+      "seeAlso": [
+        "probezeit"
+      ],
+      "tasks": [
+        "employment-contract-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/nachwg/__2.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mindestlohn",
+      "term": "Mindestlohn",
+      "say": "MIN-dest-lohn",
+      "short": {
+        "en": "The statutory minimum wage."
+      },
+      "explain": {
+        "en": "It is €13.90 gross an hour in 2026 and €14.60 from January 2027. It applies to nearly all employees."
+      },
+      "seeAlso": [
+        "minijob"
+      ],
+      "tasks": [
+        "min-wage-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "minijob",
+      "term": "Minijob",
+      "say": "MI-ni-job",
+      "short": {
+        "en": "A job with a low monthly earnings limit."
+      },
+      "explain": {
+        "en": "The limit is €603 a month in 2026 and €633 from 2027. It moves with the minimum wage."
+      },
+      "seeAlso": [
+        "mindestlohn"
+      ],
+      "tasks": [
+        "minijob-limits"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arbeitsunfaehigkeit",
+      "term": "Arbeitsunfähigkeitsbescheinigung",
+      "say": "AR-bites-oon-fay-ig-kites-be-shy-ni-goong",
+      "short": {
+        "en": "Sick note (AU)."
+      },
+      "explain": {
+        "en": "From the fourth day of illness you usually need one. The doctor sends it electronically to your insurer, and your employer retrieves it."
+      },
+      "seeAlso": [
+        "hausarzt",
+        "krankenkasse"
+      ],
+      "tasks": [
+        "sick-leave"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/krankschreibung-beim-arzt-was-sie-dazu-wissen-sollten-65488"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "urlaubsanspruch",
+      "term": "Urlaubsanspruch",
+      "say": "OOR-lowps-an-shprookh",
+      "short": {
+        "en": "Your right to paid annual leave."
+      },
+      "explain": {
+        "en": "By law at least 24 Werktage a year, which is 20 days on a five-day week. The full entitlement starts after six months."
+      },
+      "seeAlso": [
+        "probezeit"
+      ],
+      "tasks": [
+        "annual-leave"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/burlg/BJNR000020963.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kirchensteuer",
+      "term": "Kirchensteuer",
+      "say": "KIR-khen-shtoy-er",
+      "short": {
+        "en": "Church tax."
+      },
+      "explain": {
+        "en": "Members of a church that collects tax pay it on top of wage tax. Your employer deducts it. Leaving the church ends it."
+      },
+      "seeAlso": [
+        "steuerklasse"
+      ],
+      "tasks": [
+        "church-tax"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99102036011002/herausgeber/RP-237873234/region/070000000000"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "steuererklaerung",
+      "term": "Steuererklärung",
+      "say": "SHTOY-er-er-kle-roong",
+      "short": {
+        "en": "Tax return."
+      },
+      "explain": {
+        "en": "Some employees must file one, others can file voluntarily and often get money back. Voluntary returns can go back four years."
+      },
+      "seeAlso": [
+        "elster",
+        "finanzamt"
+      ],
+      "tasks": [
+        "tax-return-basics"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/steuerinfos/weitere-themen/steuererklaerung/abgabepflichten-und-fristen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "anerkennung",
+      "term": "Anerkennung",
+      "say": "AN-er-ken-noong",
+      "short": {
+        "en": "Official recognition of a foreign qualification."
+      },
+      "explain": {
+        "en": "For some professions you need it to work. The procedure usually takes three to four months."
+      },
+      "tasks": [
+        "recognition-of-qualifications"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.anerkennung-in-deutschland.de/html/de/pro/anerkennungsverfahren.php"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "studienkolleg",
+      "term": "Studienkolleg",
+      "say": "SHTOO-dee-en-ko-leg",
+      "short": {
+        "en": "Preparatory course for university."
+      },
+      "explain": {
+        "en": "For students whose school certificate does not qualify them directly. It ends with the Feststellungsprüfung."
+      },
+      "seeAlso": [
+        "feststellungspruefung"
+      ],
+      "tasks": [
+        "studienkolleg-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.daad.de/de/in-deutschland-studieren/voraussetzungen/studienkollegs/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "feststellungspruefung",
+      "term": "Feststellungsprüfung",
+      "say": "FEST-shtel-oongs-prue-foong",
+      "short": {
+        "en": "The final exam of the Studienkolleg."
+      },
+      "explain": {
+        "en": "Passing it gives access to study in Germany. Make sure your target university accepts it."
+      },
+      "seeAlso": [
+        "studienkolleg"
+      ],
+      "tasks": [
+        "studienkolleg-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.daad.de/de/in-deutschland-studieren/voraussetzungen/studienkollegs/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kita",
+      "term": "Kita",
+      "say": "KEE-ta",
+      "short": {
+        "en": "Day care centre for young children."
+      },
+      "explain": {
+        "en": "Short for Kindertagesstätte. Children have a right to a place from their first birthday until school."
+      },
+      "seeAlso": [
+        "jugendamt"
+      ],
+      "tasks": [
+        "kita-application"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/sgb_8/__24.html",
+        "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "jugendamt",
+      "term": "Jugendamt",
+      "say": "YOO-gent-amt",
+      "short": {
+        "en": "Youth welfare office."
+      },
+      "explain": {
+        "en": "Helps with finding a Kita place or a childminder, and with other family matters."
+      },
+      "seeAlso": [
+        "kita"
+      ],
+      "tasks": [
+        "kita-application"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "schulpflicht",
+      "term": "Schulpflicht",
+      "say": "SHOOL-pflikht",
+      "short": {
+        "en": "Compulsory schooling."
+      },
+      "explain": {
+        "en": "Children must go to school from age 6. Full-time schooling lasts 9 to 10 years depending on the state."
+      },
+      "tasks": [
+        "school-enrolment"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/ankommen-bleiben/familie/schulsystem"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "stossluften",
+      "term": "Stoßlüften",
+      "say": "SHTOHS-luef-ten",
+      "short": {
+        "en": "Airing a room with wide-open windows for a short time."
+      },
+      "explain": {
+        "en": "Open the windows wide for a few minutes, several times a day. It works better against damp than a tilted window."
+      },
+      "tasks": [
+        "arrival-ventilation"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-lueften-schimmelbildung-vermeiden"
+      ],
+      "status": "verified"
     }
   ]
 }

@@ -410,6 +410,839 @@
         "https://www.make-it-in-germany.com/de/leben-in-deutschland/deutsch-lernen/integrationskurse"
       ],
       "status": "verified"
+    },
+    {
+      "id": "employment-contract-check",
+      "category": "status",
+      "title": {
+        "en": "Check your written employment terms"
+      },
+      "summary": {
+        "en": "Your employer must give you the main terms of your job in writing and signed. Check them against what you agreed."
+      },
+      "why": {
+        "en": "The paper is your proof of pay, hours, leave and notice. If something is missing, ask early."
+      },
+      "steps": [
+        {
+          "en": "Check names, pay and working hours.",
+          "when": {
+            "en": "On your first day"
+          }
+        },
+        {
+          "en": "Check start date, workplace, job description and probation period.",
+          "when": {
+            "en": "Within 7 days of starting"
+          }
+        },
+        {
+          "en": "Check leave, training, pension scheme and how to give notice.",
+          "when": {
+            "en": "Within one month of starting"
+          }
+        },
+        {
+          "en": "Keep your signed copy."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "If you already got a written contract with all these terms, the employer does not need to repeat them."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The law excludes proof in electronic form only. A signed paper record is the safe form."
+        }
+      ],
+      "next": [
+        "probation-notice",
+        "annual-leave"
+      ],
+      "terms": [
+        "arbeitsvertrag"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/nachwg/__2.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "probation-notice",
+      "category": "status",
+      "title": {
+        "en": "Know your probation period"
+      },
+      "summary": {
+        "en": "A probation period exists only if your contract says so. During it, either side can end the job with two weeks’ notice."
+      },
+      "why": {
+        "en": "The notice period in probation is shorter than in a normal job."
+      },
+      "steps": [
+        {
+          "en": "Find the probation clause in your contract and note its end date."
+        },
+        {
+          "en": "Know that no reason is needed from either side during probation, but a dismissal may not be discriminatory."
+        },
+        {
+          "en": "Plan your first months with that notice period in mind."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Up to six months is customary. Longer gives no extra advantage, since general dismissal protection applies after six months anyway."
+        }
+      ],
+      "next": [
+        "annual-leave"
+      ],
+      "terms": [
+        "probezeit",
+        "kuendigung"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.ihk.de/rhein-neckar/recht/arbeitsrecht/arbeitsrecht-a-z/probezeit-7040746"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "min-wage-check",
+      "category": "money",
+      "title": {
+        "en": "Check you earn at least the minimum wage"
+      },
+      "summary": {
+        "en": "The statutory minimum wage is €13.90 gross an hour in 2026 and €14.60 from 1 January 2027."
+      },
+      "why": {
+        "en": "It applies to nearly all employees. If you are paid less, you can ask for more."
+      },
+      "steps": [
+        {
+          "en": "Divide your gross monthly pay by your monthly hours and compare with the minimum wage."
+        },
+        {
+          "en": "Trainees, self-employed people and volunteers are named exceptions."
+        },
+        {
+          "en": "If you are paid less, raise it with your employer in writing."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The Minijob limit moves with the minimum wage: €603 a month in 2026 and €633 from 2027."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If your employer does not pay it, a trade union or a counselling centre can help."
+        }
+      ],
+      "next": [
+        "payslip-check"
+      ],
+      "terms": [
+        "mindestlohn"
+      ],
+      "block": "B02",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "minijob-limits",
+      "category": "money",
+      "title": {
+        "en": "Know the Minijob earnings limit"
+      },
+      "summary": {
+        "en": "A Minijob is a job up to €603 a month in 2026 and €633 from 2027. The limit moves with the minimum wage."
+      },
+      "why": {
+        "en": "It decides which rules apply to your pay and your payslip."
+      },
+      "steps": [
+        {
+          "en": "Check your monthly pay against the limit."
+        },
+        {
+          "en": "Remember that the limit is an average over the year: €7,236 a year in 2026 and €7,596 in 2027."
+        },
+        {
+          "en": "Above the limit up to €2,000 a month, a Midijob scale applies."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The lower Midijob threshold becomes €633.01 in 2027. The upper limit stays at €2,000."
+        }
+      ],
+      "terms": [
+        "minijob"
+      ],
+      "block": "B02",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "payslip-check",
+      "category": "money",
+      "title": {
+        "en": "Read your first payslip"
+      },
+      "summary": {
+        "en": "Your payslip shows gross pay, tax class and deductions. Check the tax class and that your hours and pay match your contract."
+      },
+      "why": {
+        "en": "It shows what you are paid and what is deducted."
+      },
+      "steps": [
+        {
+          "en": "Check gross pay against your contract and your hours."
+        },
+        {
+          "en": "Check the tax class: single people are usually in class I."
+        },
+        {
+          "en": "Check church tax if you belong to a church."
+        },
+        {
+          "en": "Keep every payslip: you need them for your tax return."
+        }
+      ],
+      "documents": [],
+      "next": [
+        "tax-return-basics"
+      ],
+      "terms": [
+        "steuerklasse",
+        "kirchensteuer"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [
+        "tax-class-check"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/steuerinfos/privatpersonen/arbeitnehmende/lohnsteuerklassen",
+        "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99102036011002/herausgeber/RP-237873234/region/070000000000"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "annual-leave",
+      "category": "everyday",
+      "title": {
+        "en": "Know your annual leave"
+      },
+      "summary": {
+        "en": "By law you get at least 24 working days of leave a year on a six-day week, which is 20 days on a five-day week. Contracts may give more."
+      },
+      "why": {
+        "en": "Leave must be taken within the calendar year, with limited carry-over."
+      },
+      "steps": [
+        {
+          "en": "Check how many leave days your contract gives you."
+        },
+        {
+          "en": "Know the full entitlement starts after six months. Before that you get one twelfth for each full month."
+        },
+        {
+          "en": "Take leave in the calendar year. It carries over only for urgent reasons, and then only to the first three months of the next year."
+        },
+        {
+          "en": "If your job ends, unused leave is paid out."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Days when a doctor’s note proves you were ill are not deducted from your leave."
+        }
+      ],
+      "next": [
+        "sick-leave"
+      ],
+      "terms": [
+        "urlaubsanspruch",
+        "probezeit"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/burlg/BJNR000020963.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "working-hours",
+      "category": "everyday",
+      "title": {
+        "en": "Know the working time rules"
+      },
+      "summary": {
+        "en": "A normal working day is at most 8 hours, up to 10 if the average stays at 8. Breaks and rest times are fixed by law."
+      },
+      "why": {
+        "en": "The rules set your daily limit, your breaks and your rest between shifts."
+      },
+      "steps": [
+        {
+          "en": "Expect a break of at least 30 minutes after more than six hours, and at least 45 minutes after more than nine."
+        },
+        {
+          "en": "Expect at least 11 hours of rest between two working days."
+        },
+        {
+          "en": "Know that work on Sundays and public holidays is generally not allowed, with exceptions for some jobs."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Breaks can be split into parts of at least 15 minutes. Nobody may work more than six hours in a row without a break."
+        }
+      ],
+      "terms": [
+        "arbeitsvertrag"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/arbzg/BJNR117100994.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "sick-leave",
+      "category": "everyday",
+      "title": {
+        "en": "Report sickness the right way"
+      },
+      "summary": {
+        "en": "Tell your employer straight away that you are ill. From the fourth day you usually need a doctor’s note, and the doctor sends it electronically."
+      },
+      "why": {
+        "en": "The rules decide when you need a doctor’s note and who gets it."
+      },
+      "steps": [
+        {
+          "en": "Tell your employer immediately, in the way your company expects."
+        },
+        {
+          "en": "Visit the doctor if you are ill longer than three days. Employers may ask for the note from day one.",
+          "when": {
+            "en": "From day 4 at the latest"
+          }
+        },
+        {
+          "en": "Your doctor sends the note to your insurer, and your employer retrieves it. You get a paper copy for yourself."
+        },
+        {
+          "en": "You must still report your illness yourself."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "For mild illness, a doctor who knows you may issue a sick note by phone for up to 5 days. There is no right to one."
+        }
+      ],
+      "next": [
+        "family-doctor"
+      ],
+      "terms": [
+        "arbeitsunfaehigkeit"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [
+        "health-insurance"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/krankschreibung-beim-arzt-was-sie-dazu-wissen-sollten-65488"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "church-tax",
+      "category": "money",
+      "title": {
+        "en": "Know about church tax"
+      },
+      "summary": {
+        "en": "If you belong to a church that collects tax, it is taken from your pay together with income tax. Leaving ends the tax."
+      },
+      "why": {
+        "en": "It is deducted with your wage tax, and the amount depends on your church membership."
+      },
+      "steps": [
+        {
+          "en": "Check your payslip for a church tax line."
+        },
+        {
+          "en": "Your employer gets the church tax data from the tax authority."
+        },
+        {
+          "en": "To leave your church, declare it at the office your state names, which tells your registration office. You do not need to notify the tax office."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Leaving may cost a fee, which depends on the state."
+        }
+      ],
+      "terms": [
+        "kirchensteuer"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 45,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99102036011002/herausgeber/RP-237873234/region/070000000000"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tax-return-basics",
+      "category": "money",
+      "title": {
+        "en": "Know if you must file a tax return"
+      },
+      "summary": {
+        "en": "Many employees must file a tax return, for example with a second job. Others can file voluntarily and often get money back."
+      },
+      "why": {
+        "en": "Missing a required return can bring a surcharge and an estimated tax bill. A voluntary return can be filed up to four years back."
+      },
+      "steps": [
+        {
+          "en": "Check whether you must file: for example tax class VI, tax-free benefits above €410, or other income."
+        },
+        {
+          "en": "Required returns are due on 31 July of the following year, or later with a tax advisor."
+        },
+        {
+          "en": "Voluntary: you have four years after the end of the tax year."
+        },
+        {
+          "en": "File online through ELSTER."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A voluntary return may pay off if you did not work all year, your pay varied, or you had work expenses."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The tax office does not remind you. Check your duty yourself."
+        }
+      ],
+      "next": [
+        "elster-account"
+      ],
+      "terms": [
+        "steuererklaerung",
+        "elster"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 90,
+        "hard": false
+      },
+      "dependsOn": [
+        "payslip-check"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/steuerinfos/weitere-themen/steuererklaerung/abgabepflichten-und-fristen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "recognition-of-qualifications",
+      "category": "status",
+      "title": {
+        "en": "Get your qualification recognised"
+      },
+      "summary": {
+        "en": "Some professions in Germany need an official recognition of your foreign degree or training. For others it helps your job search and pay."
+      },
+      "why": {
+        "en": "The procedure takes about three to four months, so start early."
+      },
+      "steps": [
+        {
+          "en": "Find the reference profession and the responsible authority with the Anerkennungs-Finder."
+        },
+        {
+          "en": "Get advice on the procedure and on funding."
+        },
+        {
+          "en": "Apply to the competent authority. You can apply from abroad."
+        },
+        {
+          "en": "Wait for the decision (Bescheid). If recognition is partial, a compensation measure may be possible."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Skilled workers from non-EU countries can request a faster procedure of about two months through the employer."
+        },
+        {
+          "en": "For degrees in non-regulated professions, a degree evaluation (Zeugnisbewertung) applies instead."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Costs vary widely and can be several hundred euros, plus translations."
+        }
+      ],
+      "next": [
+        "chancenkarte-job-switch"
+      ],
+      "terms": [
+        "anerkennung"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work",
+          "chancenkarte"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.anerkennung-in-deutschland.de/html/de/pro/anerkennungsverfahren.php",
+        "https://www.make-it-in-germany.com/de/visum-aufenthalt/arten/blaue-karte-eu"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kita-application",
+      "category": "people",
+      "title": {
+        "en": "Apply for a Kita place"
+      },
+      "summary": {
+        "en": "Children have a legal right to day care from their first birthday until school. You apply through your state’s Kita portal or the Jugendamt."
+      },
+      "why": {
+        "en": "Places are limited in many cities, so apply early."
+      },
+      "steps": [
+        {
+          "en": "Find your state’s Kita portal, such as Berlin’s Kita-Navigator or NRW’s KiTa-Finder."
+        },
+        {
+          "en": "Ask your local Jugendamt for placement help and for childminding (Tagespflege) options."
+        },
+        {
+          "en": "Apply as soon as you have an address."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Before the first birthday there is a right to a place only if the child needs it or the parents work, study or look for work."
+        },
+        {
+          "en": "From the third birthday the right is to a Kita place."
+        }
+      ],
+      "next": [
+        "kindergeld-apply"
+      ],
+      "terms": [
+        "kita",
+        "jugendamt"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 21,
+        "from": "moveIn",
+        "fallbackOffsetDays": 21,
+        "hard": false
+      },
+      "dependsOn": [
+        "anmeldung"
+      ],
+      "appliesTo": {
+        "purposes": "all",
+        "match": {
+          "household": [
+            "children"
+          ]
+        }
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/sgb_8/__24.html",
+        "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "school-enrolment",
+      "category": "people",
+      "title": {
+        "en": "Enrol your child in school"
+      },
+      "summary": {
+        "en": "Children must go to school from age 6. The school authority invites you and decides on placement with the school head."
+      },
+      "why": {
+        "en": "School is compulsory, and rules differ by state."
+      },
+      "steps": [
+        {
+          "en": "Watch for the invitation from the local school authority (Schulamt)."
+        },
+        {
+          "en": "Ask the school or the authority about German-support classes."
+        },
+        {
+          "en": "Expect a trial period if your child does not yet speak enough German."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Full-time school is compulsory for 9 to 10 years, depending on the state. Most schools are state-run and free."
+        }
+      ],
+      "next": [
+        "kita-application"
+      ],
+      "terms": [
+        "schulpflicht"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 21,
+        "from": "moveIn",
+        "fallbackOffsetDays": 21,
+        "hard": false
+      },
+      "dependsOn": [
+        "anmeldung"
+      ],
+      "appliesTo": {
+        "purposes": "all",
+        "match": {
+          "household": [
+            "children"
+          ]
+        }
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/ankommen-bleiben/familie/schulsystem"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "studienkolleg-check",
+      "category": "status",
+      "title": {
+        "en": "Check if you need a Studienkolleg"
+      },
+      "summary": {
+        "en": "If your school certificate does not qualify you for German universities, you take a preparatory course (Studienkolleg) first."
+      },
+      "why": {
+        "en": "You need to plan it before you apply to a degree programme."
+      },
+      "steps": [
+        {
+          "en": "Check how Germany rates your certificate in the DAAD admissions database."
+        },
+        {
+          "en": "If needed, apply for the Studienkolleg through your target university or uni-assist."
+        },
+        {
+          "en": "Plan to reach language level C1 and pass the Feststellungsprüfung at the end."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "State Studienkollegs are usually free, private ones often charge fees. Ask the university first which Studienkolleg it accepts."
+        },
+        {
+          "en": "Very good performance can shorten the course to one semester."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Private providers can prepare you, but check that your target university accepts the Feststellungsprüfung you take."
+        }
+      ],
+      "next": [
+        "university-enrolment"
+      ],
+      "terms": [
+        "studienkolleg"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "study"
+        ],
+        "euCitizen": false
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.daad.de/de/in-deutschland-studieren/voraussetzungen/studienkollegs/"
+      ],
+      "status": "verified"
     }
   ]
 }
