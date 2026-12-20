@@ -347,6 +347,379 @@
         "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/so-funktioniert-die-echtzeitueberweisung-in-10-sekunden-102485"
       ],
       "status": "verified"
+    },
+    {
+      "id": "keep-your-number",
+      "category": "everyday",
+      "title": {
+        "en": "Keep your phone number when you switch"
+      },
+      "summary": {
+        "en": "You can take your number to a new provider. Since 1 December 2021 this is free, for mobile and landline numbers."
+      },
+      "why": {
+        "en": "You keep the number people already know."
+      },
+      "steps": [
+        {
+          "en": "Order the number transfer through your new provider, not your old one."
+        },
+        {
+          "en": "Check that your name, address, birth date and number match your old provider’s records."
+        },
+        {
+          "en": "Mobile numbers can move before the old contract ends. You pay the old contract until its end date."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "You can ask for the transfer up to one month after the old contract ends. Your contract may allow longer."
+        },
+        {
+          "en": "The transfer must happen on the agreed day, or at the latest the next working day."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A landline number only moves with you if the area code stays the same."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "Charged for the transfer? Contact the Bundesnetzagentur."
+        }
+      ],
+      "next": [
+        "switch-provider-gap"
+      ],
+      "terms": [
+        "rufnummernmitnahme"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "moveIn",
+        "fallbackOffsetDays": 45,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html",
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/umzug-die-rechte-der-telefon-und-internetkunden-11034"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "switch-provider-gap",
+      "category": "everyday",
+      "title": {
+        "en": "Switch provider without losing your line"
+      },
+      "summary": {
+        "en": "A short break on the day of the switch is allowed. If the line is down for more than a day, tell your new provider at once."
+      },
+      "why": {
+        "en": "Knowing the limits helps you ask for the right thing when something goes wrong."
+      },
+      "steps": [
+        {
+          "en": "If the line is down for more than one day, call the new provider at once."
+        },
+        {
+          "en": "You can claim compensation if the service is down for more than one working day through no fault of yours, or if a provider misses an agreed appointment."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Compensation is up to €10 per working day or missed appointment, or 20% of the monthly fee if that is more."
+        },
+        {
+          "en": "If you started the switch on time, the old provider must keep serving you until it is done. It may charge half the daily price for that time."
+        },
+        {
+          "en": "The new provider can bill you only after the switch worked."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "These switch rules do not apply if you move to a new address."
+        }
+      ],
+      "next": [
+        "internet-contract-rights"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 45,
+        "from": "moveIn",
+        "fallbackOffsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "move-phone-contract",
+      "category": "everyday",
+      "title": {
+        "en": "Take your internet contract to a new home"
+      },
+      "summary": {
+        "en": "Moving does not start a new 24-month term. If your provider cannot deliver the agreed service at the new address, you can cancel with one month’s notice."
+      },
+      "why": {
+        "en": "You do not pay twice or stay tied to a line you cannot use."
+      },
+      "steps": [
+        {
+          "en": "Ask your provider early whether it can serve the new address. Allow about three weeks for an answer."
+        },
+        {
+          "en": "If it can, order the move for the date you move."
+        },
+        {
+          "en": "If it cannot, cancel with one month’s notice, effective at the end of a calendar month."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Cancel by registered mail (Einwurf-Einschreiben), in your customer login, or by email with a signed letter attached."
+        },
+        {
+          "en": "The provider may charge a moving fee. It cannot be higher than the fee for a new connection."
+        },
+        {
+          "en": "If the agreed minimum speed is not reached at the new address, you can cancel and do not have to accept a cheaper tariff."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "If the provider can serve the new address, you keep paying until the contract ends."
+        }
+      ],
+      "next": [
+        "keep-your-number"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": -14,
+        "from": "moveIn",
+        "fallbackOffsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/umzug-die-rechte-der-telefon-und-internetkunden-11034",
+        "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "cancel-online-button",
+      "category": "everyday",
+      "title": {
+        "en": "Cancel online contracts with the cancel button"
+      },
+      "summary": {
+        "en": "Shops and services that let you sign up online must offer a cancel button on their site. Look for \"Verträge hier kündigen\"."
+      },
+      "why": {
+        "en": "You do not need a letter or a phone call to end a monthly subscription."
+      },
+      "steps": [
+        {
+          "en": "Find the button on the provider’s website. It must always be easy to reach."
+        },
+        {
+          "en": "Fill in the form: your name, the contract and the date you want it to end."
+        },
+        {
+          "en": "Press the second button, \"jetzt kündigen\", then save the confirmation."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The provider must confirm your cancellation right away by email, with the content, the time it arrived and the end date."
+        },
+        {
+          "en": "If you leave the date empty, the contract ends at the earliest possible date."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The rule does not cover bank and other financial services."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "No button, or the button does not work? You can cancel at any time without a notice period."
+        }
+      ],
+      "terms": [
+        "kuendigungsbutton"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__312k.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "account-security",
+      "category": "everyday",
+      "title": {
+        "en": "Protect your online accounts"
+      },
+      "summary": {
+        "en": "Use a different long password for every account and switch on two-factor login, especially for email."
+      },
+      "why": {
+        "en": "A hacked account can send scam messages and money requests to your contacts."
+      },
+      "steps": [
+        {
+          "en": "Make a new password for each account. The Verbraucherzentrale says at least 14 characters."
+        },
+        {
+          "en": "Use a password manager and protect it with one strong master password and two-factor login."
+        },
+        {
+          "en": "Turn on two-factor login wherever it is offered, and store the backup codes safely."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Do not use security questions for recovery. The answers are often easy to find on social media."
+        },
+        {
+          "en": "After a data leak, change the passwords of the affected accounts."
+        },
+        {
+          "en": "Use separate email addresses for private mail, shopping and online banking."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Replacing letters with numbers (\"Passw0rt\") is not safe."
+        },
+        {
+          "en": "Never give a password or PIN to anyone."
+        }
+      ],
+      "next": [
+        "fake-messages"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/93920"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "advertising-calls",
+      "category": "everyday",
+      "title": {
+        "en": "Stop unwanted advertising calls"
+      },
+      "summary": {
+        "en": "Advertising calls to consumers are allowed only with your consent given before the call. You can withdraw consent at any time."
+      },
+      "why": {
+        "en": "You can end the calls and report the caller."
+      },
+      "steps": [
+        {
+          "en": "Ask who is calling and where they got your number."
+        },
+        {
+          "en": "Write down date, time, the number shown and the name of the caller."
+        },
+        {
+          "en": "Report it to the Bundesnetzagentur with its online complaint form. Add emails, call lists or contract papers if you have them."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Fines can be up to €300,000. A hidden or faked caller number is fined as well."
+        },
+        {
+          "en": "A missed call that never connected is not an unlawful advertising call."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Do not agree to a contract on the phone. A phone contract still needs your confirmation in writing to take effect."
+        },
+        {
+          "en": "The Bundesnetzagentur cannot name a caller who hid the number, and it does not claim damages for you."
+        }
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesnetzagentur.de/DE/Vportal/TK/Aerger/Faelle/UEW/start.html?r=1",
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
+      ],
+      "status": "verified"
     }
   ]
 }

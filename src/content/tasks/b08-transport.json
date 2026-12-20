@@ -339,6 +339,269 @@
         "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektrofahrzeuge/e-scooter/"
       ],
       "status": "verified"
+    },
+    {
+      "id": "sparpreis-vs-flexpreis",
+      "category": "everyday",
+      "title": {
+        "en": "Choose between Sparpreis and Flexpreis"
+      },
+      "summary": {
+        "en": "Sparpreis is cheaper but tied to one train. Flexpreis is dearer and lets you take any train on the day."
+      },
+      "why": {
+        "en": "The cheaper ticket can cost more if you miss the train and cannot change it."
+      },
+      "steps": [
+        {
+          "en": "Book Sparpreis only when your time is fixed."
+        },
+        {
+          "en": "Take Flexpreis when your time can change."
+        },
+        {
+          "en": "Check the cancel and change rules on bahn.de before you pay."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Free cancellation within 3 hours of booking, for all tiers."
+        },
+        {
+          "en": "BahnCard 25 or 50 gives 25% on Sparpreis and Super Sparpreis. On Flexpreis it gives 25% or 50%."
+        },
+        {
+          "en": "Children up to 14 ride free with a passenger aged 15 or older, if declared at booking."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Super Sparpreis cannot be changed or cancelled."
+        },
+        {
+          "en": "Sparpreis costs €10 to change or cancel until the day before. From the first travel day it is not possible."
+        },
+        {
+          "en": "Flexpreis is free to cancel until the day before the first day, then €30."
+        }
+      ],
+      "next": [
+        "ticket-inspection"
+      ],
+      "terms": [
+        "sparpreis"
+      ],
+      "block": "B08",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 20,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/faq/pk/angebot/sparpreis/sparpreis"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "winter-tyres",
+      "category": "everyday",
+      "title": {
+        "en": "Fit winter tyres when roads are wintry"
+      },
+      "summary": {
+        "en": "Germany has no fixed date. Winter tyres are required whenever roads are icy, snowy, slushy or have hoarfrost."
+      },
+      "why": {
+        "en": "Driving on wintry roads without them is fined."
+      },
+      "steps": [
+        {
+          "en": "Fit winter tyres on all four wheels before the first cold weeks."
+        },
+        {
+          "en": "Check the sidewall for the mountain-and-snowflake symbol (Alpine symbol)."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Tyres with only the \"M+S\" marking no longer count in winter conditions."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The fine is €60, or €80 if you block others, plus one point. The keeper can be fined €75 and one point too."
+        }
+      ],
+      "next": [
+        "car-liability-insurance"
+      ],
+      "terms": [
+        "winterreifenpflicht"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/reifen/sicherheit/winterreifenpflicht-deutschland/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rescue-lane",
+      "category": "everyday",
+      "title": {
+        "en": "Make room for rescue vehicles in a traffic jam"
+      },
+      "summary": {
+        "en": "On motorways, and on roads outside towns with at least two lanes each way, drivers must open a lane in a jam. This is the Rettungsgasse."
+      },
+      "why": {
+        "en": "Ambulances and police need a free path through the jam."
+      },
+      "steps": [
+        {
+          "en": "As soon as traffic slows to walking pace or stops, form a free lane."
+        },
+        {
+          "en": "The lane runs between the far-left lane and the lane next to it."
+        }
+      ],
+      "documents": [],
+      "terms": [
+        "rettungsgasse"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/stvo_2013/__11.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "drink-driving-car",
+      "category": "everyday",
+      "title": {
+        "en": "Know the alcohol limit for driving"
+      },
+      "summary": {
+        "en": "At 0.5 per mille in the blood, or 0.25 mg per litre of breath, driving is an offence in Germany. Novice drivers and everyone under 21 must not drink at all."
+      },
+      "why": {
+        "en": "Driving over the limit is an administrative offence with fines of up to €3,000."
+      },
+      "steps": [
+        {
+          "en": "Do not drive after drinking. Plan your way home before you go out."
+        },
+        {
+          "en": "If you are under 21 or in the probation period of your licence, drink nothing before you drive."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "The fine can be up to €3,000. For drivers under 21 and in the probation period the same rule covers THC."
+        },
+        {
+          "en": "Cycling has its own limit. See the bike card."
+        }
+      ],
+      "next": [
+        "bike-rules"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/stvg/__24a.html",
+        "https://www.gesetze-im-internet.de/stvg/__24c.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "car-liability-insurance",
+      "category": "money",
+      "title": {
+        "en": "Insure a car before you drive it"
+      },
+      "summary": {
+        "en": "The keeper of a car based in Germany must have liability insurance. It pays for damage the car causes to other people."
+      },
+      "why": {
+        "en": "It is a legal duty for every keeper."
+      },
+      "steps": [
+        {
+          "en": "Get quotes from several insurers and compare the cover, not only the price."
+        },
+        {
+          "en": "Keep the insurance running for as long as the car is in use."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The policy covers injury to people, damage to property and financial loss caused by using the car."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "This card gives general information about the legal duty. It does not recommend an insurer."
+        }
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/pflvg/__1.html"
+      ],
+      "status": "verified"
     }
   ]
 }

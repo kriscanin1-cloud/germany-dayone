@@ -588,6 +588,603 @@
         "https://www.deutschepost.de/de/hilfe-kundenservice/empfangen/zustellung.html"
       ],
       "status": "verified"
+    },
+    {
+      "id": "rental-application-data",
+      "category": "everyday",
+      "title": {
+        "en": "Know what a landlord may ask you"
+      },
+      "summary": {
+        "en": "Landlords may ask for some data, but only what they need, and later in the process. A copy of your ID is not allowed."
+      },
+      "why": {
+        "en": "Applicants often hand over far more than necessary. Knowing the limits protects your data."
+      },
+      "steps": [
+        {
+          "en": "At the viewing give your name and address. Show your ID if asked, but do not let them copy it.",
+          "when": {
+            "en": "Viewing"
+          }
+        },
+        {
+          "en": "Once you say you want the flat, they may ask how many people move in, your employer and job, net income and pets.",
+          "when": {
+            "en": "After you show interest"
+          }
+        },
+        {
+          "en": "Only the landlord who has chosen you may ask for proof of income and creditworthiness, before signing. Black out unneeded details.",
+          "when": {
+            "en": "Before you sign"
+          }
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Not allowed: marital status, religion, nationality, criminal record, plans for marriage or children, or a copy of your ID."
+        },
+        {
+          "en": "The landlord may not demand the full SCHUFA report. You can give just the proof of creditworthiness."
+        }
+      ],
+      "next": [
+        "schufa-copy",
+        "rental-scams"
+      ],
+      "terms": [
+        "selbstauskunft",
+        "schufa"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 3,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.datenschutzkonferenz-online.de/media/oh/2024-01-24_DSK-OH_Mietinteresse_V1.0.pdf",
+        "https://www.verbraucherzentrale.de/scoring"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rent-increase-rules",
+      "category": "money",
+      "title": {
+        "en": "Know when your rent can go up"
+      },
+      "summary": {
+        "en": "In an ordinary lease the landlord can raise rent to the local comparative rent, but not by more than 20% in three years, or 15% in tight markets."
+      },
+      "why": {
+        "en": "A rent increase letter does not take effect on its own. You can check it first."
+      },
+      "steps": [
+        {
+          "en": "Check that your rent has stayed unchanged for 15 months and that the last increase was over a year ago."
+        },
+        {
+          "en": "Compare the new rent with the local comparative rent (Mietspiegel)."
+        },
+        {
+          "en": "Check the cap: at most 20% in three years, or 15% in areas where the state has set the lower cap."
+        },
+        {
+          "en": "Ask a tenants’ association if you are unsure."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A stepped rent agreement (Staffelmiete) excludes these increases while it runs."
+        }
+      ],
+      "next": [
+        "rent-brake-check"
+      ],
+      "terms": [
+        "mietspiegel",
+        "staffelmiete"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 180,
+        "from": "moveIn",
+        "fallbackOffsetDays": 180,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__558.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "stepped-rent",
+      "category": "money",
+      "title": {
+        "en": "Check a stepped-rent contract"
+      },
+      "summary": {
+        "en": "A stepped rent (Staffelmiete) raises rent in fixed amounts at fixed times. The contract must state each new amount in euros."
+      },
+      "why": {
+        "en": "It tells you the rent for years ahead."
+      },
+      "steps": [
+        {
+          "en": "Check the contract is in writing and lists the rent or the increase for each step in euros."
+        },
+        {
+          "en": "Check there is at least a year between steps."
+        },
+        {
+          "en": "Note the dates in your calendar."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "While a stepped rent runs, the usual increases to the local comparative rent are excluded."
+        },
+        {
+          "en": "The contract may rule out your notice for up to four years."
+        }
+      ],
+      "next": [
+        "rent-increase-rules"
+      ],
+      "terms": [
+        "staffelmiete"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__557a.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fixed-term-lease",
+      "category": "status",
+      "title": {
+        "en": "Check if a fixed-term lease is allowed"
+      },
+      "summary": {
+        "en": "A residential lease can have a fixed end date only for a few reasons, and the landlord must state the reason in writing when you sign."
+      },
+      "why": {
+        "en": "Without the written reason, the lease is treated as open-ended."
+      },
+      "steps": [
+        {
+          "en": "Read the contract: if there is an end date, find the written reason."
+        },
+        {
+          "en": "Valid reasons: the landlord needs the flat for themselves, family or household members; planned demolition or major works; or a flat for an employee."
+        },
+        {
+          "en": "Four months before the end you may ask whether the reason still applies. The landlord must answer within one month."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Student housing and other special lease types may follow different rules."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A fixed term without a written reason does not hold."
+        }
+      ],
+      "next": [
+        "notice-period"
+      ],
+      "terms": [
+        "zeitmietvertrag"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 1,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__575.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "landlord-termination",
+      "category": "status",
+      "title": {
+        "en": "Know when a landlord may end your lease"
+      },
+      "summary": {
+        "en": "A landlord can end a normal residential lease only with a legitimate reason, stated in the letter. Raising the rent is not one."
+      },
+      "why": {
+        "en": "This protects you from losing your home without a valid reason."
+      },
+      "steps": [
+        {
+          "en": "Read the termination letter for the stated reason."
+        },
+        {
+          "en": "Valid reasons include serious breaches by the tenant, and own use by the landlord or their family."
+        },
+        {
+          "en": "Not valid: ending the lease to rent to someone else for more, or to sell as condominiums."
+        },
+        {
+          "en": "Get advice from a tenants’ association before you reply."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Reasons that arose only after the letter was sent do not count."
+        }
+      ],
+      "next": [
+        "notice-period"
+      ],
+      "terms": [
+        "eigenbedarf"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 1,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__573.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rent-defects",
+      "category": "everyday",
+      "title": {
+        "en": "Know your rights when the flat has a defect"
+      },
+      "summary": {
+        "en": "If the flat has a defect that limits its use, the rent is reduced by law for as long as it lasts. If it cannot be used at all, you pay no rent."
+      },
+      "why": {
+        "en": "Mould, broken heating or other defects are your landlord’s to solve."
+      },
+      "steps": [
+        {
+          "en": "Document the defect with photos and dates."
+        },
+        {
+          "en": "Tell the landlord in writing."
+        },
+        {
+          "en": "Get advice from a tenants’ association before you reduce the rent on your own."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Insignificant limits are disregarded."
+        },
+        {
+          "en": "Agreements that disadvantage you on this point are void."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Reducing the rent by too much can lead to a dispute. Ask for advice first."
+        }
+      ],
+      "next": [
+        "arrival-ventilation"
+      ],
+      "terms": [
+        "mietminderung"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "moveIn",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__536.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "subletting-permission",
+      "category": "everyday",
+      "title": {
+        "en": "Ask first before you sublet"
+      },
+      "summary": {
+        "en": "You need your landlord’s permission to let someone else use your flat, for example by subletting a room."
+      },
+      "why": {
+        "en": "Subletting without permission can put your lease at risk."
+      },
+      "steps": [
+        {
+          "en": "Ask the landlord in writing, with the name of the person."
+        },
+        {
+          "en": "If the landlord refuses without a good reason, you may end the lease with the normal notice period."
+        },
+        {
+          "en": "Remember that you stay responsible for what the other person does in the flat."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A refusal is acceptable if the person has a good reason that makes the arrangement unreasonable for the landlord."
+        }
+      ],
+      "terms": [
+        "untermiete"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "moveIn",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__540.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wohngeld-check",
+      "category": "money",
+      "title": {
+        "en": "Check if you can get housing benefit (Wohngeld)"
+      },
+      "summary": {
+        "en": "Wohngeld is a rent subsidy for people with a low income. It is not paid if you already get Bürgergeld, basic income support or BAföG."
+      },
+      "why": {
+        "en": "The benefit starts in the month you apply, not earlier."
+      },
+      "steps": [
+        {
+          "en": "Check your chances with the federal Wohngeld calculator.",
+          "where": {
+            "en": "Ministry Wohngeld calculator"
+          }
+        },
+        {
+          "en": "Apply at your local Wohngeld office.",
+          "where": {
+            "en": "Wohngeldstelle of your municipality"
+          }
+        },
+        {
+          "en": "Gather the landlord’s rent certificate, rental contract, ID, registration and income proofs."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Students without BAföG entitlement, or with a full loan, can qualify."
+        },
+        {
+          "en": "It is usually granted for 12 months and can be extended."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Apply early: processing can take months, but the benefit starts from the application month."
+        }
+      ],
+      "terms": [
+        "wohngeld"
+      ],
+      "block": "B06",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "moveIn",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wohngeld-2027-wer-es-bekommt-und-wie-sie-es-beantragen-78141"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "energy-supply-switch",
+      "category": "money",
+      "title": {
+        "en": "Leave the expensive default energy supply"
+      },
+      "summary": {
+        "en": "If you start using power or gas without choosing a tariff, you are in the default supply (Grundversorgung). It is usually the most expensive."
+      },
+      "why": {
+        "en": "You can leave it with two weeks’ notice."
+      },
+      "steps": [
+        {
+          "en": "Report the start of supply to the local default supplier and send the meter reading."
+        },
+        {
+          "en": "Compare tariffs. The default supplier often has cheaper special tariffs too."
+        },
+        {
+          "en": "Cancel the default supply with two weeks’ notice and sign the new tariff."
+        },
+        {
+          "en": "Avoid the replacement supply (Ersatzversorgung), which is more expensive."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Special tariffs can have a term of up to 24 months. Check price guarantees and bonus conditions before you sign."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Estimated consumption can be billed at the higher rate. Send meter readings promptly."
+        }
+      ],
+      "next": [
+        "internet-contract-rights"
+      ],
+      "terms": [
+        "grundversorgung"
+      ],
+      "block": "B06",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/grundversorgung-oder-sondervertrag-vertraege-bei-strom-und-gas-10912"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "smoke-alarms",
+      "category": "everyday",
+      "title": {
+        "en": "Know the rules on smoke alarms"
+      },
+      "summary": {
+        "en": "In many states smoke alarms are required in living rooms and hallways. The landlord installs them. Who checks them depends on the lease."
+      },
+      "why": {
+        "en": "A working alarm can save your life in a fire."
+      },
+      "steps": [
+        {
+          "en": "Check which rooms in your flat have alarms."
+        },
+        {
+          "en": "Allow the landlord to install and replace them."
+        },
+        {
+          "en": "If maintenance is yours, test the alarms about once a year."
+        },
+        {
+          "en": "Tell the landlord if an alarm is older than ten years."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The rules differ by state: this card describes the Berlin rules."
+        },
+        {
+          "en": "Replacement after ten years and six months is the landlord’s cost."
+        }
+      ],
+      "terms": [
+        "rauchmelder"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-45-rauchwarnmelderpflicht-fuer-berlin-20-fragen-und-antworten/"
+      ],
+      "status": "verified"
     }
   ]
 }

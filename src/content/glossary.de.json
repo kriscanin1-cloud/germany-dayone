@@ -1212,6 +1212,665 @@
         "https://www.verbraucherzentrale.nrw/wissen/vertraege-reklamation/kundenrechte/nachsendeauftrag-wann-er-sinnvoll-ist-und-was-sie-beachten-muessen-29305"
       ],
       "status": "verified"
+    },
+    {
+      "id": "probezeit",
+      "term": "Probezeit",
+      "say": "pro-BE-tsite",
+      "short": {
+        "en": "Trial period at the start of a job."
+      },
+      "explain": {
+        "en": "It exists only if your contract says so. During it either side can end the job with two weeks’ notice. Up to six months is customary."
+      },
+      "seeAlso": [
+        "kuendigung"
+      ],
+      "tasks": [
+        "probation-notice"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.ihk.de/rhein-neckar/recht/arbeitsrecht/arbeitsrecht-a-z/probezeit-7040746"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arbeitsvertrag",
+      "term": "Arbeitsvertrag",
+      "say": "AR-bites-fer-trahg",
+      "short": {
+        "en": "Employment contract."
+      },
+      "explain": {
+        "en": "The employer must put the main terms in writing and sign them. Check pay, working hours, leave and probation."
+      },
+      "seeAlso": [
+        "probezeit"
+      ],
+      "tasks": [
+        "employment-contract-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/nachwg/__2.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mindestlohn",
+      "term": "Mindestlohn",
+      "say": "MIN-dest-lohn",
+      "short": {
+        "en": "The statutory minimum wage."
+      },
+      "explain": {
+        "en": "It is €13.90 gross an hour in 2026 and €14.60 from January 2027. It applies to nearly all employees."
+      },
+      "seeAlso": [
+        "minijob"
+      ],
+      "tasks": [
+        "min-wage-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "minijob",
+      "term": "Minijob",
+      "say": "MI-ni-job",
+      "short": {
+        "en": "A job with a low monthly earnings limit."
+      },
+      "explain": {
+        "en": "The limit is €603 a month in 2026 and €633 from 2027. It moves with the minimum wage."
+      },
+      "seeAlso": [
+        "mindestlohn"
+      ],
+      "tasks": [
+        "minijob-limits"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arbeitsunfaehigkeit",
+      "term": "Arbeitsunfähigkeitsbescheinigung",
+      "say": "AR-bites-oon-fay-ig-kites-be-shy-ni-goong",
+      "short": {
+        "en": "Sick note (AU)."
+      },
+      "explain": {
+        "en": "From the fourth day of illness you usually need one. The doctor sends it electronically to your insurer, and your employer retrieves it."
+      },
+      "seeAlso": [
+        "hausarzt",
+        "krankenkasse"
+      ],
+      "tasks": [
+        "sick-leave"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/krankschreibung-beim-arzt-was-sie-dazu-wissen-sollten-65488"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "urlaubsanspruch",
+      "term": "Urlaubsanspruch",
+      "say": "OOR-lowps-an-shprookh",
+      "short": {
+        "en": "Your right to paid annual leave."
+      },
+      "explain": {
+        "en": "By law at least 24 Werktage a year, which is 20 days on a five-day week. The full entitlement starts after six months."
+      },
+      "seeAlso": [
+        "probezeit"
+      ],
+      "tasks": [
+        "annual-leave"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/burlg/BJNR000020963.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kirchensteuer",
+      "term": "Kirchensteuer",
+      "say": "KIR-khen-shtoy-er",
+      "short": {
+        "en": "Church tax."
+      },
+      "explain": {
+        "en": "Members of a church that collects tax pay it on top of wage tax. Your employer deducts it. Leaving the church ends it."
+      },
+      "seeAlso": [
+        "steuerklasse"
+      ],
+      "tasks": [
+        "church-tax"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99102036011002/herausgeber/RP-237873234/region/070000000000"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "steuererklaerung",
+      "term": "Steuererklärung",
+      "say": "SHTOY-er-er-kle-roong",
+      "short": {
+        "en": "Tax return."
+      },
+      "explain": {
+        "en": "Some employees must file one, others can file voluntarily and often get money back. Voluntary returns can go back four years."
+      },
+      "seeAlso": [
+        "elster",
+        "finanzamt"
+      ],
+      "tasks": [
+        "tax-return-basics"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.finanzamt.nrw.de/steuerinfos/weitere-themen/steuererklaerung/abgabepflichten-und-fristen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "anerkennung",
+      "term": "Anerkennung",
+      "say": "AN-er-ken-noong",
+      "short": {
+        "en": "Official recognition of a foreign qualification."
+      },
+      "explain": {
+        "en": "For some professions you need it to work. The procedure usually takes three to four months."
+      },
+      "tasks": [
+        "recognition-of-qualifications"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.anerkennung-in-deutschland.de/html/de/pro/anerkennungsverfahren.php"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "studienkolleg",
+      "term": "Studienkolleg",
+      "say": "SHTOO-dee-en-ko-leg",
+      "short": {
+        "en": "Preparatory course for university."
+      },
+      "explain": {
+        "en": "For students whose school certificate does not qualify them directly. It ends with the Feststellungsprüfung."
+      },
+      "seeAlso": [
+        "feststellungspruefung"
+      ],
+      "tasks": [
+        "studienkolleg-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.daad.de/de/in-deutschland-studieren/voraussetzungen/studienkollegs/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "feststellungspruefung",
+      "term": "Feststellungsprüfung",
+      "say": "FEST-shtel-oongs-prue-foong",
+      "short": {
+        "en": "The final exam of the Studienkolleg."
+      },
+      "explain": {
+        "en": "Passing it gives access to study in Germany. Make sure your target university accepts it."
+      },
+      "seeAlso": [
+        "studienkolleg"
+      ],
+      "tasks": [
+        "studienkolleg-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.daad.de/de/in-deutschland-studieren/voraussetzungen/studienkollegs/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kita",
+      "term": "Kita",
+      "say": "KEE-ta",
+      "short": {
+        "en": "Day care centre for young children."
+      },
+      "explain": {
+        "en": "Short for Kindertagesstätte. Children have a right to a place from their first birthday until school."
+      },
+      "seeAlso": [
+        "jugendamt"
+      ],
+      "tasks": [
+        "kita-application"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/sgb_8/__24.html",
+        "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "jugendamt",
+      "term": "Jugendamt",
+      "say": "YOO-gent-amt",
+      "short": {
+        "en": "Youth welfare office."
+      },
+      "explain": {
+        "en": "Helps with finding a Kita place or a childminder, and with other family matters."
+      },
+      "seeAlso": [
+        "kita"
+      ],
+      "tasks": [
+        "kita-application"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://familienportal.de/familienportal/lebenslagen/ausbildung-beruf/kinderbetreuung/wie-finde-ich-einen-kita-platz--155596"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "schulpflicht",
+      "term": "Schulpflicht",
+      "say": "SHOOL-pflikht",
+      "short": {
+        "en": "Compulsory schooling."
+      },
+      "explain": {
+        "en": "Children must go to school from age 6. Full-time schooling lasts 9 to 10 years depending on the state."
+      },
+      "tasks": [
+        "school-enrolment"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.make-it-in-germany.com/de/ankommen-bleiben/familie/schulsystem"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "stossluften",
+      "term": "Stoßlüften",
+      "say": "SHTOHS-luef-ten",
+      "short": {
+        "en": "Airing a room with wide-open windows for a short time."
+      },
+      "explain": {
+        "en": "Open the windows wide for a few minutes, several times a day. It works better against damp than a tilted window."
+      },
+      "tasks": [
+        "arrival-ventilation"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-lueften-schimmelbildung-vermeiden"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "selbstauskunft",
+      "term": "Selbstauskunft",
+      "say": "ZELPST-ous-koonft",
+      "short": {
+        "en": "Information about yourself that you give a landlord."
+      },
+      "explain": {
+        "en": "A form with your data for a rental application. The landlord may only ask what is needed, and later steps need more. Not allowed: your religion, nationality, marital status or a copy of your ID."
+      },
+      "seeAlso": [
+        "schufa"
+      ],
+      "tasks": [
+        "rental-application-data"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.datenschutzkonferenz-online.de/media/oh/2024-01-24_DSK-OH_Mietinteresse_V1.0.pdf"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mietspiegel",
+      "term": "Mietspiegel",
+      "say": "MEET-shpee-gel",
+      "short": {
+        "en": "The local rent index."
+      },
+      "explain": {
+        "en": "It shows the usual local rents. You can compare a rent in a listing or a rent increase with it."
+      },
+      "seeAlso": [
+        "kaltmiete"
+      ],
+      "tasks": [
+        "rent-increase-rules"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576",
+        "https://www.gesetze-im-internet.de/bgb/__558.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "staffelmiete",
+      "term": "Staffelmiete",
+      "say": "SHTAF-fel-mee-te",
+      "short": {
+        "en": "Stepped rent."
+      },
+      "explain": {
+        "en": "Rent that rises in fixed amounts at fixed times. The contract must state each new amount in euros."
+      },
+      "seeAlso": [
+        "mietspiegel"
+      ],
+      "tasks": [
+        "stepped-rent"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__557a.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "zeitmietvertrag",
+      "term": "Zeitmietvertrag",
+      "say": "TSITE-meet-fer-trahg",
+      "short": {
+        "en": "Fixed-term rental contract."
+      },
+      "explain": {
+        "en": "Allowed only for set reasons that the landlord states in writing at signing."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "fixed-term-lease"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__575.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "eigenbedarf",
+      "term": "Eigenbedarf",
+      "say": "EYE-gen-be-darf",
+      "short": {
+        "en": "Landlord’s own use of the flat."
+      },
+      "explain": {
+        "en": "One legitimate reason for a landlord to end a lease: the landlord needs it for themselves, family or household members."
+      },
+      "seeAlso": [
+        "kuendigung"
+      ],
+      "tasks": [
+        "landlord-termination"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__573.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mietminderung",
+      "term": "Mietminderung",
+      "say": "MEET-min-de-roong",
+      "short": {
+        "en": "Rent reduction because of a defect."
+      },
+      "explain": {
+        "en": "If the flat has a defect that limits its use, the rent is lower by law while it lasts."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "rent-defects"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__536.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "untermiete",
+      "term": "Untermiete",
+      "say": "OON-ter-mee-te",
+      "short": {
+        "en": "Subletting."
+      },
+      "explain": {
+        "en": "Letting part of your flat to another person. You need the landlord’s permission."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "subletting-permission"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__540.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wohngeld",
+      "term": "Wohngeld",
+      "say": "VOHN-gelt",
+      "short": {
+        "en": "Housing benefit for people with a low income."
+      },
+      "explain": {
+        "en": "A subsidy towards rent, paid by the municipality. It is not paid on top of Bürgergeld or BAföG."
+      },
+      "seeAlso": [
+        "warmmiete"
+      ],
+      "tasks": [
+        "wohngeld-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wohngeld-2027-wer-es-bekommt-und-wie-sie-es-beantragen-78141"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "grundversorgung",
+      "term": "Grundversorgung",
+      "say": "GROONT-fer-zor-goong",
+      "short": {
+        "en": "Default supply of power and gas."
+      },
+      "explain": {
+        "en": "You are in it when you use energy without choosing a tariff. You can leave it with two weeks’ notice."
+      },
+      "tasks": [
+        "energy-supply-switch"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/grundversorgung-oder-sondervertrag-vertraege-bei-strom-und-gas-10912"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rauchmelder",
+      "term": "Rauchmelder",
+      "say": "ROW-khmel-der",
+      "short": {
+        "en": "Smoke alarm."
+      },
+      "explain": {
+        "en": "Required in many states in living rooms and hallways. The landlord installs them."
+      },
+      "tasks": [
+        "smoke-alarms"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-45-rauchwarnmelderpflicht-fuer-berlin-20-fragen-und-antworten/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rufnummernmitnahme",
+      "term": "Rufnummernmitnahme",
+      "short": {
+        "en": "Taking your phone number to a new provider."
+      },
+      "explain": {
+        "en": "Since 1 December 2021 the transfer is free. You order it through your new provider. Your name, address and birth date must match the old provider’s records."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kuendigungsbutton",
+      "term": "Kündigungsbutton",
+      "short": {
+        "en": "The cancel button on a website."
+      },
+      "explain": {
+        "en": "Sites that sell continuing paid services online must show a button labelled \"Verträge hier kündigen\" or similar. It leads to a form and a second button, \"jetzt kündigen\"."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__312k.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "sparpreis",
+      "term": "Sparpreis / Flexpreis",
+      "short": {
+        "en": "The two main fare types of Deutsche Bahn."
+      },
+      "explain": {
+        "en": "Sparpreis is tied to the booked ICE or IC train on that day. Flexpreis lets you travel at any time on the travel day."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/faq/pk/angebot/sparpreis/sparpreis"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "winterreifenpflicht",
+      "term": "Winterreifenpflicht",
+      "short": {
+        "en": "The winter tyre rule."
+      },
+      "explain": {
+        "en": "There is no fixed date. Winter tyres with the mountain-and-snowflake symbol are required when the road is icy, snowy, slushy or has hoarfrost."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/reifen/sicherheit/winterreifenpflicht-deutschland/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rettungsgasse",
+      "term": "Rettungsgasse",
+      "short": {
+        "en": "The free lane for rescue vehicles in a jam."
+      },
+      "explain": {
+        "en": "When traffic slows to walking pace or stops, cars form a free lane between the far-left lane and the lane next to it."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/stvo_2013/__11.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "basiskonto",
+      "term": "Basiskonto",
+      "short": {
+        "en": "A basic bank account."
+      },
+      "explain": {
+        "en": "Anyone who lives legally in the EU can claim one from a bank that offers accounts to consumers. The bank must offer the contract within 10 business days."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/zkg/__31.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dispo",
+      "term": "Dispo",
+      "short": {
+        "en": "An agreed overdraft on your account."
+      },
+      "explain": {
+        "en": "The bank allows you to go below zero up to a set limit, for a rate that the Verbraucherzentrale says can reach 17 percent. Going beyond the limit usually costs more."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/95567"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tan",
+      "term": "TAN",
+      "short": {
+        "en": "The one-time code that confirms a bank transfer."
+      },
+      "explain": {
+        "en": "It can come by SMS, from an app or from a small device. Check which methods your bank offers."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/95567"
+      ],
+      "status": "verified"
     }
   ]
 }

@@ -709,6 +709,299 @@
         "https://www.bundesbank.de/de/presse/pressemitteilungen/zahlungsverhalten-in-deutschland-2025-964736"
       ],
       "status": "verified"
+    },
+    {
+      "id": "choose-current-account",
+      "category": "money",
+      "title": {
+        "en": "Choose a bank account"
+      },
+      "summary": {
+        "en": "You can open an online bank or a branch bank. A basic account (Basiskonto) is a right if you live legally in the EU."
+      },
+      "why": {
+        "en": "The account type decides what you pay each month and how you reach your bank."
+      },
+      "steps": [
+        {
+          "en": "Compare the monthly fee, card costs and free cash withdrawals."
+        },
+        {
+          "en": "Check whether the bank needs a salary deposit or a minimum payment in."
+        },
+        {
+          "en": "Check the cost and type of the TAN method, the code that confirms transfers."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Three kinds of account"
+        },
+        "intro": {
+          "en": "Guidance, not advice on a specific bank."
+        },
+        "items": [
+          {
+            "name": "Online bank (Direktbank)",
+            "tag": {
+              "en": "No branch network"
+            },
+            "pros": [
+              {
+                "en": "Often cheaper"
+              }
+            ],
+            "cons": [
+              {
+                "en": "No branch to visit"
+              },
+              {
+                "en": "Banking is done online or by phone"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/node/95567"
+          },
+          {
+            "name": "Branch bank (Filialbank)",
+            "tag": {
+              "en": "Local service"
+            },
+            "pros": [
+              {
+                "en": "Local branch and extras such as a safe deposit box"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Often costs more than an online bank"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/node/95567"
+          },
+          {
+            "name": "Basic account (Basiskonto)",
+            "tag": {
+              "en": "If other banks say no"
+            },
+            "pros": [
+              {
+                "en": "You have a right to it if you live legally in the EU"
+              },
+              {
+                "en": "The bank must offer the contract within 10 business days of your application"
+              }
+            ],
+            "cons": [
+              {
+                "en": "The application must meet the legal requirements"
+              }
+            ],
+            "url": "https://www.gesetze-im-internet.de/zkg/__31.html"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "low-fee",
+            "label": {
+              "en": "Lower monthly fee"
+            }
+          },
+          {
+            "id": "local",
+            "label": {
+              "en": "Help in person"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "low-fee",
+            "item": "Online bank (Direktbank)",
+            "why": {
+              "en": "The Verbraucherzentrale says online banks are often cheaper."
+            }
+          },
+          {
+            "criterion": "local",
+            "item": "Branch bank (Filialbank)",
+            "why": {
+              "en": "It has a local branch for service."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "tips": [
+        {
+          "en": "An overdraft beyond the agreed limit usually costs more than an agreed overdraft."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The Verbraucherzentrale says an agreed overdraft (Dispo) can cost up to 17 percent."
+        }
+      ],
+      "next": [
+        "choose-tan-method"
+      ],
+      "terms": [
+        "basiskonto",
+        "dispo"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 10,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [
+        "bank-account"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/95567",
+        "https://www.gesetze-im-internet.de/zkg/__31.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-tan-method",
+      "category": "money",
+      "title": {
+        "en": "Choose how you confirm bank transfers"
+      },
+      "summary": {
+        "en": "Banks offer several ways to confirm a transfer. Push-TAN apps are common. A TAN generator is more secure than an SMS code."
+      },
+      "why": {
+        "en": "The method decides how safe your account is and what it costs."
+      },
+      "steps": [
+        {
+          "en": "Ask your bank which methods it offers and what each costs."
+        },
+        {
+          "en": "Pick the most secure one you can use every day."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Ways to confirm a transfer"
+        },
+        "intro": {
+          "en": "The order follows the Verbraucherzentrale checklist."
+        },
+        "items": [
+          {
+            "name": "SMS code (mobile TAN)",
+            "tag": {
+              "en": "Code by text message"
+            },
+            "pros": [
+              {
+                "en": "No extra device"
+              }
+            ],
+            "cons": [
+              {
+                "en": "The Verbraucherzentrale recommends it only conditionally"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/node/95567"
+          },
+          {
+            "name": "TAN generator or HBCI",
+            "tag": {
+              "en": "Chip or photo scan"
+            },
+            "pros": [
+              {
+                "en": "Higher security"
+              }
+            ],
+            "cons": [
+              {
+                "en": "You carry a device, and it may cost money"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/node/95567"
+          },
+          {
+            "name": "Banking app (push-TAN or app-TAN)",
+            "tag": {
+              "en": "Approve in an app"
+            },
+            "pros": [
+              {
+                "en": "Common in practice"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Check whether your bank charges for it"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/node/95567"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "secure",
+            "label": {
+              "en": "Most secure"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "secure",
+            "item": "TAN generator or HBCI",
+            "why": {
+              "en": "The Verbraucherzentrale lists these as higher security."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "pitfalls": [
+        {
+          "en": "Paper TAN lists are no longer offered, for security reasons."
+        }
+      ],
+      "next": [
+        "account-security"
+      ],
+      "terms": [
+        "tan"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "moveIn",
+        "fallbackOffsetDays": 21,
+        "hard": false
+      },
+      "dependsOn": [
+        "bank-account"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/95567"
+      ],
+      "status": "verified"
     }
   ]
 }

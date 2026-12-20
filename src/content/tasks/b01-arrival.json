@@ -494,6 +494,288 @@
         "https://www.immobilienscout24.de/wissen/mieten/ruhezeiten.html"
       ],
       "status": "verified"
+    },
+    {
+      "id": "arrival-cash-declaration",
+      "category": "status",
+      "title": {
+        "en": "Declare large amounts of cash at the border"
+      },
+      "summary": {
+        "en": "Coming into the EU from outside with €10,000 or more in cash, you must declare it to customs."
+      },
+      "why": {
+        "en": "Not declaring can lead to sanctions, and customs can check luggage and cars."
+      },
+      "steps": [
+        {
+          "en": "Check how much cash and cash-like items you carry: notes, coins, travellers’ cheques and similar.",
+          "when": {
+            "en": "Before you travel"
+          }
+        },
+        {
+          "en": "Fill in the EU cash declaration form and hand it to customs.",
+          "where": {
+            "en": "Customs at your point of entry"
+          },
+          "when": {
+            "en": "When you enter the EU"
+          }
+        },
+        {
+          "en": "Prefer to carry less: a bank transfer to your German account avoids the declaration."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Customs may also act below €10,000 if they suspect the money comes from crime."
+        }
+      ],
+      "next": [
+        "bank-account"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "euCitizen": false
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/travel/carry/carrying-cash/index_de.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-tap-water",
+      "category": "everyday",
+      "title": {
+        "en": "Drink tap water"
+      },
+      "summary": {
+        "en": "Tap water in Germany is safe to drink, and it is tested often. The one exception is a house with lead pipes."
+      },
+      "why": {
+        "en": "It saves money and carrying bottles."
+      },
+      "steps": [
+        {
+          "en": "Let the water run until it turns cool if it has stood in the pipes for more than four hours (up to about 30 seconds)."
+        },
+        {
+          "en": "Not sure about the pipes in your building? Ask the landlord."
+        },
+        {
+          "en": "Ask your local water supplier for its water quality information."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The supplier answers for the water up to the meter. From there on the building owner answers for it."
+        }
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 1,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/wasser/kann-man-leitungswasser-bedenkenlos-trinken-112100"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-warning-apps",
+      "category": "everyday",
+      "title": {
+        "en": "Get official warnings on your phone"
+      },
+      "summary": {
+        "en": "Germany warns the public by sirens, radio, TV and the phone. For the phone you need a warning app such as NINA, or Cell Broadcast switched on."
+      },
+      "why": {
+        "en": "In storms, fires or other emergencies, warnings can reach you in minutes."
+      },
+      "steps": [
+        {
+          "en": "Install the NINA app and add the places you want alerts for.",
+          "where": {
+            "en": "NINA warning app"
+          }
+        },
+        {
+          "en": "Do not mute your phone. Keep the system updated and flight mode off so Cell Broadcast can reach you."
+        },
+        {
+          "en": "Expect a test alarm every year on the second Thursday of September at about 11:00."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The next nationwide test is on 9 September 2027."
+        },
+        {
+          "en": "Very old phones may not receive Cell Broadcast."
+        }
+      ],
+      "next": [
+        "emergency-numbers"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/bundesweiter-warntag-2383690"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-ventilation",
+      "category": "everyday",
+      "title": {
+        "en": "Air your flat the German way"
+      },
+      "summary": {
+        "en": "Open the windows wide for a few minutes, several times a day, instead of leaving them tilted. It helps against damp and mould."
+      },
+      "why": {
+        "en": "Landlords and neighbours expect it, and mould in a rented flat can become your problem."
+      },
+      "steps": [
+        {
+          "en": "In winter: open windows wide two or three times a day, about five minutes per room, ideally on opposite sides.",
+          "when": {
+            "en": "Daily in winter"
+          }
+        },
+        {
+          "en": "In summer: air longer, about 10 to 20 minutes.",
+          "when": {
+            "en": "Daily in summer"
+          }
+        },
+        {
+          "en": "Air the kitchen and bathroom for 5 to 10 minutes after cooking or showering, and keep their doors closed."
+        },
+        {
+          "en": "Aim for 40 to 60 percent humidity. A cheap hygrometer shows it."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Dry washing outdoors or in a drying room if you can: wet laundry adds a lot of moisture to the air."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A permanently tilted window wastes heat and can cool the wall next to it, which can cause mould."
+        }
+      ],
+      "next": [
+        "move-in-handover"
+      ],
+      "terms": [
+        "stossluften"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-lueften-schimmelbildung-vermeiden"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-id-on-request",
+      "category": "status",
+      "title": {
+        "en": "Keep your passport and permit within reach"
+      },
+      "summary": {
+        "en": "Immigration authorities can ask you to show your passport and your residence permit. Know where they are."
+      },
+      "why": {
+        "en": "Immigration law requires you to show them when the authorities ask."
+      },
+      "steps": [
+        {
+          "en": "Keep passport and permit together in a safe place, with copies kept separately."
+        },
+        {
+          "en": "Show them when immigration authorities ask."
+        },
+        {
+          "en": "If you cannot get a passport, the law lets the foreigners’ office issue a certificate that counts as a passport substitute."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Keep the Fiktionsbescheinigung with your passport if you have one."
+        }
+      ],
+      "next": [
+        "residence-permit"
+      ],
+      "terms": [
+        "aufenthaltstitel",
+        "fiktionsbescheinigung"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 1,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "euCitizen": false
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__48.html"
+      ],
+      "status": "verified"
     }
   ]
 }
