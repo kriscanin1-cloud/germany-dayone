@@ -776,6 +776,619 @@
         "https://www.gesetze-im-internet.de/aufenthg_2004/__48.html"
       ],
       "status": "verified"
+    },
+    {
+      "id": "arrival-medicines",
+      "category": "everyday",
+      "title": {
+        "en": "Bring your medicines the right way"
+      },
+      "summary": {
+        "en": "You may bring medicines for your own use, up to about three months at the usual dose. You need no import permit. Narcotics need a doctor’s certificate."
+      },
+      "why": {
+        "en": "A missing paper can leave you without a medicine you need, or cause trouble at the border."
+      },
+      "steps": [
+        {
+          "en": "Count what you need: keep to about three months’ supply at the dose your doctor gave."
+        },
+        {
+          "en": "Take the prescription or a doctor’s letter with you, as the original or a certified copy. It should show the single and daily dose.",
+          "where": {
+            "en": "Your doctor at home"
+          },
+          "when": {
+            "en": "Before you leave"
+          }
+        },
+        {
+          "en": "Coming from a Schengen country with a narcotic medicine? Take the doctor’s certificate under Article 75 of the Schengen Implementation Convention.",
+          "where": {
+            "en": "Form on the BfArM website (the German drug agency)"
+          }
+        },
+        {
+          "en": "Coming from another country with a narcotic medicine? The ministry recommends following the guide for travellers of the International Narcotics Control Board."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Prescription-only or not does not matter for the three-month rule."
+        },
+        {
+          "en": "In doubt, ask the health authority of the state you will live in before you travel."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Fake medicines are banned. The three-month rule does not cover them."
+        },
+        {
+          "en": "Doping substances are banned too."
+        }
+      ],
+      "next": [
+        "arrival-pharmacy-night"
+      ],
+      "terms": [
+        "apotheke"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesgesundheitsministerium.de/arzneimittel-aus-dem-ausland.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-food-import",
+      "category": "everyday",
+      "title": {
+        "en": "Know which food you can bring in"
+      },
+      "summary": {
+        "en": "From a non-EU country you may not bring meat or dairy products into the EU. A few small items are allowed."
+      },
+      "why": {
+        "en": "Meat and dairy found in your bag are taken and destroyed. You can also be fined or prosecuted."
+      },
+      "steps": [
+        {
+          "en": "Leave sausage, ham, cheese and milk products at home when you fly in from a non-EU country."
+        },
+        {
+          "en": "Fish is allowed up to 20 kg or one fish, whichever weighs more."
+        },
+        {
+          "en": "Powdered baby milk, baby food and medical special food are allowed up to 2 kg, in sealed shop packaging that needs no fridge."
+        },
+        {
+          "en": "Other foods without meat or milk, for example honey, are allowed up to 2 kg."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "This card is about food from outside the EU. Within the EU the rules are different."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Plants and cut flowers need a plant health certificate (phytosanitary certificate)."
+        },
+        {
+          "en": "The Faroe Islands and Greenland have their own rules."
+        },
+        {
+          "en": "Pet food is allowed only up to 2 kg, for health reasons, for the pet that travels with you, in sealed shop packaging."
+        }
+      ],
+      "next": [
+        "arrival-medicines"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/travel/carry/meat-dairy-animal/index_en.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-moving-goods-customs",
+      "category": "money",
+      "title": {
+        "en": "Bring your household goods without customs duty"
+      },
+      "summary": {
+        "en": "If you move from outside the EU, your personal belongings can come in free of customs duty and import VAT. You need form 0350 and must follow the conditions."
+      },
+      "why": {
+        "en": "Customs duty on a shipment of furniture and clothes can be large. The rule saves it, but only if you meet the conditions."
+      },
+      "steps": [
+        {
+          "en": "Check the conditions: you lived outside the EU for at least twelve months and now live in Germany, even for a short time.",
+          "where": {
+            "en": "Customs page “Transferring residence”"
+          }
+        },
+        {
+          "en": "Check your goods: things that are not used up must have been used by you for at least six months before the move. Invoices or sales contracts can serve as proof."
+        },
+        {
+          "en": "Fill in form 0350, “Customs declaration for the release of personal property”, and submit it in writing.",
+          "where": {
+            "en": "Customs office (Zoll)"
+          }
+        },
+        {
+          "en": "Clear the goods within twelve months of the move. They may come in separate parcels, but the twelve months still run from the move.",
+          "when": {
+            "en": "Within 12 months of moving"
+          }
+        }
+      ],
+      "documents": [
+        {
+          "en": "Form 0350"
+        },
+        {
+          "en": "Invoices or sales contracts that show you used the goods for six months"
+        },
+        {
+          "en": "For a car: proof that it was registered in your name abroad"
+        }
+      ],
+      "tips": [
+        {
+          "en": "If you cannot show twelve months of living abroad, an employment contract for a stay of twelve months or more abroad can count as an exception."
+        },
+        {
+          "en": "This is general information, not legal advice. Ask customs if your case is unusual."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Alcohol, tobacco, commercial vehicles and trade tools do not qualify."
+        },
+        {
+          "en": "For twelve months after clearance you may not lend, pledge, hire out or hand the goods on. Doing so ends the exemption and triggers duty."
+        },
+        {
+          "en": "A car cleared this way is still subject to German vehicle tax."
+        },
+        {
+          "en": "The exemption covers import VAT, but not excise duty."
+        }
+      ],
+      "next": [
+        "arrival-cash-declaration"
+      ],
+      "terms": [
+        "uebersiedlungsgut"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.zoll.de/EN/Private-individuals/Staying-in-Germany/Transferring-residence/transferring-residence.html",
+        "https://verwaltung.bund.de/leistungsverzeichnis/DE/leistung/99122019104000"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-flight-problems",
+      "category": "money",
+      "title": {
+        "en": "Know your rights if your flight or bag goes wrong"
+      },
+      "summary": {
+        "en": "A flight that reaches its destination three hours late can give you €250 to €600, unless the cause was extraordinary. The airline must also look after you. Baggage claims have short deadlines."
+      },
+      "why": {
+        "en": "Many newcomers lose a bag or a connection on the way in. The deadlines are short, and the airline will not remind you."
+      },
+      "steps": [
+        {
+          "en": "Make yourself known to the airline at the airport and ask what help you get.",
+          "when": {
+            "en": "At once"
+          }
+        },
+        {
+          "en": "Keep every receipt for food, hotel and transport that you pay yourself."
+        },
+        {
+          "en": "Damaged bag: complain to the airline in writing within 7 days.",
+          "when": {
+            "en": "Within 7 days"
+          }
+        },
+        {
+          "en": "Delayed bag: complain in writing within 21 days of getting it back.",
+          "when": {
+            "en": "Within 21 days"
+          }
+        },
+        {
+          "en": "Delay compensation: €250 for flights up to 1,500 km, €400 for medium distances and €600 for flights over 3,500 km."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "While you wait, the airline should give you food and drink free of charge, and a hotel and transport if you are rebooked to the next day."
+        },
+        {
+          "en": "Airlines pay for lost, damaged or delayed bags up to about €1,300. For more, ask at the latest at check-in."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "No compensation if the delay came from extraordinary circumstances, such as air traffic control decisions, bad weather, political instability or security risks."
+        },
+        {
+          "en": "Most technical problems and strikes by the airline’s own staff do not count as extraordinary."
+        },
+        {
+          "en": "There is no standard EU form. Write your own letter."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If the airline says no, ask for the reason in writing and look at the EU page on air passenger rights."
+        }
+      ],
+      "next": [
+        "arrival-cash"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-pets",
+      "category": "everyday",
+      "title": {
+        "en": "Bring a dog or cat the right way"
+      },
+      "summary": {
+        "en": "A pet needs a microchip, a valid rabies vaccination and the right papers. From countries outside the EU list it also needs a blood test, and it needs a health certificate and a vet check at the border."
+      },
+      "why": {
+        "en": "Some steps need months, and a pet without the right papers can be refused at the border."
+      },
+      "steps": [
+        {
+          "en": "Have a 15-digit ISO microchip put in. It must be in before the rabies shot counts.",
+          "where": {
+            "en": "Vet"
+          }
+        },
+        {
+          "en": "Give the first rabies shot at 12 weeks or older. Wait 21 days after it before you travel.",
+          "where": {
+            "en": "Vet"
+          },
+          "when": {
+            "en": "At least 21 days before the trip"
+          }
+        },
+        {
+          "en": "Coming from a country that is not on the EU list? Take a rabies antibody blood test at least 30 days after the shot. The result must be at least 0.5 IU/ml, and then you wait 90 days from the blood draw.",
+          "when": {
+            "en": "Months before the trip"
+          }
+        },
+        {
+          "en": "Get the EU veterinary certificate from an official vet in the country you leave. It is valid for 10 days for entry.",
+          "when": {
+            "en": "Within 10 days before entry"
+          }
+        },
+        {
+          "en": "Enter through a border control post: dogs and cats from third countries must pass a veterinary check at the border."
+        }
+      ],
+      "documents": [
+        {
+          "en": "EU veterinary certificate (valid 10 days)"
+        },
+        {
+          "en": "Owner’s declaration that the animal is not being sold or handed on"
+        },
+        {
+          "en": "Vaccination records and blood test result"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Travelling inside the EU? You need the EU pet passport and the microchip. A tattoo done before 3 July 2011 still counts if it can be read."
+        },
+        {
+          "en": "At most five pets (dogs, cats, ferrets) per private vehicle."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Puppies and kittens may enter Germany from the age of 16 weeks at the earliest."
+        },
+        {
+          "en": "The list of countries changes. Check the current list before you book, because it decides whether you need the blood test."
+        }
+      ],
+      "next": [
+        "dog-tax"
+      ],
+      "terms": [
+        "heimtierausweis"
+      ],
+      "block": "B01",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.kblv.bayern.de/grenzkontrollstelle/reisen_heimtiere/index.htm",
+        "https://www.adac.de/reise-freizeit/ratgeber/reisetipps/einreisebestimmung-tiere/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-public-holidays",
+      "category": "everyday",
+      "title": {
+        "en": "Know the public holidays in your state"
+      },
+      "summary": {
+        "en": "Nine holidays are the same in all states. Others apply only in some states or regions, so your calendar depends on where you live."
+      },
+      "why": {
+        "en": "Offices, banks and most shops are closed on holidays. Knowing the dates saves you a wasted trip."
+      },
+      "steps": [
+        {
+          "en": "Note the nine nationwide holidays for 2027: 1 Jan, 26 Mar (Good Friday), 29 Mar (Easter Monday), 1 May, 6 May (Ascension), 17 May (Whit Monday), 3 Oct, 25 Dec and 26 Dec.",
+          "when": {
+            "en": "Once"
+          }
+        },
+        {
+          "en": "Then look up your state for extra days, such as 6 Jan, Corpus Christi, 1 Nov or 31 Oct."
+        },
+        {
+          "en": "Plan appointments, bank errands and food shopping around them. Check the offices of your own city."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "6 January (Epiphany): Baden-Württemberg, Bavaria, Saxony-Anhalt."
+        },
+        {
+          "en": "8 March (International Women’s Day): Berlin and Mecklenburg-Vorpommern."
+        },
+        {
+          "en": "27 May 2027 (Corpus Christi): Baden-Württemberg, Bavaria, Hesse, North Rhine-Westphalia, Rhineland-Palatinate and Saarland, and parts of Saxony and Thuringia."
+        },
+        {
+          "en": "31 October (Reformation Day): Brandenburg, Bremen, Hamburg, Mecklenburg-Vorpommern, Lower Saxony, Saxony, Saxony-Anhalt, Schleswig-Holstein and Thuringia."
+        },
+        {
+          "en": "1 November (All Saints’ Day): Baden-Württemberg, Bavaria, North Rhine-Westphalia, Rhineland-Palatinate and Saarland."
+        },
+        {
+          "en": "Buß- und Bettag is a holiday in Saxony. Weltkindertag (20 Sep) is a holiday in Thuringia."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Some holidays apply only in parts of a state, for example Corpus Christi in Saxony and Thuringia, or the Augsburg Peace Festival in Augsburg only."
+        }
+      ],
+      "next": [
+        "arrival-sunday-shopping"
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.dgb.de/gesetzliche-feiertage-deutschland"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-tipping",
+      "category": "everyday",
+      "title": {
+        "en": "Tip the German way"
+      },
+      "summary": {
+        "en": "A tip is voluntary. In a restaurant people usually give about 5 to 10 percent, or round up."
+      },
+      "why": {
+        "en": "Tipping rules differ from country to country. A short guide saves you from guessing at the till."
+      },
+      "steps": [
+        {
+          "en": "In a restaurant, round up or add about 5 to 10 percent when you pay.",
+          "where": {
+            "en": "Restaurant"
+          },
+          "cost": {
+            "en": "About 5 to 10 percent"
+          }
+        },
+        {
+          "en": "In a taxi, round up or give about 10 percent.",
+          "where": {
+            "en": "Taxi"
+          }
+        },
+        {
+          "en": "At the hairdresser, about 10 percent if you like the cut.",
+          "where": {
+            "en": "Hairdresser"
+          }
+        },
+        {
+          "en": "For delivery, often €1 or €2 or a small share of the order.",
+          "where": {
+            "en": "Food delivery"
+          }
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Tipping is voluntary, even when a card terminal shows a preset percentage."
+        },
+        {
+          "en": "At a hotel, €1 to €2 a day for housekeeping and €1 to €2 per bag are common."
+        },
+        {
+          "en": "In a café or bar, leave the change or round up."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The amounts are habits, not rules. Nobody is obliged to pay them."
+        }
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.sparkasse.de/pk/ratgeber/reisen/trinkgeld-knigge.html",
+        "https://www.test.de/Urlaub-So-viel-Trinkgeld-ist-im-Ausland-ueblich-5493141-0/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "arrival-plugs",
+      "category": "everyday",
+      "title": {
+        "en": "Check your plugs and voltage"
+      },
+      "summary": {
+        "en": "Germany has 230 volts and 50 hertz. The sockets take the round earthed plug (Schuko, type F) and the flat Euro plug (type C)."
+      },
+      "why": {
+        "en": "A wrong plug stops you charging your phone. A wrong voltage can damage a device."
+      },
+      "steps": [
+        {
+          "en": "Look at the label on each charger and device and note which voltage it accepts."
+        },
+        {
+          "en": "Buy an adapter for your plug type if it does not fit. The flat Euro plug already works in most European countries.",
+          "where": {
+            "en": "Electronics shop or supermarket"
+          }
+        },
+        {
+          "en": "Devices built only for 110 or 120 V, such as many from the USA (120 V, 60 Hz), do not suit German power. Buy devices that can switch voltage, or ask a shop what you need."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Ireland, Malta, Cyprus and the UK use other sockets than most of Europe."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "An adapter changes only the plug shape, not the voltage."
+        },
+        {
+          "en": "Devices cope better with a different frequency (50 or 60 Hz) than with a different voltage."
+        }
+      ],
+      "block": "B01",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.vde.com/topics-de/verbraucherschutz/stromversorgung-und-sicherheit-auf-reisen"
+      ],
+      "status": "verified"
     }
   ]
 }

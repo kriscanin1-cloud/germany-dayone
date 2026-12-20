@@ -1871,6 +1871,611 @@
         "https://www.verbraucherzentrale.de/node/95567"
       ],
       "status": "verified"
+    },
+    {
+      "id": "uebersiedlungsgut",
+      "term": "Übersiedlungsgut",
+      "short": {
+        "en": "Your personal belongings when you move to Germany."
+      },
+      "explain": {
+        "en": "If you move from outside the EU, your personal belongings can come in free of customs duty and import VAT when you meet the conditions. You declare them on form 0350 and clear them within twelve months of the move."
+      },
+      "seeAlso": [
+        "anmeldung"
+      ],
+      "tasks": [
+        "arrival-moving-goods-customs"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.zoll.de/EN/Private-individuals/Staying-in-Germany/Transferring-residence/transferring-residence.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heimtierausweis",
+      "term": "EU-Heimtierausweis",
+      "short": {
+        "en": "The EU pet passport."
+      },
+      "explain": {
+        "en": "For travel inside the EU a dog, cat or ferret needs the EU pet passport and a microchip. From countries outside the EU list, a health certificate, a rabies antibody test and a border check are also needed."
+      },
+      "tasks": [
+        "arrival-pets"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.kblv.bayern.de/grenzkontrollstelle/reisen_heimtiere/index.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "abmeldung",
+      "term": "Abmeldung",
+      "short": {
+        "en": "Deregistering from your address."
+      },
+      "explain": {
+        "en": "If you move out and do not take a new home in Germany, you deregister within two weeks of moving out, at the earliest one week before. If you move to another home in Germany, you register the new address instead."
+      },
+      "seeAlso": [
+        "anmeldung"
+      ],
+      "tasks": [
+        "deregister-when-leaving"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bmg/__17.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "masernschutz",
+      "term": "Masernschutz",
+      "short": {
+        "en": "Proof of measles protection."
+      },
+      "explain": {
+        "en": "Children in a Kita or school, and people who work there or in a hospital or doctor’s practice, must show measles protection if they were born after 1970. Two vaccinations or proven immunity count."
+      },
+      "tasks": [
+        "measles-proof"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/alles-zur-masernimpfpflicht-das-muessen-sie-jetzt-wissen-76370"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hundesteuer",
+      "term": "Hundesteuer",
+      "short": {
+        "en": "The yearly dog tax."
+      },
+      "explain": {
+        "en": "Cities charge a yearly tax for each dog, and the rules differ by city. In Berlin the first dog costs €120 a year and each further dog €180. You register within one month of buying the dog or moving to the city."
+      },
+      "tasks": [
+        "dog-tax"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/sen/finanzen/steuern/informationen-fuer-steuerzahler/faq-steuern/artikel.8848.php"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "beitragsbemessungsgrenze",
+      "term": "Beitragsbemessungsgrenze",
+      "short": {
+        "en": "The income ceiling for social insurance contributions."
+      },
+      "explain": {
+        "en": "Contributions to pension insurance are counted only up to this ceiling. For 2027 the ceiling in pension insurance is €8,850 a month, or €106,200 a year. The Blue Card salary limits are set as a share of it."
+      },
+      "seeAlso": [
+        "blaue-karte"
+      ],
+      "tasks": [
+        "blue-card-salary-2027"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261120-sv-rechengroessen-vo-2027.html",
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "glasfaser",
+      "term": "Glasfaser",
+      "short": {
+        "en": "Fibre-optic internet."
+      },
+      "explain": {
+        "en": "A line of glass fibre that reaches your home. It gives up to 1 Gbit/s down and up. About 8 percent of connections were fibre at the time of the source."
+      },
+      "tasks": [
+        "choose-home-internet"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-hause-welche-moeglichkeiten-gibt-es-87120"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hausratversicherung",
+      "term": "Hausratversicherung",
+      "short": {
+        "en": "Household contents insurance."
+      },
+      "explain": {
+        "en": "Insurance for the things in your home. The Verbraucherzentrale says it makes sense. A policy may not cover a stolen bike, or only for a few hours a day, so check the terms."
+      },
+      "seeAlso": [
+        "haftpflichtversicherung"
+      ],
+      "tasks": [
+        "choose-insurances"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/geld-versicherungen/weitere-versicherungen/checkliste-versicherung-73661",
+        "https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/vorschriften-verhalten/fahrraddiebstahl/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mietkautionsbuergschaft",
+      "term": "Mietkautionsbürgschaft",
+      "short": {
+        "en": "A rent guarantee instead of a cash deposit."
+      },
+      "explain": {
+        "en": "A provider guarantees your deposit to the landlord. You pay a yearly fee instead of putting up the cash. The deposit itself is still capped at three months’ net cold rent."
+      },
+      "seeAlso": [
+        "kaution"
+      ],
+      "tasks": [
+        "choose-deposit-form"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.test.de/Mietkaution-Geld-gegen-Schluessel-4330614-5789174/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "terminservicestelle",
+      "term": "Terminservicestelle",
+      "short": {
+        "en": "The appointment service for specialists."
+      },
+      "explain": {
+        "en": "With public health insurance you can call 116 117 or use eterminservice.de to get a specialist appointment within four weeks. You usually need a referral with an urgency code from your family doctor."
+      },
+      "seeAlso": [
+        "hausarzt"
+      ],
+      "tasks": [
+        "specialist-appointment"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/termin-beim-facharzt-nach-4-wochen-so-vermittelt-sie-die-nummer-116-117-12494"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "e-rezept",
+      "term": "E-Rezept",
+      "short": {
+        "en": "The electronic prescription."
+      },
+      "explain": {
+        "en": "Your doctor issues the prescription electronically. You can redeem it with your health insurance card at the pharmacy, with the E-Rezept app, or with a paper printout that has a code."
+      },
+      "seeAlso": [
+        "apotheke"
+      ],
+      "tasks": [
+        "choose-eprescription-method"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://gesund.bund.de/das-e-rezept"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "maklerprovision",
+      "term": "Maklerprovision",
+      "short": {
+        "en": "A broker’s fee."
+      },
+      "explain": {
+        "en": "Since June 2015 a broker can charge you only if you ordered them yourself in writing. The fee is at most two months’ net cold rent plus VAT, and only if a lease is signed."
+      },
+      "seeAlso": [
+        "kaltmiete"
+      ],
+      "tasks": [
+        "broker-fee"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/sen/wohnen/wissen-fuer-mieter/berliner-mietratgeber/maklerprovision/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "schoenheitsreparaturen",
+      "term": "Schönheitsreparaturen",
+      "short": {
+        "en": "Cosmetic repairs, such as painting walls."
+      },
+      "explain": {
+        "en": "If you got an unrenovated flat without compensation, you do not have to renovate during the lease or at move-out. Many renovation clauses in leases are invalid, so ask an advice centre before you paint."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "cosmetic-repairs"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-11-schoenheitsreparaturen-und-renovierung-der-wohnung.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "indexmiete",
+      "term": "Indexmiete",
+      "short": {
+        "en": "Rent that follows inflation."
+      },
+      "explain": {
+        "en": "With an index rent your rent follows the consumer price index. It can rise at most once a year. The landlord must claim it in writing and state the change in the index and the new rent."
+      },
+      "seeAlso": [
+        "kaltmiete"
+      ],
+      "tasks": [
+        "index-rent"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/fl055.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heizkostenverordnung",
+      "term": "Heizkostenverordnung",
+      "short": {
+        "en": "The rules for splitting heating costs."
+      },
+      "explain": {
+        "en": "With central heating, 50 to 70 percent of the cost is billed by what you used and the rest by floor area. A meter that can be read remotely must give you a monthly consumption note."
+      },
+      "seeAlso": [
+        "nebenkosten"
+      ],
+      "tasks": [
+        "heating-cost-split"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/heizkostenv/__7.html",
+        "https://www.gesetze-im-internet.de/heizkostenv/__6a.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "marktstammdatenregister",
+      "term": "Marktstammdatenregister",
+      "short": {
+        "en": "The official register of energy installations."
+      },
+      "explain": {
+        "en": "You register a plug-in solar set here. You give module and inverter power, location, start date and meter number. You no longer register with the grid operator."
+      },
+      "tasks": [
+        "balcony-solar"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-8189"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wohnberechtigungsschein",
+      "term": "Wohnberechtigungsschein (WBS)",
+      "short": {
+        "en": "A permit to rent a subsidised flat."
+      },
+      "explain": {
+        "en": "In Berlin the WBS lets you rent a subsidised social flat. It is free, valid for about a year and depends on your income."
+      },
+      "tasks": [
+        "wbs-berlin"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/120671/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "zweitwohnungsteuer",
+      "term": "Zweitwohnungsteuer",
+      "short": {
+        "en": "The second-home tax."
+      },
+      "explain": {
+        "en": "Berlin charges it on a flat that is your secondary residence. It is 20 percent of the net cold rent from 2025. You declare by 31 May each year."
+      },
+      "seeAlso": [
+        "kaltmiete"
+      ],
+      "tasks": [
+        "second-home-tax-berlin"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-167-23-fragen-und-antworten-zur-berliner-zweitwohnungsteuer.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mieterverein",
+      "term": "Mieterverein",
+      "short": {
+        "en": "A tenants’ association."
+      },
+      "explain": {
+        "en": "A local association that gives members legal advice on rent. Fees are set locally and average €50 to €90 a year."
+      },
+      "tasks": [
+        "tenants-association"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.mieterbund.de/beratung/persoenliche-beratung-vor-ort"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "breitbandmessung",
+      "term": "Breitbandmessung",
+      "short": {
+        "en": "The official internet speed measurement."
+      },
+      "explain": {
+        "en": "The Bundesnetzagentur app measures your connection and gives a report you can use as proof of a slow line. A normal phone speed test does not count."
+      },
+      "tasks": [
+        "slow-internet-proof"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesnetzagentur.de/internetgeschwindigkeit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "widerrufsrecht",
+      "term": "Widerrufsrecht",
+      "short": {
+        "en": "The right to withdraw from an online purchase."
+      },
+      "explain": {
+        "en": "You can withdraw from most online purchases within 14 days of receiving the goods. You must tell the seller. Sending the goods back is not enough on its own."
+      },
+      "tasks": [
+        "online-withdrawal"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.evz.de/de/themen/einkaufen-digitales/online-handel/widerrufsrecht/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "abmahnung",
+      "term": "Abmahnung",
+      "short": {
+        "en": "A formal warning letter."
+      },
+      "explain": {
+        "en": "A rights holder can send one if they think your internet connection was used for illegal file sharing. It often sets a deadline of three to five days. Get advice at once."
+      },
+      "tasks": [
+        "filesharing-letter"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/musik-tauschboersen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "epa",
+      "term": "ePA (elektronische Patientenakte)",
+      "short": {
+        "en": "Your electronic health record."
+      },
+      "explain": {
+        "en": "With public health insurance you get an ePA unless you object. You can object at any time. You see it in your health fund’s app."
+      },
+      "seeAlso": [
+        "krankenkasse"
+      ],
+      "tasks": [
+        "epa-health-record"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesgesundheitsministerium.de/elektronische-patientenakte.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "packstation",
+      "term": "Packstation",
+      "short": {
+        "en": "A DHL parcel locker."
+      },
+      "explain": {
+        "en": "You need a free DHL customer account, the Post & DHL app and an identity check. You collect the parcel with a code in the app."
+      },
+      "tasks": [
+        "packstation"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.dhl.de/de/privatkunden/pakete-empfangen/an-einem-abholort-empfangen/packstation/packstation-registrierung.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "jobticket",
+      "term": "Jobticket",
+      "short": {
+        "en": "A transport ticket subsidised by your employer."
+      },
+      "explain": {
+        "en": "If your employer pays at least 25 percent of the price, transport companies give a further 5 percent discount. It is issued as a mobile ticket."
+      },
+      "seeAlso": [
+        "deutschlandticket"
+      ],
+      "tasks": [
+        "deutschlandticket-job"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/bahnbusiness/faq/dt-jobticket-konditionen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fahrradkarte",
+      "term": "Fahrradkarte",
+      "short": {
+        "en": "A bike ticket for long-distance trains."
+      },
+      "explain": {
+        "en": "On ICE, IC and EC trains your bike needs a Fahrradkarte and a reservation. Domestic prices run from €7.99 to €14.99. A folded bike travels free as hand luggage."
+      },
+      "tasks": [
+        "bike-on-train"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/faq/pk/service/individuelle-reise/fahrrad/fahrrad-fv"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fahreignungsregister",
+      "term": "Fahreignungsregister",
+      "short": {
+        "en": "The driving register with points."
+      },
+      "explain": {
+        "en": "The Kraftfahrt-Bundesamt keeps it. Traffic offences can bring points. You can ask for a free extract online with an ID card that has the online function."
+      },
+      "tasks": [
+        "phone-while-driving",
+        "points-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/online-registerauskunft-1915418",
+        "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/handyverstoss/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hauptuntersuchung",
+      "term": "Hauptuntersuchung (HU, TÜV)",
+      "short": {
+        "en": "The technical inspection of a car."
+      },
+      "explain": {
+        "en": "A new car needs its first HU after three years, then every two years. The sticker on the number plate shows when the next one is due."
+      },
+      "tasks": [
+        "hu-inspection"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/hu-und-au/hu-ueberzogen-oder-durchgefallen/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "parkscheibe",
+      "term": "Parkscheibe",
+      "short": {
+        "en": "A parking disc."
+      },
+      "explain": {
+        "en": "A blue-and-white card for the windscreen. Where a sign asks for it, set it to the next half hour after you arrive. A wrong or missing disc costs €20 to €40."
+      },
+      "tasks": [
+        "parking-disc"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/parkscheibe-einstellen/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bewohnerparkausweis",
+      "term": "Bewohnerparkausweis",
+      "short": {
+        "en": "A resident parking permit."
+      },
+      "explain": {
+        "en": "A permit for parking in a zone where you live. In Berlin it costs €20.40 for up to two years and you can apply online."
+      },
+      "tasks": [
+        "resident-parking-berlin"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/121721/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "umweltplakette",
+      "term": "Umweltplakette",
+      "short": {
+        "en": "The green sticker for low-emission zones."
+      },
+      "explain": {
+        "en": "In Germany’s low-emission zones you need a green sticker on the windscreen. It is valid in every zone. Driving in without it costs €100."
+      },
+      "tasks": [
+        "low-emission-zones"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.umweltbundesamt.de/themen/luft/regelungen-strategien/umweltzonen-in-deutschland"
+      ],
+      "status": "verified"
     }
   ]
 }

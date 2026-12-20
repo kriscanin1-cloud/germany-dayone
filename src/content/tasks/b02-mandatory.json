@@ -1243,6 +1243,505 @@
         "https://www.daad.de/de/in-deutschland-studieren/voraussetzungen/studienkollegs/"
       ],
       "status": "verified"
+    },
+    {
+      "id": "lost-documents",
+      "category": "status",
+      "title": {
+        "en": "Act fast if you lose your passport or residence permit"
+      },
+      "summary": {
+        "en": "Report the loss to your foreigners’ office. A lost foreign passport also needs your embassy. Blocked documents can no longer be used for travel."
+      },
+      "why": {
+        "en": "Without papers you cannot travel, and the card can be misused. A replacement takes weeks."
+      },
+      "steps": [
+        {
+          "en": "Report the loss to the foreigners’ office (Ausländerbehörde) of your city. In Munich you can do this online or by post, and it is free.",
+          "where": {
+            "en": "Foreigners’ office"
+          },
+          "cost": {
+            "en": "Free in Munich"
+          }
+        },
+        {
+          "en": "Add what you know: date, place, how it happened, the document details, and a copy if you have one. If you made a police report, add it."
+        },
+        {
+          "en": "Residence card (eAT) with the online ID function switched on? Have that function blocked through the blocking hotline.",
+          "when": {
+            "en": "At once"
+          }
+        },
+        {
+          "en": "Lost your foreign passport or an EU ID card? Contact your embassy as well.",
+          "where": {
+            "en": "Your embassy"
+          }
+        },
+        {
+          "en": "Book the appointment for a new document. A replacement can take up to 12 weeks."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "While you wait for a new eAT, you can get a certificate (Bescheinigung über den Aufenthaltstitel) for use in Germany. In Munich it costs €18."
+        },
+        {
+          "en": "Processing of the loss report takes about two to three weeks in Munich."
+        },
+        {
+          "en": "This card follows Munich’s official page. Other cities may differ in details, so check your own foreigners’ office."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The office puts lost documents on a wanted list. If you find the document again, report that too, because a blocked document can no longer be used for travel."
+        }
+      ],
+      "next": [
+        "arrival-id-on-request"
+      ],
+      "terms": [
+        "aufenthaltstitel"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "euCitizen": false
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://stadt.muenchen.de/service/info/verlust-von-aufenthalts-oder-ausweisdokumenten/10112606/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "deregister-when-leaving",
+      "category": "status",
+      "title": {
+        "en": "Deregister when you leave Germany"
+      },
+      "summary": {
+        "en": "If you move out and do not take a new home in Germany, you deregister within two weeks of moving out. It can be done at the earliest one week before."
+      },
+      "why": {
+        "en": "The law requires it within two weeks of moving out."
+      },
+      "steps": [
+        {
+          "en": "Deregister at the registration office (Bürgeramt) of the city you leave.",
+          "where": {
+            "en": "Bürgeramt"
+          },
+          "when": {
+            "en": "From one week before you move out, and within two weeks after"
+          }
+        },
+        {
+          "en": "The register is updated as of the date you moved out."
+        },
+        {
+          "en": "Moving to another home in Germany? You do not deregister. You register the new address instead."
+        }
+      ],
+      "documents": [],
+      "next": [
+        "anmeldung"
+      ],
+      "terms": [
+        "abmeldung",
+        "anmeldung"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 180,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bmg/__17.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "measles-proof",
+      "category": "people",
+      "title": {
+        "en": "Show measles protection for Kita, school and work"
+      },
+      "summary": {
+        "en": "Children in a Kita or school, and people who work there or in a hospital or doctor’s practice, must show measles protection if they were born after 1970. Two vaccinations or proven immunity count."
+      },
+      "why": {
+        "en": "Without proof, a child cannot go to a Kita, and parents can be fined up to €2,500. Staff can be barred from working."
+      },
+      "steps": [
+        {
+          "en": "Find your vaccination record or ask a doctor for proof of measles vaccination."
+        },
+        {
+          "en": "A child of age 1 needs one measles vaccination or proven immunity. From age 2 the child needs two vaccinations or proven immunity."
+        },
+        {
+          "en": "Staff need two vaccinations, or a doctor’s certificate of enough immunity."
+        },
+        {
+          "en": "No record? A doctor can do a blood test to show immunity. You usually pay for it yourself.",
+          "cost": {
+            "en": "Usually self-paid"
+          }
+        },
+        {
+          "en": "Show the proof to the Kita, school or employer before the start."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Children under 1 can be admitted without proof."
+        },
+        {
+          "en": "This is general information, not medical or legal advice."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A child without proof cannot go to a Kita, a child nursery or day care. A school cannot exclude a child, but the health office is told, and it can impose fines."
+        },
+        {
+          "en": "If a doctor says you cannot be vaccinated for health reasons, show that proof instead."
+        }
+      ],
+      "next": [
+        "kita-application"
+      ],
+      "terms": [
+        "masernschutz"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/alles-zur-masernimpfpflicht-das-muessen-sie-jetzt-wissen-76370"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "permit-extension-in-time",
+      "category": "status",
+      "title": {
+        "en": "Apply to extend your permit before it ends"
+      },
+      "summary": {
+        "en": "If you apply to extend your residence permit before it ends, the old permit counts as still valid until the foreigners’ office decides. You get a certificate that shows this."
+      },
+      "why": {
+        "en": "An application that comes too late can leave you without a valid status."
+      },
+      "steps": [
+        {
+          "en": "Apply to the foreigners’ office to extend or change your permit before it expires.",
+          "where": {
+            "en": "Foreigners’ office (Ausländerbehörde)"
+          },
+          "when": {
+            "en": "Before the end date on your permit"
+          }
+        },
+        {
+          "en": "Ask for the certificate of the effect of your application (Fiktionsbescheinigung). The law says the office has to issue it."
+        },
+        {
+          "en": "Keep the certificate with your permit. Show both when an employer, bank or office asks."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "This is general information based on § 81 of the Residence Act, not legal advice. A migration counselling service can help in your case."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "If you apply late, the office may still order that the old permit continues to avoid a hardship, Do not rely on it."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If you missed the date, go to the office at once, explain why, and ask whether it will order the continuation."
+        }
+      ],
+      "next": [
+        "residence-permit"
+      ],
+      "terms": [
+        "fiktionsbescheinigung",
+        "aufenthaltstitel"
+      ],
+      "block": "B02",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": -60,
+        "from": "visaEnd",
+        "fallbackOffsetDays": 120,
+        "hard": false,
+        "note": {
+          "en": "Apply before the permit ends. We remind you two months earlier."
+        }
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "euCitizen": false
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__81.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dog-tax",
+      "category": "money",
+      "title": {
+        "en": "Register your dog for dog tax in Berlin"
+      },
+      "summary": {
+        "en": "In Berlin you register a dog for tax within one month of buying it or moving to the city. The first dog costs €120 a year, each further dog €180."
+      },
+      "why": {
+        "en": "Berlin sets a short deadline of one month for the registration."
+      },
+      "steps": [
+        {
+          "en": "Register your dog in the Berlin dog register (Hunderegister). This also counts as the tax registration.",
+          "where": {
+            "en": "Berlin Hunderegister (online)"
+          },
+          "when": {
+            "en": "Within one month of arriving or buying the dog"
+          }
+        },
+        {
+          "en": "Or register with the tax office of your home district, through Mein ELSTER, on paper or in person. If you use only the tax office, you must register in the dog register as well."
+        },
+        {
+          "en": "Pay the tax every year.",
+          "cost": {
+            "en": "€120 for the first dog, €180 for each further dog"
+          }
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Since 1 January 2024 the dog must no longer wear a tax tag."
+        },
+        {
+          "en": "A puppy under three months must be registered within its first four months of life."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "This card follows Berlin. Other cities set their own tax amounts and rules, so ask the tax office or the city website where you live."
+        }
+      ],
+      "next": [
+        "arrival-pets"
+      ],
+      "terms": [
+        "hundesteuer"
+      ],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "cities": [
+          "berlin"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/sen/finanzen/steuern/informationen-fuer-steuerzahler/faq-steuern/artikel.8848.php"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "blue-card-salary-2027",
+      "category": "status",
+      "title": {
+        "en": "Check the Blue Card salary limit for 2027"
+      },
+      "summary": {
+        "en": "The Blue Card salary limit is a share of the pension insurance ceiling. For 2027 that works out to about €53,100 a year in general and about €48,109 for shortage jobs and recent graduates."
+      },
+      "why": {
+        "en": "A job offer below the limit does not qualify for the Blue Card. The limit changes every year."
+      },
+      "steps": [
+        {
+          "en": "Look up the pension insurance ceiling for 2027: €8,850 a month, which is €106,200 a year.",
+          "where": {
+            "en": "Social insurance values regulation 2027"
+          }
+        },
+        {
+          "en": "General limit: 50 percent of the yearly ceiling, so €53,100."
+        },
+        {
+          "en": "Lower limit: 45.3 percent, so about €48,109. It applies to skilled workers with a university degree who work in certain occupation groups, or whose degree is not older than three years. The Federal Employment Agency must agree."
+        },
+        {
+          "en": "Compare your gross yearly salary with the limit that fits you. Ask your employer if the offer is above it."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "This is general information, not legal advice."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The euro figures are our calculation from the law’s percentages and the 2027 ceiling. Check them with the foreigners’ office or the official Make it in Germany pages before you sign."
+        },
+        {
+          "en": "The 2027 ceiling takes effect on 1 January 2027, so an offer that was enough in 2026 may not be enough in 2027."
+        }
+      ],
+      "next": [
+        "employment-contract-check"
+      ],
+      "terms": [
+        "beitragsbemessungsgrenze",
+        "blaue-karte"
+      ],
+      "block": "B02",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ],
+        "euCitizen": false
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/aufenthg_2004/__18g.html",
+        "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/261120-sv-rechengroessen-vo-2027.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "integration-course-places",
+      "category": "people",
+      "title": {
+        "en": "Ask whether you can get an integration course place"
+      },
+      "summary": {
+        "en": "An integration course is 700 hours in the general version: 600 language hours and 100 orientation hours. In 2026 the federal office stopped new admissions for some groups until further notice, so ask early."
+      },
+      "why": {
+        "en": "Without an approval you may have to pay for the course yourself. Places and rules have been changing."
+      },
+      "steps": [
+        {
+          "en": "Voluntary applicants first apply to the Federal Office for Migration and Refugees (BAMF). With approval you get an entitlement certificate (Berechtigungsschein).",
+          "where": {
+            "en": "BAMF or the foreigners’ office"
+          }
+        },
+        {
+          "en": "Ask the foreigners’ office whether you are obliged or entitled to take part. See the card on whether you must take a course."
+        },
+        {
+          "en": "Ask a course provider about places, start dates and what the course costs if you pay yourself."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The general course has 600 + 100 hours, a special course 900 + 100, an intensive course 400 + 30."
+        },
+        {
+          "en": "The rules can change. Ask the BAMF before you plan."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "On 9 February 2026 the BAMF told course providers that until further notice no new admissions can be granted in the current year. The EU asylum agency lists asylum applicants, people with tolerated stay, displaced people from Ukraine and EU citizens as affected."
+        },
+        {
+          "en": "Approvals already given stay valid. Providers may take people who pay for the course themselves."
+        }
+      ],
+      "next": [
+        "integration-course-check"
+      ],
+      "terms": [
+        "integrationskurs"
+      ],
+      "block": "B02",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "work",
+          "family",
+          "other"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://dip.euaa.europa.eu/developments/germany/bamf-issues-circular-halt-admissions-integration-courses-until-further-notice",
+        "https://www.service.bremen.de/dienstleistungen/zulassung-zum-integrationskurs-beantragen-182985"
+      ],
+      "status": "verified"
     }
   ]
 }

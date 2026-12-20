@@ -720,6 +720,897 @@
         "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/wichtige-kundenrechte-fuer-telefon-handy-und-internetvertraege-65879"
       ],
       "status": "verified"
+    },
+    {
+      "id": "slow-internet-proof",
+      "category": "everyday",
+      "title": {
+        "en": "Prove that your internet is too slow"
+      },
+      "summary": {
+        "en": "If your connection is slower than your contract says, you can ask for a lower price or cancel without notice. For that you need a measurement report from the official Breitbandmessung app."
+      },
+      "why": {
+        "en": "A speed test on your phone is not accepted as proof. The official report is."
+      },
+      "steps": [
+        {
+          "en": "For a fixed line, install the Breitbandmessung desktop app and run a measurement campaign.",
+          "where": {
+            "en": "breitbandmessung.de"
+          },
+          "when": {
+            "en": "Over several days"
+          }
+        },
+        {
+          "en": "Fixed line: 30 measurements within 14 days, on three different calendar days at least a day apart, with 10 measurements a day. Keep at least 5 minutes between measurements and at least 3 hours between the 5th and 6th of a day."
+        },
+        {
+          "en": "At the end you get a measurement report (Messprotokoll). Send it to your provider together with your claim."
+        },
+        {
+          "en": "Mobile internet: since 20 April 2026 a separate procedure with the app “Nachweisverfahren Mobilfunk” applies. It allows up to 30 measurements within 14 days on up to five days, with up to six a day."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "For mobile internet the report should be no more than four weeks old when you use it."
+        },
+        {
+          "en": "Your rights are a fee reduction in proportion to the shortfall and, if the provider cannot fix it, a right to cancel at once."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "You claim your rights from the provider yourself. The Bundesnetzagentur does not enforce single claims, but you can ask it for arbitration (Schlichtung)."
+        }
+      ],
+      "next": [
+        "internet-contract-rights"
+      ],
+      "terms": [
+        "breitbandmessung"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 60,
+        "from": "moveIn",
+        "fallbackOffsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesnetzagentur.de/internetgeschwindigkeit"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "router-security",
+      "category": "everyday",
+      "title": {
+        "en": "Secure your home WiFi"
+      },
+      "summary": {
+        "en": "Change the default passwords on your router, use WPA2 encryption, keep the router updated and put guests and smart devices on a separate network."
+      },
+      "why": {
+        "en": "Default passwords are often known to criminals. An open WiFi can also make you liable for what others do on it."
+      },
+      "steps": [
+        {
+          "en": "On setup, set a new device password and a new WiFi password."
+        },
+        {
+          "en": "Choose WPA2 (with AES) for the network. Do not use WEP or WPA."
+        },
+        {
+          "en": "Set up a guest network if your router offers one. Put smart-home devices on a separate network too."
+        },
+        {
+          "en": "Install firmware or software updates regularly. Replace devices that no longer get security updates, or keep them off the main network."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A MAC filter can allow only known devices on your WiFi."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The consumer advice page is dated October 2023. Check your router maker’s help pages for newer settings."
+        }
+      ],
+      "next": [
+        "filesharing-letter",
+        "account-security"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/so-staerken-sie-ihr-wlan-zu-hause-gegen-cyberangriffe-87633"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "classifieds-scams",
+      "category": "money",
+      "title": {
+        "en": "Buy and sell safely on classified ad sites"
+      },
+      "summary": {
+        "en": "The safest way is to hand over in person and pay cash. Pay and talk only inside the platform. Never use PayPal “Friends and Family” for a purchase."
+      },
+      "why": {
+        "en": "Scammers copy payment pages, ask for advance payments and fake payment confirmations. Money sent this way is usually gone."
+      },
+      "steps": [
+        {
+          "en": "Meet in person for the handover and pay in cash.",
+          "where": {
+            "en": "A public place"
+          }
+        },
+        {
+          "en": "Pay and chat only inside the platform. Do not move to other apps or follow links from the other side."
+        },
+        {
+          "en": "Do not pay in advance and do not send gift codes or credit."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The Verbraucherzentrale page is dated 23 September 2025."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A QR code or link sent as a “payment confirmation” or “payment failed” can lead to a fake page that asks for your card data."
+        },
+        {
+          "en": "A buyer’s “secure payment” link can be a copy of a real page that asks for your card or PayPal login. A bank refund is usually not possible."
+        },
+        {
+          "en": "PayPal “Friends and Family” has no buyer protection."
+        },
+        {
+          "en": "A buyer who offers to pay the shipping and asks you to pre-pay it for them (for example via Wise) never pays for the item."
+        }
+      ],
+      "next": [
+        "fake-messages"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "job-scam-video-ident",
+      "category": "status",
+      "title": {
+        "en": "Spot a fake job offer that opens a bank account in your name"
+      },
+      "summary": {
+        "en": "A fake employer asks you to do a video identification “for the job”. In fact it opens a bank account in your name, which criminals then use for fraud."
+      },
+      "why": {
+        "en": "Newcomers look for work fast, and fake ads are often on real job sites."
+      },
+      "steps": [
+        {
+          "en": "Do not do a video identification or open an account before you have a signed employment contract."
+        },
+        {
+          "en": "Do not send ID copies, your IBAN or selfies by WhatsApp or email."
+        },
+        {
+          "en": "Check the company: be careful if you cannot find it, if the offer came very fast, or if the pay is high for little work."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Serious companies ask for a video identification or a bank account before an employment contract only in rare cases. The Verbraucherzentrale says they do not."
+        },
+        {
+          "en": "Warning signs: pressure to move the chat to a messenger app, requests for upfront payments, or software you are told to install."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If you already did the identification, have the bank block the new account at once."
+        },
+        {
+          "en": "File a police report."
+        },
+        {
+          "en": "If you gave out ID documents, have them blocked. The page names the ID card, the social security card and the insurance number card."
+        }
+      ],
+      "next": [
+        "recognition-of-qualifications"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/gefaelschte-stellenanzeigen-was-ist-jobscamming-28475"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fake-police-calls",
+      "category": "everyday",
+      "title": {
+        "en": "Hang up on fake police and bank callers"
+      },
+      "summary": {
+        "en": "Scammers pose as police or bank staff and can show any number on your screen. Hang up and call 110 yourself."
+      },
+      "why": {
+        "en": "These callers push people to hand over money or valuables. The shown number proves nothing."
+      },
+      "steps": [
+        {
+          "en": "Note the number that is shown, then hang up."
+        },
+        {
+          "en": "Call 110 yourself and ask whether the call was real.",
+          "where": {
+            "en": "Phone"
+          },
+          "when": {
+            "en": "At once"
+          }
+        },
+        {
+          "en": "Never hand valuables to strangers, and do not keep valuables or large sums at home."
+        },
+        {
+          "en": "If someone claims to be a police officer at your door, ask to see the police ID and bring a trusted person, even if the caller asks you to keep it secret."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Emergency numbers such as 110 can no longer be spoofed, according to the Berlin police page."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A familiar-looking number on the screen is not proof of who is calling."
+        },
+        {
+          "en": "The police will never ask on the phone about your assets."
+        }
+      ],
+      "next": [
+        "fake-messages",
+        "emergency-numbers"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/polizei/aufgaben/praevention/betrug/artikel.1560623.php"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hello-mum-scam",
+      "category": "everyday",
+      "title": {
+        "en": "Ignore “Hi Mum, this is my new number” messages"
+      },
+      "summary": {
+        "en": "A message from an unknown number says it is your child or relative with a new number, then asks you to pay a bill urgently. Do not pay."
+      },
+      "why": {
+        "en": "The scammers work with small talk first, and then an urgent money request."
+      },
+      "steps": [
+        {
+          "en": "Do not respond to the money demand."
+        },
+        {
+          "en": "Call the person on the old number you know, or speak to them in person."
+        },
+        {
+          "en": "Block the sender."
+        },
+        {
+          "en": "Report the case to the Bundesnetzagentur."
+        }
+      ],
+      "documents": [],
+      "ifItGoesWrong": [
+        {
+          "en": "If you were cheated, keep the messages and file a police report. In many states you can do this online."
+        }
+      ],
+      "next": [
+        "fake-messages"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/aktuelle-meldungen/digitale-welt/hallo-mama-hallo-papa-betrugsversuche-ueber-whatsapp-72910"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "prepaid-refund",
+      "category": "money",
+      "title": {
+        "en": "Get your unused prepaid credit back"
+      },
+      "summary": {
+        "en": "When a prepaid contract ends, you are entitled to a refund of your unused credit, free of charge. The provider may not demand your SIM card back first."
+      },
+      "why": {
+        "en": "Many people leave credit behind when they leave Germany."
+      },
+      "steps": [
+        {
+          "en": "Cancel the prepaid contract.",
+          "where": {
+            "en": "Your provider"
+          }
+        },
+        {
+          "en": "Ask for the refund of the remaining credit in writing. The Verbraucherzentrale offers a sample letter."
+        },
+        {
+          "en": "Do not accept a fee for the payout."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The legal basis is § 64 (4) of the Telecommunications Act. This is general information, not legal advice."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The claim expires three years after you paid the credit in, counted to the end of the year."
+        },
+        {
+          "en": "Court rulings cover credit you paid yourself. Start credit probably does not count, and bonus credit depends on the case."
+        }
+      ],
+      "next": [
+        "switch-provider-gap"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/prepaidrestguthaben-nach-vertragsende-auszahlen-lassen-so-gehts-23828"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "non-eu-orders",
+      "category": "money",
+      "title": {
+        "en": "Know the extra costs when you order from outside the EU"
+      },
+      "summary": {
+        "en": "Goods from non-EU shops carry import VAT, and since July 2026 there is no €150 duty-free limit. From November 2026 an EU handling fee of €2 per product category applies. Carriers add their own fee."
+      },
+      "why": {
+        "en": "The shop price is often not the final price. A €7 phone case ended up at €21.78 in the Verbraucherzentrale example."
+      },
+      "steps": [
+        {
+          "en": "Before you order, check where the item ships from."
+        },
+        {
+          "en": "Look for an EU alternative."
+        },
+        {
+          "en": "Look for the seller’s IOSS number on the parcel or at checkout. If the seller takes part in the Import One-Stop Shop, the price shown is the final price for sales up to €150."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "You can also clear customs yourself, but then you collect the goods at the customs office."
+        },
+        {
+          "en": "The Verbraucherzentrale page is dated 2 November 2026. Rules for such parcels have been changing, so check before you order."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Carriers charge a handling fee on top. Deutsche Post currently charges €7.50."
+        },
+        {
+          "en": "Orders over €150 can carry customs duty, import VAT of 7 or 19 percent and excise taxes."
+        },
+        {
+          "en": "Since 1 July 2026 a flat duty of €3 per product category per shipment applies to parcels up to €150. The Verbraucherzentrale says it is aimed at retailers, not private buyers."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If you send the goods back, you can apply to customs for a refund of the import charges with proof of the return. The €2 handling fee is not refunded."
+        }
+      ],
+      "next": [
+        "online-withdrawal"
+      ],
+      "block": "B07",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/zoll-und-ecommerce-einfuhrabgaben-fuer-kaeufe-aus-nichteulaendern-62109"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "online-withdrawal",
+      "category": "money",
+      "title": {
+        "en": "Return an online purchase within 14 days"
+      },
+      "summary": {
+        "en": "You can withdraw from most online purchases within 14 days of receiving the goods. Sending the goods back is not enough: you must also tell the seller."
+      },
+      "why": {
+        "en": "The right protects you when you cannot see or try goods before buying. The deadline is short."
+      },
+      "steps": [
+        {
+          "en": "Tell the seller that you withdraw, in writing. An email is enough.",
+          "when": {
+            "en": "Within 14 days of getting the goods"
+          }
+        },
+        {
+          "en": "Send the goods back. Keep proof of dispatch."
+        },
+        {
+          "en": "The seller must refund you within 14 days of your withdrawal. It may wait until the goods are back or you show proof of dispatch."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "From 19 June 2026 many online sellers must offer a withdrawal button."
+        },
+        {
+          "en": "If the seller did not tell you about the right, the period extends to one year and 14 days."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Usually you pay the return shipping, if the seller told you before."
+        },
+        {
+          "en": "The right does not cover custom-made items, opened hygiene items, perishable food, medicines, opened sealed CDs, DVDs or Blu-rays, digital content that you started, travel services, train tickets and concert tickets."
+        },
+        {
+          "en": "Goods from a private seller are not covered. Check whether the seller is a business."
+        }
+      ],
+      "next": [
+        "cancel-online-button"
+      ],
+      "terms": [
+        "widerrufsrecht"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.evz.de/de/themen/einkaufen-digitales/online-handel/widerrufsrecht/",
+        "https://europa.eu/youreurope/citizens/consumers/shopping/returns/indexamp_de.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "filesharing-letter",
+      "category": "money",
+      "title": {
+        "en": "Act fast if you get a letter about illegal downloads"
+      },
+      "summary": {
+        "en": "Rights holders can find your internet connection through its IP address. A warning letter (Abmahnung) often sets a deadline of three to five days. Lawyer fees are usually capped, damages are not."
+      },
+      "why": {
+        "en": "Ignoring the letter can be costly, and the deadline is short."
+      },
+      "steps": [
+        {
+          "en": "Get legal advice at once, for example from a consumer advice centre or a lawyer who knows copyright.",
+          "when": {
+            "en": "Within days"
+          }
+        },
+        {
+          "en": "Ask the sender for a longer deadline, up to four weeks, by registered mail with return receipt."
+        },
+        {
+          "en": "Think about who used your connection: family members or flatmates can matter for liability."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Secure your WiFi with a strong password and WPA2 or WPA3."
+        },
+        {
+          "en": "This is general information, not legal advice."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "For consumers the lawyer fees are generally based on a value of €1,000, about €170, though higher values are possible. The cap covers only lawyer fees. Damages are not capped."
+        },
+        {
+          "en": "The deadline to give a cease-and-desist declaration is often only three to five days."
+        }
+      ],
+      "next": [
+        "router-security"
+      ],
+      "terms": [
+        "abmahnung"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/musik-tauschboersen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "epa-health-record",
+      "category": "everyday",
+      "title": {
+        "en": "Know your electronic patient record (ePA)"
+      },
+      "summary": {
+        "en": "With public health insurance you get an electronic patient record (ePA) unless you object. You can object at any time. You see it in your health fund’s app."
+      },
+      "why": {
+        "en": "Your record can hold your medicines and documents. You decide who sees what."
+      },
+      "steps": [
+        {
+          "en": "Download your health fund’s app to see your record.",
+          "where": {
+            "en": "App of your Krankenkasse"
+          }
+        },
+        {
+          "en": "Log in with the digital ID (GesundheitsID) that your health fund gives you."
+        },
+        {
+          "en": "To say no, tell your health fund that you object. You can do this at any time."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The medication list fills itself from your prescribed and redeemed e-prescriptions."
+        },
+        {
+          "en": "You can hide documents from providers. A hidden document can then be seen only by you."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Private insurers may offer a record too. Its use is voluntary, and many providers are still preparing it."
+        }
+      ],
+      "next": [
+        "choose-eprescription-method"
+      ],
+      "terms": [
+        "epa"
+      ],
+      "block": "B07",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesgesundheitsministerium.de/elektronische-patientenakte.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "nora-emergency-app",
+      "category": "everyday",
+      "title": {
+        "en": "Install the official emergency app nora"
+      },
+      "summary": {
+        "en": "Nora is the official emergency app of the German states. It sends your location to the control centre and allows silent communication. It is made for people who cannot make a normal call."
+      },
+      "why": {
+        "en": "If you speak little German or cannot phone, you can still call for help."
+      },
+      "steps": [
+        {
+          "en": "Download the free app and register with your contact details.",
+          "where": {
+            "en": "App Store or Google Play"
+          },
+          "cost": {
+            "en": "Free"
+          }
+        },
+        {
+          "en": "Keep calling 110 for police and 112 for fire and rescue if you can make a normal call."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The app was designed for people with speech or hearing impairments, and also helps older people and situations where a normal call is not possible."
+        },
+        {
+          "en": "Silent communication is possible in a threatening situation."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The page we checked does not say whether the app works in every state. Check the nora website for your region."
+        }
+      ],
+      "next": [
+        "emergency-numbers"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.stadt-koeln.de/politik-und-verwaltung/feuerwehr/rettungsdienst/nora-notrufe-einfach-barrierefrei-absetzen"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "packstation",
+      "category": "everyday",
+      "title": {
+        "en": "Receive parcels at a DHL Packstation"
+      },
+      "summary": {
+        "en": "A Packstation is a parcel locker. You need a free DHL customer account, the Post & DHL app and an identity check."
+      },
+      "why": {
+        "en": "A locker saves missed deliveries if you are not home in the day."
+      },
+      "steps": [
+        {
+          "en": "Open a free DHL customer account. Your customer number (Postnummer) is created automatically.",
+          "where": {
+            "en": "dhl.de"
+          },
+          "cost": {
+            "en": "Free"
+          }
+        },
+        {
+          "en": "Verify yourself in the Post & DHL app. POSTIDENT takes about 5 to 10 minutes and uses the online ID function of a German ID card, or photos of your ID (AutoID). The alternative, AdressTAN, sends an activation letter and takes about 2 to 4 days."
+        },
+        {
+          "en": "Give the Packstation address with your Postnummer when you order."
+        },
+        {
+          "en": "To collect, open the app, go to “Packstation” and tap “Collect”. For a parcel with a notification, bring the notification code or card."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "The page does not say how many days a parcel stays in the locker. Check the notification."
+        },
+        {
+          "en": "The Postnummer is personal and cannot be passed on."
+        }
+      ],
+      "next": [
+        "fake-messages"
+      ],
+      "terms": [
+        "packstation"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.dhl.de/de/privatkunden/pakete-empfangen/an-einem-abholort-empfangen/packstation/packstation-registrierung.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "online-pharmacy-check",
+      "category": "everyday",
+      "title": {
+        "en": "Check an online pharmacy before you order"
+      },
+      "summary": {
+        "en": "German pharmacies that send medicine by post need a permit from the state authority. Every pharmacy in the EU must show the EU logo on its website. For prescription medicines the original prescription must be there first."
+      },
+      "why": {
+        "en": "Fake medicines are sold online. The logo and register help you tell a real pharmacy from a fake one."
+      },
+      "steps": [
+        {
+          "en": "Look for the EU logo on the pharmacy website. All pharmacies and other firms in the EU that sell medicine online must use it."
+        },
+        {
+          "en": "Check the pharmacy in the register. In Germany the Federal Institute for Drugs and Medical Devices (BfArM) keeps it."
+        },
+        {
+          "en": "For prescription medicines, the original prescription must be there before the pharmacy hands over the medicine."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Counterfeit medicines are banned in Germany."
+        }
+      ],
+      "next": [
+        "choose-eprescription-method"
+      ],
+      "terms": [
+        "apotheke"
+      ],
+      "block": "B07",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesgesundheitsministerium.de/themen/krankenversicherung/online-ratgeber-krankenversicherung/arznei-heil-und-hilfsmittel/apotheken.html"
+      ],
+      "status": "verified"
     }
   ]
 }

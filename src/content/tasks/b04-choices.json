@@ -1002,6 +1002,1787 @@
         "https://www.verbraucherzentrale.de/node/95567"
       ],
       "status": "verified"
+    },
+    {
+      "id": "choose-home-internet",
+      "category": "everyday",
+      "title": {
+        "en": "Choose a type of home internet"
+      },
+      "summary": {
+        "en": "Fibre is the fastest, DSL is available almost everywhere, cable is often cheaper and mobile internet is the most flexible. What you can get depends on your address."
+      },
+      "why": {
+        "en": "The type of line decides speed, price and how long you are tied to a contract. You cannot pick one that your address does not have."
+      },
+      "steps": [
+        {
+          "en": "Ask the providers which types they can offer at your address before you sign.",
+          "where": {
+            "en": "Provider websites or hotlines"
+          }
+        },
+        {
+          "en": "Cable: ask the provider before you sign, because it is only available in some regions."
+        },
+        {
+          "en": "Mobile internet: check the network’s coverage map for your area, then test at home with a free test SIM or a cheap prepaid card."
+        },
+        {
+          "en": "Read the contract length and notice period before you sign."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Four types of home internet"
+        },
+        "intro": {
+          "en": "General guidance from the consumer advice centre. We do not recommend a provider."
+        },
+        "items": [
+          {
+            "name": "Fibre (Glasfaser)",
+            "tag": {
+              "en": "Fibre to your home"
+            },
+            "pros": [
+              {
+                "en": "Very fast and reliable, with short response times"
+              },
+              {
+                "en": "Up to 1 Gbit/s down and up"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Not yet widespread: about 8 percent of connections"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-hause-welche-moeglichkeiten-gibt-es-87120"
+          },
+          {
+            "name": "DSL or VDSL",
+            "tag": {
+              "en": "Over the phone line"
+            },
+            "pros": [
+              {
+                "en": "Available in about 95 percent of areas"
+              },
+              {
+                "en": "Up to 250 Mbit/s down and 40 Mbit/s up"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Real speed depends on the distance to the distribution point and the quality of the copper line"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-hause-welche-moeglichkeiten-gibt-es-87120"
+          },
+          {
+            "name": "Cable",
+            "tag": {
+              "en": "Over the TV cable"
+            },
+            "pros": [
+              {
+                "en": "Up to 1,000 Mbit/s down and 240 Mbit/s up"
+              },
+              {
+                "en": "Often cheaper than the other types"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Mainly good in cities"
+              },
+              {
+                "en": "Only in certain regions"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-hause-welche-moeglichkeiten-gibt-es-87120"
+          },
+          {
+            "name": "Mobile internet (LTE or 5G)",
+            "tag": {
+              "en": "Router with a SIM"
+            },
+            "pros": [
+              {
+                "en": "More flexible contract terms"
+              },
+              {
+                "en": "Not tied to one line, so it can make moving easier"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Coverage can be poor in rural areas"
+              },
+              {
+                "en": "Not every provider allows use at another address"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-hause-welche-moeglichkeiten-gibt-es-87120"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "fastest",
+            "label": {
+              "en": "Fastest"
+            }
+          },
+          {
+            "id": "most-available",
+            "label": {
+              "en": "Available in most places"
+            }
+          },
+          {
+            "id": "cheaper",
+            "label": {
+              "en": "Often cheaper"
+            }
+          },
+          {
+            "id": "flexible",
+            "label": {
+              "en": "Most flexible contract"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "fastest",
+            "item": "Fibre (Glasfaser)",
+            "why": {
+              "en": "Up to 1 Gbit/s in both directions, with short response times."
+            }
+          },
+          {
+            "criterion": "most-available",
+            "item": "DSL or VDSL",
+            "why": {
+              "en": "Available in about 95 percent of areas."
+            }
+          },
+          {
+            "criterion": "cheaper",
+            "item": "Cable",
+            "why": {
+              "en": "The Verbraucherzentrale says it is often cheaper than the other types."
+            }
+          },
+          {
+            "criterion": "flexible",
+            "item": "Mobile internet (LTE or 5G)",
+            "why": {
+              "en": "More flexible contract terms, and it can make moving easier."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "pitfalls": [
+        {
+          "en": "The speeds are the maximum. Real speed with DSL depends on your line."
+        }
+      ],
+      "next": [
+        "internet-contract-rights",
+        "slow-internet-proof"
+      ],
+      "terms": [
+        "glasfaser"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 5,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/mobilfunk-und-festnetz/internetanschluss-zu-hause-welche-moeglichkeiten-gibt-es-87120"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-insurances",
+      "category": "money",
+      "title": {
+        "en": "Decide which insurances you need"
+      },
+      "summary": {
+        "en": "The Verbraucherzentrale says personal liability insurance is essential for everyone and household contents insurance makes sense. Other policies depend on your situation, and small extras are mostly not worth it."
+      },
+      "why": {
+        "en": "Insurers sell many policies. Paying for the wrong ones costs money, and missing the one that matters can cost far more."
+      },
+      "steps": [
+        {
+          "en": "Start with personal liability insurance (Haftpflicht). It covers damage you cause to other people."
+        },
+        {
+          "en": "Think about household contents insurance (Hausrat) if you own things you could not easily replace."
+        },
+        {
+          "en": "Look at income and life cover only if it fits your situation, for example if you work and others depend on your income."
+        },
+        {
+          "en": "Skip small extras unless you buy something very expensive."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Which policies"
+        },
+        "intro": {
+          "en": "General information from the consumer advice centre, last updated 16 December 2026. We do not recommend an insurer or a product."
+        },
+        "items": [
+          {
+            "name": "Personal liability (Haftpflicht)",
+            "tag": {
+              "en": "Essential"
+            },
+            "pros": [
+              {
+                "en": "The consumer advice centre calls it indispensable for everyone"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Costs a yearly premium"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/geld-versicherungen/weitere-versicherungen/checkliste-versicherung-73661"
+          },
+          {
+            "name": "Household contents (Hausrat)",
+            "tag": {
+              "en": "Makes sense"
+            },
+            "pros": [
+              {
+                "en": "Listed among the policies everyone needs"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Some policies leave out bikes or limit theft cover at night"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/geld-versicherungen/weitere-versicherungen/checkliste-versicherung-73661"
+          },
+          {
+            "name": "Income and life cover",
+            "tag": {
+              "en": "Depends on your situation"
+            },
+            "pros": [
+              {
+                "en": "Disability cover protects against lasting loss of income through illness or accident"
+              },
+              {
+                "en": "Term life cover protects relatives financially, especially when a child is expected"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Only worth it in some situations"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/geld-versicherungen/weitere-versicherungen/checkliste-versicherung-73661"
+          },
+          {
+            "name": "Small extras",
+            "tag": {
+              "en": "Usually not needed"
+            },
+            "pros": [
+              {
+                "en": "Can be worth it for one very expensive item"
+              }
+            ],
+            "cons": [
+              {
+                "en": "The consumer advice centre calls them dispensable: luggage, glass, phone, bike or glasses insurance"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/geld-versicherungen/weitere-versicherungen/checkliste-versicherung-73661"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "essential",
+            "label": {
+              "en": "Needed by everyone"
+            }
+          },
+          {
+            "id": "skip",
+            "label": {
+              "en": "Usually safe to skip"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "essential",
+            "item": "Personal liability (Haftpflicht)",
+            "why": {
+              "en": "The consumer advice centre says it is indispensable for everyone."
+            }
+          },
+          {
+            "criterion": "skip",
+            "item": "Small extras",
+            "why": {
+              "en": "The consumer advice centre calls insurance for luggage, glass, phones, bikes or glasses dispensable."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "tips": [
+        {
+          "en": "This card gives general information and does not recommend an insurer."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Health insurance is separate and not optional. See the cards on health insurance."
+        }
+      ],
+      "next": [
+        "liability-insurance",
+        "choose-health-insurance-type"
+      ],
+      "terms": [
+        "haftpflichtversicherung",
+        "hausratversicherung"
+      ],
+      "block": "B04",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "moveIn",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/geld-versicherungen/weitere-versicherungen/checkliste-versicherung-73661",
+        "https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/vorschriften-verhalten/fahrraddiebstahl/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-deposit-form",
+      "category": "money",
+      "title": {
+        "en": "Choose how to pay your rent deposit"
+      },
+      "summary": {
+        "en": "You can pay the deposit in cash into a deposit account, or use a rent guarantee that costs a yearly fee but ties up no cash. The deposit is capped at three months’ net cold rent."
+      },
+      "why": {
+        "en": "The deposit is often several months of rent. The form you choose decides how much cash you tie up and what you pay."
+      },
+      "steps": [
+        {
+          "en": "Ask the landlord which forms of deposit they accept.",
+          "when": {
+            "en": "Before you sign the lease"
+          }
+        },
+        {
+          "en": "Check the cap: the deposit may not be more than three months’ net cold rent."
+        },
+        {
+          "en": "Cash deposit: the landlord must keep it separate from their own money at a bank. The interest belongs to you and adds to the deposit."
+        },
+        {
+          "en": "Rent guarantee: compare the yearly fee and any one-off fee, and check whether the provider needs a current account."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Two ways to give the deposit"
+        },
+        "intro": {
+          "en": "General information. We do not recommend a provider."
+        },
+        "items": [
+          {
+            "name": "Cash deposit",
+            "tag": {
+              "en": "Money on a deposit account"
+            },
+            "pros": [
+              {
+                "en": "The landlord must keep it at a bank, apart from their own money"
+              },
+              {
+                "en": "The interest belongs to you and adds to the deposit"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Ties up cash: up to three months’ net cold rent"
+              }
+            ],
+            "url": "https://www.berliner-mieterverein.de/recht/infoblaetter/info-7-mietkaution-und-die-rechte-des-mieters.htm"
+          },
+          {
+            "name": "Rent guarantee (Mietbürgschaft)",
+            "tag": {
+              "en": "From an insurer or bank"
+            },
+            "pros": [
+              {
+                "en": "No cash tied up"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Costs a yearly fee, and some providers add a one-off fee"
+              },
+              {
+                "en": "Some banks require a current account"
+              },
+              {
+                "en": "Insurers mostly sell it through brokers"
+              }
+            ],
+            "url": "https://www.test.de/Mietkaution-Geld-gegen-Schluessel-4330614-5789174/"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "cash-free",
+            "label": {
+              "en": "Keeps your cash free"
+            }
+          },
+          {
+            "id": "money-back",
+            "label": {
+              "en": "Full amount back, with interest"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "cash-free",
+            "item": "Rent guarantee (Mietbürgschaft)",
+            "why": {
+              "en": "No cash is tied up. You pay a yearly fee instead."
+            }
+          },
+          {
+            "criterion": "money-back",
+            "item": "Cash deposit",
+            "why": {
+              "en": "The interest adds to the deposit and belongs to you."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "tips": [
+        {
+          "en": "This is general information, not legal advice."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Ask the landlord first whether they accept a guarantee, before you sign up for one."
+        }
+      ],
+      "next": [
+        "rent-deposit",
+        "deposit-return"
+      ],
+      "terms": [
+        "kaution",
+        "mietkautionsbuergschaft"
+      ],
+      "block": "B04",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.test.de/Mietkaution-Geld-gegen-Schluessel-4330614-5789174/",
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-7-mietkaution-und-die-rechte-des-mieters.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-money-transfer",
+      "category": "money",
+      "title": {
+        "en": "Choose how to send money home"
+      },
+      "summary": {
+        "en": "A bank transfer is often much cheaper, especially inside the SEPA area. Cash transfer services are fast and need no bank account, but their fees can reach about 15 percent."
+      },
+      "why": {
+        "en": "Fees and exchange-rate losses can take a large part of what you send."
+      },
+      "steps": [
+        {
+          "en": "Before you send, find out how much will really arrive, including exchange-rate losses and any fees charged to the recipient."
+        },
+        {
+          "en": "Check where the recipient can collect the money and what documents they need."
+        },
+        {
+          "en": "Check how long the transfer takes."
+        },
+        {
+          "en": "Keep the receipts."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Two ways to send money"
+        },
+        "intro": {
+          "en": "General guidance. We do not recommend a provider."
+        },
+        "items": [
+          {
+            "name": "Bank transfer",
+            "tag": {
+              "en": "From your current account"
+            },
+            "pros": [
+              {
+                "en": "Often much cheaper, especially inside the SEPA area"
+              }
+            ],
+            "cons": [
+              {
+                "en": "You need a bank account"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/geldtransferdienste-koennen-sehr-teuer-werden-12270"
+          },
+          {
+            "name": "Cash transfer service",
+            "tag": {
+              "en": "Cash to cash"
+            },
+            "pros": [
+              {
+                "en": "Fast"
+              },
+              {
+                "en": "No bank account needed"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Total fees can reach about 15 percent of the amount"
+              },
+              {
+                "en": "Prices differ even at the same provider, for example between a branch and its website"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/geldtransferdienste-koennen-sehr-teuer-werden-12270"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "cheapest",
+            "label": {
+              "en": "Cheapest"
+            }
+          },
+          {
+            "id": "no-account",
+            "label": {
+              "en": "No bank account needed"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "cheapest",
+            "item": "Bank transfer",
+            "why": {
+              "en": "The Verbraucherzentrale says a transfer from a current account is often much cheaper, especially in the SEPA area."
+            }
+          },
+          {
+            "criterion": "no-account",
+            "item": "Cash transfer service",
+            "why": {
+              "en": "It needs no bank account, but fees can reach about 15 percent."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "pitfalls": [
+        {
+          "en": "The sender normally pays the fees, but the recipient can be charged too, for example when a currency is converted at pickup."
+        },
+        {
+          "en": "The consumer advice centre gives no separate rule for transfers outside the EU. Ask your bank for the price."
+        }
+      ],
+      "next": [
+        "instant-transfers"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/sparen-und-anlegen/geldtransferdienste-koennen-sehr-teuer-werden-12270"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-medical-help",
+      "category": "status",
+      "title": {
+        "en": "Choose where to go when you are ill"
+      },
+      "summary": {
+        "en": "Call 112 or go to the emergency room for severe or life-threatening problems. Call 116 117 for urgent but not life-threatening problems when your practice is closed."
+      },
+      "why": {
+        "en": "The right door saves hours and keeps emergency rooms free for people in danger."
+      },
+      "steps": [
+        {
+          "en": "Severe chest pain, signs of a stroke, a serious accident, heavy bleeding, unconsciousness or severe breathlessness: call 112 or go straight to the emergency room."
+        },
+        {
+          "en": "Urgent but not life-threatening, and your practice is closed: call 116 117.",
+          "when": {
+            "en": "Evenings, nights, weekends and holidays"
+          }
+        },
+        {
+          "en": "Not urgent: contact your family doctor’s practice."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Three places to turn to"
+        },
+        "items": [
+          {
+            "name": "112 or the emergency room",
+            "tag": {
+              "en": "Life-threatening"
+            },
+            "pros": [
+              {
+                "en": "For acute, severe or life-threatening problems"
+              },
+              {
+                "en": "An ambulance can come to you"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Not meant for minor problems"
+              }
+            ],
+            "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/erste-hilfe/116117-oder-notaufnahme-2221864"
+          },
+          {
+            "name": "116 117 on-call doctor service",
+            "tag": {
+              "en": "Urgent, not life-threatening"
+            },
+            "pros": [
+              {
+                "en": "Staff assess your symptoms by phone"
+              },
+              {
+                "en": "They send you to a nearby practice or on-call practice, or arrange a home visit if you cannot travel"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Not for life-threatening emergencies"
+              }
+            ],
+            "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/erste-hilfe/116117-oder-notaufnahme-2221864"
+          },
+          {
+            "name": "Your family doctor",
+            "tag": {
+              "en": "Normal illness"
+            },
+            "pros": [
+              {
+                "en": "For illness that is not urgent, while the practice is open"
+              }
+            ],
+            "cons": [
+              {
+                "en": "When the practice is closed, 116 117 applies"
+              }
+            ],
+            "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/erste-hilfe/116117-oder-notaufnahme-2221864"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "danger",
+            "label": {
+              "en": "Danger to life"
+            }
+          },
+          {
+            "id": "closed",
+            "label": {
+              "en": "Practice closed, not life-threatening"
+            }
+          },
+          {
+            "id": "normal",
+            "label": {
+              "en": "Normal illness"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "danger",
+            "item": "112 or the emergency room",
+            "why": {
+              "en": "Call 112 or go straight to the emergency room."
+            }
+          },
+          {
+            "criterion": "closed",
+            "item": "116 117 on-call doctor service",
+            "why": {
+              "en": "It is for acute but not life-threatening complaints when your practice is closed."
+            }
+          },
+          {
+            "criterion": "normal",
+            "item": "Your family doctor",
+            "why": {
+              "en": "Your practice is the first stop when it is open. 116 117 covers the hours when it is closed."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "tips": [
+        {
+          "en": "This card is general guidance, not medical advice."
+        }
+      ],
+      "next": [
+        "emergency-numbers",
+        "family-doctor",
+        "specialist-appointment"
+      ],
+      "terms": [
+        "notdienst",
+        "hausarzt"
+      ],
+      "block": "B04",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/erste-hilfe/116117-oder-notaufnahme-2221864"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "specialist-appointment",
+      "category": "everyday",
+      "title": {
+        "en": "Get a specialist appointment faster"
+      },
+      "summary": {
+        "en": "If you have public health insurance, the appointment service on 116 117 can arrange a specialist visit within four weeks. You usually need a referral with an urgency code from your family doctor."
+      },
+      "why": {
+        "en": "Waits for specialists can be long. The service gives you a fixed route."
+      },
+      "steps": [
+        {
+          "en": "Ask your family doctor for a referral with an urgency code.",
+          "where": {
+            "en": "Family doctor"
+          },
+          "when": {
+            "en": "Before you call"
+          }
+        },
+        {
+          "en": "Call 116 117, use the online service at eterminservice.de, or the 116117 app.",
+          "where": {
+            "en": "116 117, eterminservice.de or the app"
+          },
+          "when": {
+            "en": "Any time"
+          }
+        },
+        {
+          "en": "Accept the offered practice. You cannot choose a specific doctor."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Eye doctors and gynaecologists need no urgency code."
+        },
+        {
+          "en": "Family doctors and paediatricians: the service arranges an appointment within five working days."
+        },
+        {
+          "en": "Psychotherapy: no referral is needed for a first consultation, and the maximum wait between your call and the appointment is four weeks."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The service is for people with public health insurance."
+        },
+        {
+          "en": "Routine care and minor illnesses are not covered."
+        },
+        {
+          "en": "The travel distance can be up to about 30 minutes extra for general specialists and about 60 minutes for specialised care. Rules differ by state."
+        }
+      ],
+      "next": [
+        "family-doctor"
+      ],
+      "terms": [
+        "terminservicestelle"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/termin-beim-facharzt-nach-4-wochen-so-vermittelt-sie-die-nummer-116-117-12494"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-health-fund",
+      "category": "money",
+      "title": {
+        "en": "Compare health funds by their additional contribution"
+      },
+      "summary": {
+        "en": "Each public health fund sets its own additional contribution. The average for 2027 is 2.9 percent, and your fund can charge more or less."
+      },
+      "why": {
+        "en": "The additional contribution is part of what you pay each month, and you are tied to your fund for a year."
+      },
+      "steps": [
+        {
+          "en": "Compare the additional contribution (Zusatzbeitrag) of the funds you can join. Each fund sets its own."
+        },
+        {
+          "en": "Also compare services you need, such as an app or a local office."
+        },
+        {
+          "en": "After you join, you are bound to the fund for at least twelve months."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "If your fund raises its additional contribution, you may cancel until the end of the month from which the increase applies."
+        },
+        {
+          "en": "If you switch, the new fund’s notification of the switch counts as your cancellation."
+        },
+        {
+          "en": "The 2.9 percent is an average set by the health ministry on 30 October 2026. It is not what every fund charges."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A regular cancellation takes effect at the end of the second month after the month in which you give notice."
+        }
+      ],
+      "next": [
+        "health-insurance"
+      ],
+      "terms": [
+        "zusatzbeitrag",
+        "krankenkasse"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "moveIn",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt.html",
+        "https://www.gesetze-im-internet.de/sgb_5/__175.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "check-gym-contract",
+      "category": "everyday",
+      "title": {
+        "en": "Check a gym contract before you sign"
+      },
+      "summary": {
+        "en": "A gym may tie you for up to 24 months at first. After that the contract can only run on without end date, with at most one month’s notice. A move is usually not a reason to leave early."
+      },
+      "why": {
+        "en": "Long gym contracts are a common trap, and early exits are hard."
+      },
+      "steps": [
+        {
+          "en": "Ask for the initial term. Up to 24 months is allowed."
+        },
+        {
+          "en": "Check what happens after the initial term. Contracts from 1 March 2022 may renew only for an indefinite period, with a notice period of at most one month."
+        },
+        {
+          "en": "Check how you can cancel. A contract signed online or in an app must also be cancellable online."
+        },
+        {
+          "en": "Look at the price list and any extra fees before you sign."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Older contracts can still renew for a fixed period, but never automatically for more than one year."
+        },
+        {
+          "en": "This is general information, not legal advice."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A move to another city is generally not a valid reason for early termination, according to a Federal Court ruling (XII ZR 62/15). The gym may still find a solution."
+        },
+        {
+          "en": "If the cancel button is missing or badly designed, you can cancel at any time without notice."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "Serious and lasting illness after signing can justify early termination with a doctor’s certificate. Give notice within two weeks of learning of the reason."
+        }
+      ],
+      "next": [
+        "cancel-online-button"
+      ],
+      "block": "B04",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/fitnessstudios-was-in-vertraegen-nicht-erlaubt-ist-21641"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "loyalty-cards",
+      "category": "money",
+      "title": {
+        "en": "Decide whether to use shop loyalty cards"
+      },
+      "summary": {
+        "en": "Loyalty cards usually give a discount of 0.5 to 3 percent in the form of points. In return the shop can build a profile of how you shop."
+      },
+      "why": {
+        "en": "The discount is small. The data you give away is the real price."
+      },
+      "steps": [
+        {
+          "en": "Ask what the card costs and what discount it gives before you sign up."
+        },
+        {
+          "en": "Read what you agree to. Name and address may be used for advertising until you object. Phone number and email need your separate consent."
+        },
+        {
+          "en": "You can withdraw your consent and ask for your data to be deleted."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Card or no card"
+        },
+        "items": [
+          {
+            "name": "Use a loyalty card",
+            "tag": {
+              "en": "Points as a discount"
+            },
+            "pros": [
+              {
+                "en": "Usually a discount of 0.5 to 3 percent, as points"
+              },
+              {
+                "en": "Mostly free"
+              }
+            ],
+            "cons": [
+              {
+                "en": "You are no longer anonymous and firms can build profiles"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/werbung/kundenkarten-wenig-rabatt-fuer-viel-information-13862"
+          },
+          {
+            "name": "Pay without a card",
+            "tag": {
+              "en": "No profile"
+            },
+            "pros": [
+              {
+                "en": "No shopping profile tied to you"
+              }
+            ],
+            "cons": [
+              {
+                "en": "In shops with loyalty systems you pay a bit more, because card holders’ discounts are paid for by all customers"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/werbung/kundenkarten-wenig-rabatt-fuer-viel-information-13862"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "discount",
+            "label": {
+              "en": "Biggest saving"
+            }
+          },
+          {
+            "id": "privacy",
+            "label": {
+              "en": "Least data shared"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "discount",
+            "item": "Use a loyalty card",
+            "why": {
+              "en": "It usually gives a discount of 0.5 to 3 percent."
+            }
+          },
+          {
+            "criterion": "privacy",
+            "item": "Pay without a card",
+            "why": {
+              "en": "With a card you are no longer anonymous, and the shop can make a profile."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "tips": [
+        {
+          "en": "The Verbraucherzentrale page is from 2022. Shop apps may have changed since."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The shop may record the place, time, price and discount of each purchase. It may record which goods you bought only with your explicit consent."
+        }
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/werbung/kundenkarten-wenig-rabatt-fuer-viel-information-13862"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-student-housing",
+      "category": "everyday",
+      "title": {
+        "en": "Choose between a dorm, a shared flat and your own flat"
+      },
+      "summary": {
+        "en": "A dorm room costs about €267 a month on average, a room in a shared flat €238 to €494, and your own flat about €475. Dorm rooms are popular, so apply early."
+      },
+      "why": {
+        "en": "Housing is the biggest cost for most students, and the cheapest options go first."
+      },
+      "steps": [
+        {
+          "en": "Apply for a dorm room at the local Studierendenwerk and check its deadlines.",
+          "where": {
+            "en": "Local Studierendenwerk"
+          },
+          "when": {
+            "en": "As soon as you have your place"
+          }
+        },
+        {
+          "en": "Start the search for a shared flat or flat once your study place is confirmed. Your university can help."
+        },
+        {
+          "en": "No home on arrival? Sublet, or stay in a hostel, youth hostel or guesthouse. Some Studierendenwerke and student parishes offer short stays."
+        },
+        {
+          "en": "Use the DAAD dorm finder to see many halls."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Three ways to live"
+        },
+        "intro": {
+          "en": "Average monthly costs from the DAAD. They differ a lot by city."
+        },
+        "items": [
+          {
+            "name": "Dorm room",
+            "tag": {
+              "en": "Via the Studierendenwerk"
+            },
+            "pros": [
+              {
+                "en": "Average about €267 a month"
+              },
+              {
+                "en": "More than 40 percent of international students live in halls"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Rooms are very popular, so you must apply in time"
+              }
+            ],
+            "url": "https://www.daad.de/de/in-deutschland-studieren/leben-in-deutschland/wohnen/",
+            "price": {
+              "en": "About €267 a month on average"
+            }
+          },
+          {
+            "name": "Room in a shared flat",
+            "tag": {
+              "en": "WG"
+            },
+            "pros": [
+              {
+                "en": "Costs vary: €238 to €494 a month depending on the place"
+              }
+            ],
+            "cons": [
+              {
+                "en": "You have to find it yourself"
+              }
+            ],
+            "url": "https://www.daad.de/de/in-deutschland-studieren/leben-in-deutschland/wohnen/",
+            "price": {
+              "en": "€238 to €494 a month"
+            }
+          },
+          {
+            "name": "Your own flat",
+            "tag": {
+              "en": "Whole flat"
+            },
+            "pros": [
+              {
+                "en": "Your own space"
+              }
+            ],
+            "cons": [
+              {
+                "en": "The most expensive: about €475 a month on average"
+              }
+            ],
+            "url": "https://www.daad.de/de/in-deutschland-studieren/leben-in-deutschland/wohnen/",
+            "price": {
+              "en": "About €475 a month on average"
+            }
+          }
+        ],
+        "criteria": [
+          {
+            "id": "lowest-average",
+            "label": {
+              "en": "Lowest average rent"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "lowest-average",
+            "item": "Dorm room",
+            "why": {
+              "en": "The DAAD gives about €267 a month on average for a dorm room, against €475 for your own flat."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "pitfalls": [
+        {
+          "en": "The DAAD page shows no date for these figures. For a 30 m² flat it names about €696 in Frankfurt and about €384 in Leipzig."
+        },
+        {
+          "en": "Beware of fake flat listings. See the card on fake listings."
+        }
+      ],
+      "next": [
+        "temporary-housing-options",
+        "rental-scams"
+      ],
+      "block": "B04",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 0,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "study"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.daad.de/de/in-deutschland-studieren/leben-in-deutschland/wohnen/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-eprescription-method",
+      "category": "everyday",
+      "title": {
+        "en": "Choose how to redeem an e-prescription"
+      },
+      "summary": {
+        "en": "You can redeem an e-prescription with your health insurance card at the pharmacy, with the E-Rezept app, or with a paper printout. Most public prescriptions must be redeemed within 28 days."
+      },
+      "why": {
+        "en": "A prescription that runs out can only be redeemed as a private prescription, at your own cost."
+      },
+      "steps": [
+        {
+          "en": "Hand your health insurance card to the pharmacy. It reads the prescription and needs no PIN.",
+          "where": {
+            "en": "Any pharmacy"
+          }
+        },
+        {
+          "en": "Or use the E-Rezept app: it needs a phone and card with NFC and the card’s PIN, or a login with a GesundheitsID from your insurer."
+        },
+        {
+          "en": "Or ask the doctor’s practice for a paper printout with a code that the pharmacy scans."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Three ways to redeem"
+        },
+        "items": [
+          {
+            "name": "Health insurance card (eGK)",
+            "tag": {
+              "en": "At the pharmacy"
+            },
+            "pros": [
+              {
+                "en": "No PIN needed"
+              },
+              {
+                "en": "No phone needed"
+              }
+            ],
+            "cons": [
+              {
+                "en": "You must go to the pharmacy"
+              }
+            ],
+            "url": "https://gesund.bund.de/das-e-rezept"
+          },
+          {
+            "name": "E-Rezept app",
+            "tag": {
+              "en": "On your phone"
+            },
+            "pros": [
+              {
+                "en": "You can choose a pharmacy and reserve the medicine for pickup or delivery"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Needs an NFC phone and card with PIN, or a GesundheitsID from your insurer"
+              }
+            ],
+            "url": "https://gesund.bund.de/das-e-rezept"
+          },
+          {
+            "name": "Paper printout",
+            "tag": {
+              "en": "Printout from the practice"
+            },
+            "pros": [
+              {
+                "en": "The pharmacy scans the code on it"
+              }
+            ],
+            "cons": [
+              {
+                "en": "If you lose it, you must use your card or app, or get a new printout"
+              }
+            ],
+            "url": "https://gesund.bund.de/das-e-rezept"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "simplest",
+            "label": {
+              "en": "Simplest"
+            }
+          },
+          {
+            "id": "reserve",
+            "label": {
+              "en": "Reserve or delivery"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "simplest",
+            "item": "Health insurance card (eGK)",
+            "why": {
+              "en": "You only put the card in the reader. No PIN is needed."
+            }
+          },
+          {
+            "criterion": "reserve",
+            "item": "E-Rezept app",
+            "why": {
+              "en": "It lets you choose a pharmacy and reserve for pickup or delivery."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "tips": [
+        {
+          "en": "Relatives or friends can pick up your medicine, because redemption is not tied to one person."
+        },
+        {
+          "en": "Private insurers may offer the e-prescription. The page does not describe their rules."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "After at most 28 days, most public-insurance prescriptions can only be redeemed as private prescriptions, at your own cost."
+        },
+        {
+          "en": "A redeemed prescription cannot be used again."
+        }
+      ],
+      "next": [
+        "online-pharmacy-check",
+        "arrival-pharmacy-night"
+      ],
+      "terms": [
+        "e-rezept"
+      ],
+      "block": "B04",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://gesund.bund.de/das-e-rezept"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-card-type",
+      "category": "money",
+      "title": {
+        "en": "Choose between a debit card and a credit card"
+      },
+      "summary": {
+        "en": "A debit card takes the money from your account at once and is often free with the account. A credit card collects payments at the end of the month, usually costs extra, and is accepted more often abroad."
+      },
+      "why": {
+        "en": "The card decides what you pay, when the money leaves your account and where you can use it."
+      },
+      "steps": [
+        {
+          "en": "Look at the card that comes with your current account. Many banks give a debit card free of charge."
+        },
+        {
+          "en": "Ask what a credit card costs per year before you order one."
+        },
+        {
+          "en": "For hotel or rental car deposits abroad, a real credit card is recommended."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Two kinds of card"
+        },
+        "items": [
+          {
+            "name": "Debit card",
+            "tag": {
+              "en": "Includes the Girocard"
+            },
+            "pros": [
+              {
+                "en": "The account is charged at once"
+              },
+              {
+                "en": "Many banks issue it free with the current account"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Accepted less often abroad than credit cards"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/kreditkarte-oder-debitkarte-das-sind-die-unterschiede-65038"
+          },
+          {
+            "name": "Credit card",
+            "tag": {
+              "en": "Monthly settlement"
+            },
+            "pros": [
+              {
+                "en": "Accepted more often abroad"
+              },
+              {
+                "en": "Recommended for deposits at hotels and car rentals"
+              },
+              {
+                "en": "Payments are collected together at the end of the month"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Usually costs extra"
+              }
+            ],
+            "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/kreditkarte-oder-debitkarte-das-sind-die-unterschiede-65038"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "cheaper",
+            "label": {
+              "en": "Cheaper"
+            }
+          },
+          {
+            "id": "abroad",
+            "label": {
+              "en": "Better abroad and for deposits"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "cheaper",
+            "item": "Debit card",
+            "why": {
+              "en": "It is often free with the current account."
+            }
+          },
+          {
+            "criterion": "abroad",
+            "item": "Credit card",
+            "why": {
+              "en": "It is accepted more often abroad and recommended for hotel and car rental deposits."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "pitfalls": [
+        {
+          "en": "Both cards show 16 digits, a validity date and your name. Only a small mark “Debit” or “Credit” shows the type."
+        }
+      ],
+      "next": [
+        "ways-to-pay",
+        "bank-account"
+      ],
+      "block": "B04",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/kreditkarte-oder-debitkarte-das-sind-die-unterschiede-65038"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "choose-used-bike",
+      "category": "everyday",
+      "title": {
+        "en": "Choose where to buy a used bike"
+      },
+      "summary": {
+        "en": "A dealer costs more but is more reliable. A private seller is cheaper, but a very low price can mean a stolen bike."
+      },
+      "why": {
+        "en": "Used bikes are common and the risks are different for each source."
+      },
+      "steps": [
+        {
+          "en": "Ask for the original receipt."
+        },
+        {
+          "en": "For a private sale, write a contract with the frame number, the seller’s name and ID number."
+        },
+        {
+          "en": "The frame number is usually under the bottom bracket or on the seat tube. The police can check it in their stolen-goods database."
+        },
+        {
+          "en": "Test-ride the bike and check brakes, lights and tyres before you pay."
+        }
+      ],
+      "documents": [],
+      "choices": {
+        "title": {
+          "en": "Dealer or private seller"
+        },
+        "intro": {
+          "en": "General guidance from ADAC. We do not recommend a seller."
+        },
+        "items": [
+          {
+            "name": "Bike dealer",
+            "tag": {
+              "en": "More expensive, reliable"
+            },
+            "pros": [
+              {
+                "en": "Gives at least a one-year warranty on used goods"
+              },
+              {
+                "en": "ADAC calls dealers reliable"
+              }
+            ],
+            "cons": [
+              {
+                "en": "Higher prices"
+              }
+            ],
+            "url": "https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/kauf-ausruestung/gebrauchtes-fahrrad-kaufen/"
+          },
+          {
+            "name": "Private seller",
+            "tag": {
+              "en": "Cheaper, riskier"
+            },
+            "pros": [
+              {
+                "en": "Lower prices"
+              }
+            ],
+            "cons": [
+              {
+                "en": "An offer that is too good can mean a stolen bike"
+              },
+              {
+                "en": "The seller can exclude the warranty in writing. Otherwise a private seller is liable for two years"
+              }
+            ],
+            "url": "https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/kauf-ausruestung/gebrauchtes-fahrrad-kaufen/"
+          }
+        ],
+        "criteria": [
+          {
+            "id": "cheaper",
+            "label": {
+              "en": "Cheaper"
+            }
+          },
+          {
+            "id": "warranty",
+            "label": {
+              "en": "Warranty"
+            }
+          },
+          {
+            "id": "reliable",
+            "label": {
+              "en": "More reliable"
+            }
+          }
+        ],
+        "verdicts": [
+          {
+            "criterion": "cheaper",
+            "item": "Private seller",
+            "why": {
+              "en": "ADAC says dealers are more expensive."
+            }
+          },
+          {
+            "criterion": "warranty",
+            "item": "Bike dealer",
+            "why": {
+              "en": "A dealer has to give a warranty of at least one year on used goods. A private seller can exclude it in writing."
+            }
+          },
+          {
+            "criterion": "reliable",
+            "item": "Bike dealer",
+            "why": {
+              "en": "ADAC calls dealers reliable. A very cheap offer from a private seller may be stolen."
+            }
+          }
+        ],
+        "asOf": "2026-12-20"
+      },
+      "next": [
+        "bike-theft"
+      ],
+      "block": "B04",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "arrival",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/kauf-ausruestung/gebrauchtes-fahrrad-kaufen/"
+      ],
+      "status": "verified"
     }
   ]
 }
