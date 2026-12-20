@@ -33,13 +33,12 @@ export function Entitled() {
       <h1 className="font-sign text-[32px] leading-none font-bold">{t('entitled.title')}</h1>
       <p className="mt-3 text-muted">{t('entitled.intro')}</p>
 
-      <div role="tablist" aria-label={t('entitled.filter')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">
+      <div role="group" aria-label={t('entitled.filter')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">
         {CATEGORIES.map((c) => (
           <button
             key={c}
             type="button"
-            role="tab"
-            aria-selected={cat === c}
+            aria-pressed={cat === c}
             onClick={() => setCat(c)}
             className={`shrink-0 rounded-md border-2 px-3 py-1.5 text-[15px] font-semibold ${
               cat === c ? 'border-ink bg-ink text-paper' : 'border-ink/20'

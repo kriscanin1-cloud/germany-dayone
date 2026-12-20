@@ -1,15 +1,27 @@
 // Anonymous product events → Supabase `events` table (insert-only, see supabase/migrations/001_schema.sql).
 // If Supabase is not configured the calls are silent no-ops, so the app works without it.
-import { createClient, type SupabaseClient } from '@supabase/supabase-js'
+import type { SupabaseClient } from '@supabase/supabase-js'
 import { load } from './storage'
 
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
 
 let client: SupabaseClient | null = null
-function db(): SupabaseClient | null {
+/**
+ * The client, created on first use. supabase-js is loaded with import() so it is not part of the
+ * first download (about a fifth of the bundle). Null when Supabase is not configured or the file
+ * could not be loaded (e.g. offline before it was cached).
+ */
+async function db(): Promise<SupabaseClient | null> {
   if (!url || !key) return null
-  if (!client) client = createClient(url, key, { auth: { persistSession: false } })
+  if (!client) {
+    try {
+      const { createClient } = await import('@supabase/supabase-js')
+      client = createClient(url, key, { auth: { persistSession: false } })
+    } catch {
+      return null
+    }
+  }
   return client
 }
 
@@ -19,7 +31,7 @@ type Props = Record<string, string | number | boolean | null>
 
 /** Never pass emails, free text or nationality here. */
 export async function track(name: string, props: Props = {}): Promise<void> {
-  const c = db()
+  const c = await db()
   if (!c) {
     if (import.meta.env.DEV) console.debug('[track]', name, props)
     return
@@ -37,7 +49,7 @@ export async function track(name: string, props: Props = {}): Promise<void> {
  * Deliberately WITHOUT anon_id: the row can't be linked to the person, their events or their phone.
  */
 export async function submitSituation(row: Record<string, unknown>): Promise<void> {
-  const c = db()
+  const c = await db()
   if (!c) {
     if (import.meta.env.DEV) console.debug('[situation]', row)
     return
@@ -54,10 +66,11 @@ export async function submitSituation(row: Record<string, unknown>): Promise<voi
  * the message can't be linked to the person's usage. Returns false if it could not be sent.
  */
 export async function sendFeedback(row: { rating: number | null; message: string | null }): Promise<boolean> {
-  const c = db()
+  const c = await db()
   if (!c) {
     if (import.meta.env.DEV) console.debug('[feedback]', row)
-    return true
+    // not configured = silent no-op; configured but not loaded = the message was not sent
+    return !analyticsEnabled
   }
   try {
     const { error } = await c.from('feedback').insert(row)

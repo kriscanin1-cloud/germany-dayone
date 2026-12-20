@@ -91,6 +91,11 @@ body {
   outline-offset: 2px;
 }
 
+/* a heading that gets focus from code (screen change) is not a control: no ring */
+h1[tabindex='-1']:focus-visible {
+  outline: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   * {
     transition: none !important;

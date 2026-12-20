@@ -1,11 +1,12 @@
-import { useEffect, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useEffect, useState, type MouseEvent } from 'react'
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
 import { fmtChecked } from '../lib/dates'
 import { track } from '../lib/analytics'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { dueDate, daysBetween, parseDate } from '../lib/engine'
 import { glossary, termsFor } from '../lib/glossary'
 import { t } from '../lib/i18n'
+import { withApp } from '../lib/pageTitle'
 import { safeUrl } from '../lib/url'
 import { toProfile } from '../lib/questionnaire'
 import { sampleProfile } from '../lib/sample'
@@ -16,6 +17,8 @@ import { DoneDialog } from './Timeline'
 
 export function TaskDetail() {
   const { id } = useParams()
+  const navigate = useNavigate()
+  const { key } = useLocation()
   const task = scenario.tasks.find((x) => x.id === id)
   const { saved, isDone, ask, asking, confirm, close } = useDone()
   // the example plan's profile, fixed for this visit (it counts days from "today")
@@ -24,6 +27,15 @@ export function TaskDetail() {
   useEffect(() => {
     if (task) track('task_opened', { task: task.id })
   }, [task])
+  useEffect(() => {
+    if (task) document.title = withApp(task.title.en)
+  }, [task])
+  /** Back goes to where the person came from (the plan at the same place, a topic, a word); a direct link goes to the plan. */
+  const goBack = (e: MouseEvent) => {
+    if (key === 'default') return
+    e.preventDefault()
+    navigate(-1)
+  }
 
   if (!task) {
     return (
@@ -47,7 +59,7 @@ export function TaskDetail() {
 
   return (
     <article className="pb-6">
-      <Link to="/timeline" className="-ml-1 font-semibold">‹ {t('task.back')}</Link>
+      <Link to="/timeline" onClick={goBack} className="-ml-1 inline-block py-2 font-semibold">‹ {t('task.back')}</Link>
 
       <div className="mt-4 flex flex-wrap items-center gap-2 text-sm font-semibold">
         {week && <span className="bg-sign px-2 py-0.5">{t('task.when', { n: String(week) })}</span>}

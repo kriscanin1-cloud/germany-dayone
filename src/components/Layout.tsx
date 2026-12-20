@@ -1,11 +1,12 @@
-import { useEffect } from 'react'
-import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { Suspense, useEffect, useRef } from 'react'
+import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import { HAS_DRAFTS, SHOW_DRAFTS } from '../lib/content'
 import { t } from '../lib/i18n'
 import { PhoneBar } from './PhoneBar'
 import { InstallBar } from './InstallBar'
 import { load } from '../lib/storage'
 import { track } from '../lib/analytics'
+import { pageTitle } from '../lib/pageTitle'
 import { screenOf } from '../lib/screen'
 
 const tabs = [
@@ -17,9 +18,37 @@ const tabs = [
 
 export function Layout() {
   const { pathname } = useLocation()
-  // a new screen starts at the top
+  // the browser tab / history says where the person is
   useEffect(() => {
-    window.scrollTo({ top: 0 })
+    const title = pageTitle(pathname)
+    if (title) document.title = title
+  }, [pathname])
+  // after a screen change, move focus to its heading so a screen reader announces the new page.
+  // Screens load on demand, so wait (briefly) for the heading to exist. Not on the first load.
+  const first = useRef(true)
+  const main = useRef<HTMLElement>(null)
+  useEffect(() => {
+    if (first.current) {
+      first.current = false
+      return
+    }
+    const root = main.current
+    if (!root) return
+    const focusHeading = () => {
+      const h = root.querySelector('h1')
+      if (!h) return false
+      h.setAttribute('tabindex', '-1')
+      h.focus({ preventScroll: true })
+      return true
+    }
+    if (focusHeading()) return
+    const watch = new MutationObserver(() => focusHeading() && watch.disconnect())
+    watch.observe(root, { childList: true, subtree: true })
+    const stop = setTimeout(() => watch.disconnect(), 3000)
+    return () => {
+      watch.disconnect()
+      clearTimeout(stop)
+    }
   }, [pathname])
   // which parts people open: one event per screen change, route name only (no ids), example mode flagged
   useEffect(() => {
@@ -30,6 +59,15 @@ export function Layout() {
   const active = (to: string) => pathname.startsWith(to) || (to === '/timeline' && pathname.startsWith('/task/'))
   return (
     <div className="mx-auto flex min-h-full max-w-md flex-col bg-paper">
+      {/* new screens start at the top; Back returns to where the person was in the list */}
+      <ScrollRestoration />
+      <button
+        type="button"
+        onClick={() => main.current?.focus({ preventScroll: false })}
+        className="sr-only focus:not-sr-only focus:m-2 focus:rounded-md focus:bg-ink focus:px-3 focus:py-2 focus:font-semibold focus:text-paper"
+      >
+        {t('nav.skip')}
+      </button>
       {SHOW_DRAFTS && HAS_DRAFTS && (
         <p className="border-b border-ink/15 bg-sign-soft px-4 py-1.5 text-center text-sm">{t('draft.banner')}</p>
       )}
@@ -43,10 +81,12 @@ export function Layout() {
           </Link>
         </div>
       )}
-      <main className="flex-1 px-5 pt-6 pb-28">
-        <Outlet />
+      <main ref={main} tabIndex={-1} className="flex-1 px-5 pt-6 pb-28 outline-none">
+        <Suspense fallback={null}>
+          <Outlet />
+        </Suspense>
       </main>
-      <nav className="safe-bottom fixed inset-x-0 bottom-0 mx-auto max-w-md border-t-2 border-ink bg-paper">
+      <nav aria-label={t('nav.label')} className="safe-bottom fixed inset-x-0 bottom-0 mx-auto max-w-md border-t-2 border-ink bg-paper">
         <ul className="grid grid-cols-4 gap-1 p-1.5">
           {tabs.map((tab) => (
             <li key={tab.to}>
