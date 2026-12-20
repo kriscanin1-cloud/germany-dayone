@@ -13,6 +13,7 @@ import { People } from './screens/People'
 import { Personalise } from './screens/Personalise'
 import { Entitled } from './screens/Entitled'
 import { ErrorScreen } from './screens/ErrorScreen'
+import { Glossary } from './screens/Glossary'
 import { TaskDetail } from './screens/TaskDetail'
 import { Timeline } from './screens/Timeline'
 import { Welcome } from './screens/Welcome'
@@ -45,6 +46,7 @@ const router = createHashRouter([
       { path: '/about', element: <About /> },
       { path: '/discover/personalise', element: <Personalise /> },
       { path: '/discover/city', element: <CityGuide /> },
+      { path: '/glossary', element: <Glossary /> },
     ],
   },
   { path: '*', element: <Navigate to="/" replace /> },

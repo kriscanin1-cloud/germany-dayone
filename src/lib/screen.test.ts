@@ -7,6 +7,7 @@ describe('screen name for analytics', () => {
     expect(screenOf('/task/anmeldung')).toBe('task')
     expect(screenOf('/people/new')).toBe('people_new')
     expect(screenOf('/discover/city')).toBe('discover_city')
+    expect(screenOf('/glossary')).toBe('glossary')
   })
   it('ignores unknown paths', () => {
     expect(screenOf('/')).toBeNull()

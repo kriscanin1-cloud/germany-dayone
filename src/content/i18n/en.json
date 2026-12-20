@@ -344,5 +344,19 @@
   "task.partner": "Partner",
   "task.commission": "We may earn a commission.",
   "task.pricesChecked": "Prices checked on {date}",
-  "task.verdict": "{label}: {item}"
+  "task.verdict": "{label}: {item}",
+  "task.terms": "Words to know",
+  "glossary.title": "German words",
+  "glossary.intro": "Words you will meet at offices, in letters and in contracts, in plain English.",
+  "glossary.cta": "German words you will meet",
+  "glossary.ctaHint": "Office and everyday words, explained in plain English.",
+  "glossary.search": "Search the glossary",
+  "glossary.searchPh": "e.g. Anmeldung",
+  "glossary.empty": "Nothing found for “{q}”.",
+  "glossary.none": "The glossary is not ready yet.",
+  "glossary.seeAlso": "See also:",
+  "glossary.tasks": "Where you need it:",
+  "glossary.checked": "Checked on {date}.",
+  "glossary.back": "‹ Back",
+  "me.glossary": "German words"
 }

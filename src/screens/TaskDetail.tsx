@@ -4,6 +4,7 @@ import { fmtChecked } from '../lib/dates'
 import { track } from '../lib/analytics'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { dueDate, daysBetween, parseDate } from '../lib/engine'
+import { glossary, termsFor } from '../lib/glossary'
 import { t } from '../lib/i18n'
 import { safeUrl } from '../lib/url'
 import { toProfile } from '../lib/questionnaire'
@@ -41,6 +42,7 @@ export function TaskDetail() {
   const titles = new Map(scenario.tasks.map((x) => [x.id, x.title.en]))
   const deps = task.dependsOn.filter((d) => !saved.done.includes(d))
   const verdicts = task.choices ? verdictCards(task.choices) : []
+  const words = termsFor(task, glossary)
   const after = nextCards(task, scenario.tasks, profile ?? example, SHOW_DRAFTS)
 
   return (
@@ -63,6 +65,21 @@ export function TaskDetail() {
       <Section title={t('task.why')}>
         <p>{task.why.en}</p>
       </Section>
+
+      {words.length > 0 && (
+        <Section title={t('task.terms')}>
+          <ul className="flex flex-wrap gap-2">
+            {words.map((w) => (
+              <li key={w.id} className="max-w-full">
+                <Link to={`/glossary#${w.id}`} className="block rounded-md border-2 border-ink/20 px-3 py-1.5 text-left">
+                  <span className="font-sign font-bold">{w.term}</span>
+                  <span className="text-sm text-muted"> · {w.short.en}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
 
       {task.choices && (
         <Section title={task.choices.title.en}>
