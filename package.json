@@ -8,7 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint --deny-warnings",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "content:stale": "node scripts/content-stale.mjs"
   },
   "dependencies": {
     "@fontsource/barlow": "^5.3.0",

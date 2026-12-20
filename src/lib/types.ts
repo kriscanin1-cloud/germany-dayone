@@ -52,6 +52,16 @@ export interface Link {
   official: boolean
 }
 
+/** A step is a text; where, when and cost are optional extras shown under it. */
+export type Step = T & {
+  /** where exactly, e.g. "Lidl, any branch" */
+  where?: T
+  /** when, e.g. "on the day you arrive" */
+  when?: T
+  /** how much, e.g. "about €10" */
+  cost?: T
+}
+
 /** One provider or route to compare, e.g. a mobile network or a bank. */
 export interface ChoiceItem {
   name: string
@@ -60,6 +70,26 @@ export interface ChoiceItem {
   pros: T[]
   cons: T[]
   url: string
+  /** e.g. "€10 for 4 weeks" */
+  price?: T
+  /** what you need, e.g. "passport", "an address in Germany" */
+  needs?: T[]
+  /** true = partner. Gets a "Partner" label; the order of items never changes. */
+  sponsored?: boolean
+}
+
+/** A question the verdicts answer, e.g. 'easiest', 'cheapest', 'best-for-students'. */
+export interface ChoiceCriterion {
+  id: string
+  label: T
+}
+
+/** The best item for one criterion. `item` is a ChoiceItem.name exactly as written in items. */
+export interface ChoiceVerdict {
+  /** id from criteria */
+  criterion: string
+  item: string
+  why: T
 }
 
 export interface Choices {
@@ -68,7 +98,14 @@ export interface Choices {
   items: ChoiceItem[]
   /** e.g. "Prices checked in Nov 2026" */
   note?: T
+  criteria?: ChoiceCriterion[]
+  verdicts?: ChoiceVerdict[]
+  /** ISO date the prices were checked on */
+  asOf?: string
 }
+
+/** How fast a card goes out of date. Not shown to people; used for review dates. */
+export type Volatility = 'high' | 'medium' | 'low' | 'event'
 
 export interface Task {
   id: string
@@ -76,12 +113,25 @@ export interface Task {
   title: T
   summary: T
   why: T
-  steps: T[]
+  steps: Step[]
   documents: T[]
   /** options to compare (providers, banks…) */
   choices?: Choices
   /** short practical tips */
   tips?: T[]
+  /** how people get cheated, what is often done wrong */
+  pitfalls?: T[]
+  /** what to do if … */
+  ifItGoesWrong?: T[]
+  /** task ids worth opening after this one */
+  next?: string[]
+  /** glossary term ids */
+  terms?: string[]
+  /** content block 'B01' … 'B08', for grouping and checks */
+  block?: string
+  volatility?: Volatility
+  /** ISO date to check this card again */
+  reviewBy?: string
   deadline: { offsetDays: number; from?: DeadlineFrom; fallbackOffsetDays?: number; hard: boolean; note?: T }
   dependsOn: string[]
   appliesTo: AppliesTo
@@ -125,6 +175,52 @@ export interface Milestone {
   lastVerified: string
   /** pages the facts were checked against when it was marked verified */
   sources?: string[]
+  status: ContentStatus
+}
+
+/** A German word the person will meet, with a plain explanation. */
+export interface Term {
+  /** kebab-case, e.g. 'anmeldung' */
+  id: string
+  /** the German word as written, e.g. 'Anmeldung' */
+  term: string
+  /** how to say it, in letters, e.g. 'AHN-mel-doong' */
+  say?: string
+  /** one line */
+  short: T
+  /** 2–4 sentences */
+  explain: T
+  /** ids of other terms */
+  seeAlso?: string[]
+  /** ids of tasks where the term is needed */
+  tasks?: string[]
+  lastVerified: string
+  sources: string[]
+  status: ContentStatus
+}
+
+export type RegionalWordKind = 'greeting' | 'food' | 'transport' | 'everyday'
+
+/** A word or phrase that is local to a city or a state. */
+export interface RegionalWord {
+  id: string
+  /** e.g. 'Moin', 'Schrippe' */
+  word: string
+  say?: string
+  kind: RegionalWordKind
+  /** city ids from places.de.json */
+  cities?: string[]
+  states?: StateCode[]
+  /** e.g. "Ruhr area", when it is neither a city nor a state */
+  region?: T
+  meaning: T
+  /** when and where to say it */
+  use: T
+  /** what would go wrong */
+  avoid?: T
+  example?: T
+  lastVerified: string
+  sources: string[]
   status: ContentStatus
 }
 

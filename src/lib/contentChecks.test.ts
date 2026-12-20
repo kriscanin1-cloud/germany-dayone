@@ -1,0 +1,232 @@
+// The checks must catch errors, not only pass on good content: each one gets a seeded mistake here.
+import { describe, expect, it } from 'vitest'
+import {
+  blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
+  invisibleCards, lateDependencies, reviewProblems, unknownPlaces, verifiedProblems,
+  type ContentSet, type Located,
+} from './contentChecks'
+import { parseDate } from './engine'
+import type { RegionalWord, Task, Term } from './types'
+
+const OLD = 'src/content/first30days.de.json'
+const NEW = 'src/content/tasks/b01-arrival.json'
+const today = parseDate('2026-12-20')
+
+const task = (over: Partial<Task> = {}): Task => ({
+  id: 'a', category: 'status', title: { en: 'A' }, summary: { en: 's' }, why: { en: 'w' }, steps: [{ en: 'step' }],
+  documents: [], deadline: { offsetDays: 1, hard: false }, dependsOn: [], appliesTo: { purposes: 'all' },
+  links: [], lastVerified: '2026-12-01', sources: ['https://example.org/a'], status: 'verified', ...over,
+})
+const term = (over: Partial<Term> = {}): Term => ({
+  id: 'anmeldung', term: 'Anmeldung', short: { en: 'registration' }, explain: { en: 'x' },
+  lastVerified: '2026-12-01', sources: ['https://example.org/t'], status: 'verified', ...over,
+})
+const word = (over: Partial<RegionalWord> = {}): RegionalWord => ({
+  id: 'moin', word: 'Moin', kind: 'greeting', meaning: { en: 'hello' }, use: { en: 'any time' },
+  lastVerified: '2026-12-01', sources: ['https://example.org/w'], status: 'verified', ...over,
+})
+const at = <T>(file: string, ...items: T[]): Located<T>[] => items.map((item) => ({ file, item }))
+const set = (over: Partial<ContentSet> = {}): ContentSet => ({ tasks: [], entitlements: [], milestones: [], terms: [], words: [], ...over })
+
+describe('a clean set passes every check', () => {
+  const c = set({ tasks: at(NEW, task({ block: 'B01', next: [], terms: ['anmeldung'] })), terms: at('g.json', term({ tasks: ['a'] })), words: at('r.json', word()) })
+  it('has no problems', () => {
+    expect(duplicateIds(c)).toEqual([])
+    expect(brokenReferences(c)).toEqual([])
+    expect(dependencyCycles(c)).toEqual([])
+    expect(lateDependencies(c)).toEqual([])
+    expect(unknownPlaces(c, new Set(['berlin']), new Set(['DE-BE']))).toEqual([])
+    expect(verifiedProblems(c, '2026-12-20')).toEqual([])
+    expect(cardProblems(c)).toEqual([])
+    expect(choiceProblems(c)).toEqual([])
+    expect(reviewProblems(c)).toEqual([])
+    expect(invisibleCards(c, today)).toEqual([])
+    expect(blockCoverage(c, today)).toEqual([])
+  })
+})
+
+describe('1. duplicate ids', () => {
+  it('names both files, also between old and new cards, terms and words', () => {
+    const c = set({
+      tasks: [...at(OLD, task()), ...at(NEW, task())],
+      terms: at('g.json', term(), term()),
+      words: at('r.json', word(), word()),
+    })
+    expect(duplicateIds(c)).toEqual([
+      `${NEW} · a: duplicate task id (also in ${OLD})`,
+      'g.json · anmeldung: duplicate term id (also in g.json)',
+      'r.json · moin: duplicate regional word id (also in r.json)',
+    ])
+  })
+})
+
+describe('2. broken references', () => {
+  it('finds dependsOn, next, terms, seeAlso and term tasks that point nowhere', () => {
+    const c = set({
+      tasks: at(NEW, task({ dependsOn: ['x1'], next: ['x2'], terms: ['x3'] })),
+      terms: at('g.json', term({ seeAlso: ['x4'], tasks: ['x5'] })),
+    })
+    expect(brokenReferences(c)).toEqual([
+      `${NEW} · a: dependsOn "x1" does not exist`,
+      `${NEW} · a: next "x2" does not exist`,
+      `${NEW} · a: terms "x3" is not in the glossary`,
+      'g.json · anmeldung: seeAlso "x4" is not in the glossary',
+      'g.json · anmeldung: tasks "x5" does not exist',
+    ])
+  })
+})
+
+describe('3. cycles', () => {
+  it('finds a cycle and names a card in it', () => {
+    const c = set({ tasks: at(NEW, task({ id: 'a', dependsOn: ['b'] }), task({ id: 'b', dependsOn: ['a'] })) })
+    expect(dependencyCycles(c)).toHaveLength(1)
+    expect(dependencyCycles(c)[0]).toMatch(new RegExp(`^${NEW} · [ab]: dependency cycle$`))
+  })
+})
+
+describe('4. late dependencies', () => {
+  it('finds a dependency that is due after the card that needs it', () => {
+    const c = set({
+      tasks: [
+        ...at(OLD, task({ id: 'late', deadline: { offsetDays: 30, hard: false } })),
+        ...at(NEW, task({ id: 'early', deadline: { offsetDays: 2, hard: false }, dependsOn: ['late'] })),
+      ],
+    })
+    const out = lateDependencies(c)
+    expect(out).toHaveLength(1)
+    expect(out[0]).toContain(`${NEW} · early: depends on "late" (${OLD}), which is due later`)
+    expect(out[0]).toContain('P1 non-EU student')
+    expect(out[0]).toContain('P6 family')
+  })
+})
+
+describe('5. unknown cities and states', () => {
+  it('finds them in appliesTo, inside anyOf, in entitlements and in regional words', () => {
+    const c = set({
+      tasks: at(NEW, task({ appliesTo: { purposes: 'all', cities: ['atlantis'], anyOf: [{ purposes: 'all', states: ['DE-XX' as never] }] } })),
+      words: at('r.json', word({ cities: ['mordor'] })),
+    })
+    expect(unknownPlaces(c, new Set(['berlin']), new Set(['DE-BE']))).toEqual([
+      `${NEW} · a: appliesTo.cities has unknown city "atlantis"`,
+      `${NEW} · a: appliesTo.states has unknown state "DE-XX"`,
+      'r.json · moin: cities has unknown city "mordor"',
+    ])
+  })
+})
+
+describe('6. verified items', () => {
+  it('finds a future date, a bad date, no sources and a non-https source — but ignores drafts', () => {
+    const c = set({
+      tasks: at(NEW,
+        task({ id: 'future', lastVerified: '2027-01-05' }),
+        task({ id: 'baddate', lastVerified: '20 Dec' }),
+        task({ id: 'nosrc', sources: [] }),
+        task({ id: 'http', sources: ['http://example.org'] }),
+        task({ id: 'draft', status: 'draft', sources: [] }),
+      ),
+      terms: at('g.json', term({ sources: [] })),
+    })
+    expect(verifiedProblems(c, '2026-12-20')).toEqual([
+      `${NEW} · future: lastVerified 2027-01-05 is in the future`,
+      `${NEW} · baddate: verified, but lastVerified is not YYYY-MM-DD ("20 Dec")`,
+      `${NEW} · nosrc: verified, but sources is empty`,
+      `${NEW} · http: source is not https: http://example.org`,
+      'g.json · anmeldung: verified, but sources is empty',
+    ])
+  })
+})
+
+describe('7. cards', () => {
+  it('finds empty texts, no steps and non-https links', () => {
+    const c = set({
+      tasks: at(NEW,
+        task({ id: 'empty', title: { en: ' ' }, why: { en: '' } }),
+        task({ id: 'nosteps', steps: [] }),
+        task({ id: 'link', links: [{ label: { en: 'x' }, url: 'http://x.org', official: true }] }),
+        task({ id: 'choice', choices: { title: { en: 'c' }, items: [{ name: 'N', tag: { en: 't' }, pros: [], cons: [], url: 'ftp://x' }] } }),
+      ),
+    })
+    expect(cardProblems(c)).toEqual([
+      `${NEW} · empty: title is empty`,
+      `${NEW} · empty: why is empty`,
+      `${NEW} · nosteps: no steps`,
+      `${NEW} · link: link is not https: http://x.org`,
+      `${NEW} · choice: choice "N" url is not https: ftp://x`,
+    ])
+  })
+})
+
+describe('8. verdicts', () => {
+  const item = { name: 'Lidl Connect', tag: { en: 't' }, pros: [{ en: 'p' }], cons: [{ en: 'c' }], url: 'https://x.org' }
+  it('finds a wrong item name, an unknown criterion and a missing asOf', () => {
+    const c = set({
+      tasks: at(NEW, task({
+        choices: {
+          title: { en: 'c' }, items: [item], criteria: [{ id: 'cheapest', label: { en: 'Cheapest' } }],
+          verdicts: [{ criterion: 'cheapest', item: 'Lidl', why: { en: 'w' } }, { criterion: 'easiest', item: 'Lidl Connect', why: { en: 'w' } }],
+        },
+      })),
+    })
+    expect(choiceProblems(c)).toEqual([
+      `${NEW} · a: verdict item "Lidl" is not the name of any choice`,
+      `${NEW} · a: verdict criterion "easiest" is not in criteria`,
+      `${NEW} · a: has verdicts but no asOf date`,
+    ])
+  })
+  it('accepts correct verdicts', () => {
+    const c = set({
+      tasks: at(NEW, task({
+        choices: {
+          title: { en: 'c' }, items: [item], asOf: '2026-12-01', criteria: [{ id: 'cheapest', label: { en: 'Cheapest' } }],
+          verdicts: [{ criterion: 'cheapest', item: 'Lidl Connect', why: { en: 'w' } }],
+        },
+      })),
+    })
+    expect(choiceProblems(c)).toEqual([])
+  })
+})
+
+describe('9. review dates', () => {
+  it('needs reviewBy for high volatility, and valid dates', () => {
+    const c = set({
+      tasks: at(NEW,
+        task({ id: 'high', volatility: 'high' }),
+        task({ id: 'low', volatility: 'low' }),
+        task({ id: 'bad', reviewBy: 'soon' }),
+        task({ id: 'asof', choices: { title: { en: 'c' }, items: [], asOf: 'Dec 2026' } }),
+      ),
+    })
+    expect(reviewProblems(c)).toEqual([
+      `${NEW} · high: volatility is high but reviewBy is missing`,
+      `${NEW} · bad: reviewBy is not YYYY-MM-DD ("soon")`,
+      `${NEW} · asof: choices.asOf is not YYYY-MM-DD ("Dec 2026")`,
+    ])
+  })
+  it('does not fail when reviewBy has passed (that is npm run content:stale)', () => {
+    expect(reviewProblems(set({ tasks: at(NEW, task({ volatility: 'high', reviewBy: '2020-01-01' })) }))).toEqual([])
+  })
+})
+
+describe('10. invisible cards', () => {
+  it('finds a new card that no persona sees, but not an old one', () => {
+    const c = set({
+      tasks: [
+        ...at(NEW, task({ id: 'nobody', appliesTo: { purposes: 'all', cities: ['hamburg'] } }), task({ id: 'everyone' })),
+        ...at(OLD, task({ id: 'old-nobody', appliesTo: { purposes: 'all', cities: ['hamburg'] } })),
+      ],
+    })
+    expect(invisibleCards(c, today)).toEqual([`${NEW} · nobody: no persona sees this card (check appliesTo)`])
+  })
+})
+
+describe('11. block coverage', () => {
+  it('finds personas that see nothing from a block, and skips blocks with no cards', () => {
+    const c = set({ tasks: at(NEW, task({ id: 'eu-only', block: 'B02', appliesTo: { purposes: 'all', euCitizen: true } })) })
+    const out = blockCoverage(c, today)
+    expect(out).toHaveLength(4)
+    expect(out.every((m) => m.startsWith(`${NEW} · block B02: P`))).toBe(true)
+    expect(out.join('\n')).toContain('P1 non-EU student')
+    expect(out.join('\n')).not.toContain('P2 EU student')
+    expect(out.join('\n')).not.toContain('B01')
+  })
+})

@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import scenario from '../content/first30days.de.json'
-import places from '../content/places.de.json'
-import { applies, bucketFor, dueDate, orderTasks, parseDate, planEntitlements, planMilestones, planTasks } from './engine'
+import { applies, bucketFor, dueDate, parseDate, planEntitlements, planMilestones, planTasks } from './engine'
 import type { Profile, Scenario } from './types'
 
 const s = scenario as unknown as Scenario
@@ -9,31 +8,6 @@ const today = parseDate('2026-10-05')
 
 const student: Profile = { purpose: 'study', eu: false, arrival: '2026-10-01', state: 'DE-BE', cityId: 'berlin' }
 const euWorker: Profile = { purpose: 'work', eu: true, arrival: '2026-10-01', state: 'DE-BY', cityId: 'muenchen' }
-
-describe('content integrity', () => {
-  it('every dependency points to an existing task and there are no cycles', () => {
-    const ids = new Set(s.tasks.map((t) => t.id))
-    for (const t of s.tasks) for (const d of t.dependsOn) expect(ids.has(d), `${t.id} -> ${d}`).toBe(true)
-    expect(() => orderTasks(s.tasks)).not.toThrow()
-  })
-
-  it('a dependency is never due after the task that needs it (when only the arrival date is known)', () => {
-    const byId = new Map(s.tasks.map((t) => [t.id, t]))
-    for (const t of s.tasks)
-      for (const d of t.dependsOn)
-        expect(dueDate(byId.get(d)!, student).getTime(), `${d} before ${t.id}`).toBeLessThanOrEqual(dueDate(t, student).getTime())
-  })
-
-  it('every milestone has a "when"', () => {
-    for (const m of s.milestones) expect(m.when.en.length, m.id).toBeGreaterThan(0)
-  })
-
-  it('every city maps to one of the 16 states', () => {
-    const codes = new Set(places.states.map((x) => x.code))
-    expect(codes.size).toBe(16)
-    for (const c of places.cities) expect(codes.has(c.state), c.id).toBe(true)
-  })
-})
 
 describe('applies', () => {
   it('hides permit tasks for EU citizens', () => {
@@ -185,30 +159,12 @@ describe('v3: citizenship, dates and answers', () => {
   })
 })
 
-describe('verified content', () => {
-  it('every verified item has a date and at least one source', () => {
-    for (const x of [...s.tasks, ...s.entitlements, ...s.milestones])
-      if (x.status === 'verified') {
-        expect(x.lastVerified, x.id).toMatch(/^\d{4}-\d{2}-\d{2}$/)
-        expect(x.sources?.length, x.id).toBeGreaterThan(0)
-      }
-  })
+describe('specific cards', () => {
   it('people with protection status are pointed to counselling, not to study/work permit tasks', () => {
     const p: Profile = { ...student, citizenship: 'other', status: 'protection' }
     const ids = planTasks(s.tasks, p, [], { today, showDrafts: true }).map((x) => x.task.id)
     expect(ids).toContain('protection-counselling')
     expect(ids).not.toContain('residence-permit')
-  })
-})
-
-describe('task details', () => {
-  it('choices have a name, pros, cons and an https link', () => {
-    for (const t of s.tasks)
-      for (const c of t.choices?.items ?? []) {
-        expect(c.pros.length, `${t.id}/${c.name}`).toBeGreaterThan(0)
-        expect(c.cons.length, `${t.id}/${c.name}`).toBeGreaterThan(0)
-        expect(c.url, `${t.id}/${c.name}`).toMatch(/^https:\/\//)
-      }
   })
   it('the phone task compares three ways to start', () => {
     expect(s.tasks.find((t) => t.id === 'sim-card')!.choices!.items).toHaveLength(3)
