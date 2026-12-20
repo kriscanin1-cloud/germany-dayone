@@ -18,7 +18,7 @@ For a new chat or session. Read `CLAUDE.md` first (rules, commands, conventions)
 - **Supabase migrations:** 001, 002, 004, 005, 006 applied (owner confirmed 005 and 006 on 19 Dec). **003 (real meetups, auth) is a draft and not applied.** The free project pauses after inactivity: if events stop arriving, the owner resumes it in the dashboard.
 - **Open pull requests:** [#14](https://github.com/kriscanin1-cloud/germany-dayone/pull/14) (Dependabot, minor and patch group) and [#6](https://github.com/kriscanin1-cloud/germany-dayone/pull/6) (Dependabot, setup-node 6 → 7). Not reviewed yet. Dependency and workflow changes count as large: security check, then ask.
 - Old merged branches (`claude/*`) can be deleted; nothing depends on them.
-- The live content is still the original set: 25 tasks, 34 entitlements, 6 milestones, 6 city guides. The new card fields exist in code but no card uses them yet.
+- Wave 1 content is merged (PRs 19, 20, 21): 152 task cards in B01–B08 and 117 glossary terms, on top of the original 25 tasks, 34 entitlements, 6 milestones and 6 city guides. Not complete, see Stage 4 notes.
 
 ## Content spec: stages
 The spec (owner's document) splits the work into five small PRs. Rules from it that always apply: do not change facts, `status`, `lastVerified` or `sources`; do not fix content errors silently (report file, id, rule); no new dependencies or backend; UI text in English via `en.json`; existing Tailwind classes and components only; all new schema fields optional; old cards must look the same.
@@ -43,6 +43,7 @@ The spec (owner's document) splits the work into five small PRs. Rules from it t
 - Files: `src/content/tasks/b01-arrival.json`, `b02-mandatory`, `b04-choices`, `b06-housing`, `b07-connectivity`, `b08-transport`, plus `src/content/glossary.de.json`. They come ready from the owner and go in as they are.
 - Check 11 (every persona sees a card from each block) only applies to blocks that already have cards. When wave 1 is complete, make it strict for all six blocks (`BLOCKS` in `contentChecks.ts`).
 - **Bundle size:** `vite build` already warns about a chunk over 500 kB (before any new content). 165 more cards will grow it. Moving content to a lazy chunk changes app start, because `scenario` is read synchronously on every screen. Decide with real file sizes; offline use must keep working (PWA precache).
+- **Wave 1 is not complete:** 152 of 165 cards, 117 terms. B04 has 20 of 30, B06 31 of 35, B08 27 of 30. The missing topics and why are in `docs/BACKLOG.md`, section C2. Do not fill them from memory. Keep `BLOCKS` in `contentChecks.ts` as it is until the owner says the blocks are done.
 - Run `npm run content:stale` before each release; consider a scheduled reminder with `--strict`.
 
 ### Stage 5 — notes

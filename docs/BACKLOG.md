@@ -8,7 +8,7 @@ Priority order, as of 19 Dec 2026. Order inside a section = rough priority.
 - [x] Stage 1: schema, `tasks/` loader, content checks, `content:stale`
 - [x] Stage 2: new blocks on the task card
 - [ ] Stage 3: glossary (`/glossary`, chips on the task card)
-- [ ] Stage 4: wave 1 content (165 cards, 80 terms), strict block check, bundle-size decision
+- [ ] Stage 4: wave 1 content. Done: 152 of 165 cards, 117 terms (PRs 19, 20, 21). Open: the gaps in section C2, strict block check, bundle-size decision
 - [ ] Stage 5: regional words in the city guide, "Local" filter, `city.none` text without the city list
 
 ## A. Before real user testing (January / before the Circle U. week)
@@ -34,6 +34,20 @@ Priority order, as of 19 Dec 2026. Order inside a section = rough priority.
 - Re-enable the research part of the questionnaire (consent `research_v1`).
 
 ## C. Content
+
+### C2. Wave 1 gaps (13 cards under the 165 target, as of 20 Dec 2026)
+Counts now: B01 21 of 20, B02 27 of 25, B04 20 of 30, B06 31 of 35, B07 26 of 25, B08 27 of 30. These topics were left out because no reliable, dated source could be found. Add a card only after checking an official or consumer-advice source; do not fill from memory.
+- **Kindergeld 2027.** Not decided. €259 stays until the reform passes; €267 is only in the government draft (as of 19 Dec 2026). Check again when the Bundestag decides.
+- **Deutschlandsemesterticket.** The DB page gave no price or rules.
+- **B04 choice cards with price comparisons.** Phone with contract vs prepaid, language course (VHS vs private), discounter vs supermarket, neobank vs Girocard or Visa. Needs dated price sources.
+- **Kleinreparaturklausel.** Only an old, ambiguous source.
+- **Car registration of a used car, car sharing.** Only Berlin pages seen. A national source is needed.
+- **Traffic basics.** Pedestrian rules and the 130 km/h Autobahn recommendation. The fetch failed and no other source was found.
+- **Dog breed restrictions** by state or city.
+- **Prices** for household contents insurance and rent guarantee. No prices found, so cards make no price claims.
+
+Weak spots in cards that already exist (single non-official source or an old page; replace when an official one is found): public holidays by state (DGB union page), tipping (Sparkasse, test.de), router security (2023), loyalty cards (2022), index rent (2022), cosmetic repairs (2020), points check (2021), the integration-course circular (EUAA summary of the BAMF text), and four Berlin-only cards (dog tax, WBS, second-home tax, resident parking). `blue-card-salary-2027` shows euro limits calculated from the law's percentages; check them against an official figure.
+
 - Leipzig → Halle day trip is still draft (travel time not checked).
 - "Benefits and your permit" warning: claiming Bürgergeld/Wohngeld can affect permit extension.
 - Wohngeld, Sozialticket/city passes, free museum days.
