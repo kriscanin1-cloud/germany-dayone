@@ -1536,6 +1536,221 @@
         "https://www.umweltbundesamt.de/themen/gesundheit/umwelteinfluesse-auf-den-menschen/schimmel/richtig-lueften-schimmelbildung-vermeiden"
       ],
       "status": "verified"
+    },
+    {
+      "id": "selbstauskunft",
+      "term": "Selbstauskunft",
+      "say": "ZELPST-ous-koonft",
+      "short": {
+        "en": "Information about yourself that you give a landlord."
+      },
+      "explain": {
+        "en": "A form with your data for a rental application. The landlord may only ask what is needed, and later steps need more. Not allowed: your religion, nationality, marital status or a copy of your ID."
+      },
+      "seeAlso": [
+        "schufa"
+      ],
+      "tasks": [
+        "rental-application-data"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.datenschutzkonferenz-online.de/media/oh/2024-01-24_DSK-OH_Mietinteresse_V1.0.pdf"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mietspiegel",
+      "term": "Mietspiegel",
+      "say": "MEET-shpee-gel",
+      "short": {
+        "en": "The local rent index."
+      },
+      "explain": {
+        "en": "It shows the usual local rents. You can compare a rent in a listing or a rent increase with it."
+      },
+      "seeAlso": [
+        "kaltmiete"
+      ],
+      "tasks": [
+        "rent-increase-rules"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/abzocke/fakewohnungen-im-internet-so-erkennen-sie-falsche-immobilienanzeigen-27576",
+        "https://www.gesetze-im-internet.de/bgb/__558.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "staffelmiete",
+      "term": "Staffelmiete",
+      "say": "SHTAF-fel-mee-te",
+      "short": {
+        "en": "Stepped rent."
+      },
+      "explain": {
+        "en": "Rent that rises in fixed amounts at fixed times. The contract must state each new amount in euros."
+      },
+      "seeAlso": [
+        "mietspiegel"
+      ],
+      "tasks": [
+        "stepped-rent"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__557a.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "zeitmietvertrag",
+      "term": "Zeitmietvertrag",
+      "say": "TSITE-meet-fer-trahg",
+      "short": {
+        "en": "Fixed-term rental contract."
+      },
+      "explain": {
+        "en": "Allowed only for set reasons that the landlord states in writing at signing."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "fixed-term-lease"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__575.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "eigenbedarf",
+      "term": "Eigenbedarf",
+      "say": "EYE-gen-be-darf",
+      "short": {
+        "en": "Landlord’s own use of the flat."
+      },
+      "explain": {
+        "en": "One legitimate reason for a landlord to end a lease: the landlord needs it for themselves, family or household members."
+      },
+      "seeAlso": [
+        "kuendigung"
+      ],
+      "tasks": [
+        "landlord-termination"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__573.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "mietminderung",
+      "term": "Mietminderung",
+      "say": "MEET-min-de-roong",
+      "short": {
+        "en": "Rent reduction because of a defect."
+      },
+      "explain": {
+        "en": "If the flat has a defect that limits its use, the rent is lower by law while it lasts."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "rent-defects"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__536.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "untermiete",
+      "term": "Untermiete",
+      "say": "OON-ter-mee-te",
+      "short": {
+        "en": "Subletting."
+      },
+      "explain": {
+        "en": "Letting part of your flat to another person. You need the landlord’s permission."
+      },
+      "seeAlso": [
+        "mietvertrag"
+      ],
+      "tasks": [
+        "subletting-permission"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__540.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wohngeld",
+      "term": "Wohngeld",
+      "say": "VOHN-gelt",
+      "short": {
+        "en": "Housing benefit for people with a low income."
+      },
+      "explain": {
+        "en": "A subsidy towards rent, paid by the municipality. It is not paid on top of Bürgergeld or BAföG."
+      },
+      "seeAlso": [
+        "warmmiete"
+      ],
+      "tasks": [
+        "wohngeld-check"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/kredit-schulden-insolvenz/wohngeld-2027-wer-es-bekommt-und-wie-sie-es-beantragen-78141"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "grundversorgung",
+      "term": "Grundversorgung",
+      "say": "GROONT-fer-zor-goong",
+      "short": {
+        "en": "Default supply of power and gas."
+      },
+      "explain": {
+        "en": "You are in it when you use energy without choosing a tariff. You can leave it with two weeks’ notice."
+      },
+      "tasks": [
+        "energy-supply-switch"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/grundversorgung-oder-sondervertrag-vertraege-bei-strom-und-gas-10912"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rauchmelder",
+      "term": "Rauchmelder",
+      "say": "ROW-khmel-der",
+      "short": {
+        "en": "Smoke alarm."
+      },
+      "explain": {
+        "en": "Required in many states in living rooms and hallways. The landlord installs them."
+      },
+      "tasks": [
+        "smoke-alarms"
+      ],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-45-rauchwarnmelderpflicht-fuer-berlin-20-fragen-und-antworten/"
+      ],
+      "status": "verified"
     }
   ]
 }
