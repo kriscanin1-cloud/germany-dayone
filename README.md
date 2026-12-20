@@ -13,7 +13,8 @@ Live: https://kriscanin1-cloud.github.io/germany-dayone/
 npm ci
 npm run dev      # http://localhost:5173/germany-dayone/
 npm run lint     # oxlint, warnings fail CI
-npm test         # vitest: engine, content, storage, questionnaire, people, url, dates, activities, feedback
+npm test         # vitest: engine, content checks, storage, questionnaire, people, url, dates, activities, feedback
+npm run content:stale   # cards past their reviewBy date
 npm run build    # tsc -b && vite build → dist/
 npm run preview  # serve the build (service worker active)
 ```
@@ -47,7 +48,8 @@ src/
   screens/          Welcome, Install, Onboarding, Timeline (Next steps + Discover), TaskDetail, Entitled,
                     People, NewMeetup, Me, About, Personalise, CityGuide, ErrorScreen
   lib/              engine, questionnaire, storage (validates everything it loads), analytics, feedback, …
-  content/          first30days.de.json (25 tasks, 34 entitlements, 6 milestones), questionnaire.json,
+  content/          first30days.de.json (25 tasks, 34 entitlements, 6 milestones), tasks/ (more cards),
+                    questionnaire.json,
                     activities, local spots, city guides (6 pilot cities), places, i18n/en.json
 supabase/
   migrations/       run in order in Supabase → SQL Editor (see below)
@@ -68,9 +70,11 @@ docs/               ARCHITECTURE (original MVP plan), BACKLOG, QUESTIONNAIRE, SE
 
 ## Editing content
 
-- Tasks and entitlements live in `src/content/first30days.de.json`.
-- Set `"status": "verified"` and `"lastVerified": "YYYY-MM-DD"` only after checking official or provider sources. Re-check about every 6 months.
-- `npm test` checks that dependencies exist, have no cycles and are never due after the task that needs them, and that every link is https.
+- The first 25 tasks, the entitlements and the milestones live in `src/content/first30days.de.json`.
+- More cards go in `src/content/tasks/*.json`, one file per batch: `{ "tasks": [ … ] }`. They are read in file-name order and added after the first 25. An empty or missing folder changes nothing.
+- Set `"status": "verified"` and `"lastVerified": "YYYY-MM-DD"` only after checking official or provider sources, and list the sources (https only).
+- `npm test` runs 11 checks over all content files (`src/lib/content.test.ts`, logic in `src/lib/contentChecks.ts`): unique ids; `dependsOn`, `next` and `terms` point to existing ids; no cycles; a dependency is never due later than the card that needs it, for six personas (P1–P6); known cities and states; verified items have a real date and https sources; every card has title, summary, why and a step; verdicts match their items; high-volatility cards have `reviewBy`; every new card is visible to some persona; every persona sees a card from each block that has cards. A failure names the file and the id.
+- `npm run content:stale` lists cards whose `reviewBy` date has passed. With `-- --strict` it exits with code 1 if there are any.
 
 ## Privacy
 
