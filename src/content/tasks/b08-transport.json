@@ -1,0 +1,344 @@
+{
+  "tasks": [
+    {
+      "id": "deutschlandticket-basics",
+      "category": "everyday",
+      "title": {
+        "en": "Use the Deutschlandticket well"
+      },
+      "summary": {
+        "en": "One monthly pass for buses, trams, U-Bahn, S-Bahn and regional trains in all of Germany. It costs €66.80 a month from January 2027."
+      },
+      "why": {
+        "en": "One monthly payment covers your daily rides and weekend trips by regional train, anywhere in Germany."
+      },
+      "steps": [
+        {
+          "en": "Buy it as a subscription in your local transport app or the DB Navigator app.",
+          "cost": {
+            "en": "€66.80 a month from Jan 2027"
+          }
+        },
+        {
+          "en": "Ask your employer about a job ticket, students check the semester ticket first."
+        },
+        {
+          "en": "Cancel in time if you no longer need it: it renews every month."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Not valid on ICE and IC trains or long-distance buses."
+        }
+      ],
+      "next": [
+        "intercity-travel",
+        "ticket-inspection"
+      ],
+      "terms": [
+        "deutschlandticket"
+      ],
+      "block": "B08",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 5,
+        "hard": false
+      },
+      "dependsOn": [
+        "public-transport"
+      ],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/faq/deutschlandticket-aenderungen",
+        "https://www.verbraucherzentrale.de/node/12246",
+        "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/deutschlandticket-2134074"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "ticket-inspection",
+      "category": "everyday",
+      "title": {
+        "en": "Know what happens at a ticket check"
+      },
+      "summary": {
+        "en": "Without a valid ticket you pay an increased fare of €60. Forgot your personal season ticket? Show it later and pay only a small fee."
+      },
+      "why": {
+        "en": "Deadlines to object are short, often one or two weeks."
+      },
+      "steps": [
+        {
+          "en": "Show your ticket and ID when asked."
+        },
+        {
+          "en": "If you get a payment slip, keep it: it has the case number and the deadline."
+        },
+        {
+          "en": "Forgot a personal ticket? Show it to the transport company before the deadline on the slip."
+        }
+      ],
+      "documents": [],
+      "ifItGoesWrong": [
+        {
+          "en": "Think the charge is unfair? Object in writing to the company named on the slip, with the case number, before the deadline."
+        },
+        {
+          "en": "If the company refuses, a free arbitration body (Schlichtungsstelle) can review it."
+        }
+      ],
+      "next": [
+        "deutschlandticket-basics"
+      ],
+      "terms": [
+        "schwarzfahren",
+        "entwerten"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/unfreiwillige-schwarzfahrer-auch-mit-falschem-ticket-kanns-teuer-werden-10421",
+        "https://www.verbraucherzentrale.de/node/12246"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "train-delay-compensation",
+      "category": "money",
+      "title": {
+        "en": "Claim money back for a late train"
+      },
+      "summary": {
+        "en": "Arrive 60 minutes late or more and you get 25% of the fare back; from 120 minutes, 50%. Claim within three months."
+      },
+      "why": {
+        "en": "The money is yours by law, but only if you claim it."
+      },
+      "steps": [
+        {
+          "en": "Get the delay confirmed by staff, or take a screenshot of the app."
+        },
+        {
+          "en": "Claim online with the passenger rights form or in the DB Navigator app.",
+          "where": {
+            "en": "bahn.de or DB Navigator"
+          }
+        },
+        {
+          "en": "Season ticket holders get fixed amounts per delay, paid once they add up to €4."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Expect to arrive 20 minutes late on a regional trip? Unless your ticket was heavily discounted, you may take a faster train that needs no reservation."
+        },
+        {
+          "en": "If your last train arrives between midnight and 5 am and nothing else runs, a taxi up to €120 can be refunded."
+        }
+      ],
+      "next": [
+        "rail-strike"
+      ],
+      "terms": [
+        "fahrgastrechte"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.evz.de/de/bahn/fahrgastrechte/",
+        "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/bahnstreik-diese-fahrgastrechte-gelten-wenn-die-zuege-stillstehen-32226"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rail-strike",
+      "category": "everyday",
+      "title": {
+        "en": "Know your rights during a rail strike"
+      },
+      "summary": {
+        "en": "If your train is cancelled because of a strike, you can get your money back. Delay compensation still applies: strikes do not cancel it."
+      },
+      "why": {
+        "en": "You keep your rights during a strike, but you need proof to claim them."
+      },
+      "steps": [
+        {
+          "en": "Check the operator’s website for strike rules: in past strikes tickets could be used on another day."
+        },
+        {
+          "en": "Photograph departure boards and keep app notices as proof."
+        },
+        {
+          "en": "Keep receipts for food if the wait is over 60 minutes."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Your own taxi or car costs are usually not refunded."
+        }
+      ],
+      "next": [
+        "train-delay-compensation"
+      ],
+      "terms": [
+        "fahrgastrechte"
+      ],
+      "block": "B08",
+      "volatility": "event",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/reise-mobilitaet/unterwegs-sein/bahnstreik-diese-fahrgastrechte-gelten-wenn-die-zuege-stillstehen-32226"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bike-rules",
+      "category": "everyday",
+      "title": {
+        "en": "Ride a bike by German rules"
+      },
+      "summary": {
+        "en": "A bike must have two brakes, a bell, front and rear lights and reflectors. Riding drunk is a crime from 1.6 per mille, or less with signs of unfitness."
+      },
+      "why": {
+        "en": "A cycling offence can cost you points, a fine and even your driving licence."
+      },
+      "steps": [
+        {
+          "en": "Check brakes, bell, white front light, red rear light and the reflectors."
+        },
+        {
+          "en": "Switch the lights on at dusk and in rain. Battery lights are fine."
+        },
+        {
+          "en": "Use the bike lane where there is one."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Lights must be fixed to the bike, not to a backpack or helmet."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Flashing lights are not allowed."
+        }
+      ],
+      "next": [
+        "e-scooter-rules"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.fahrrad.de/pages/verkehrssicheres-fahrrad-stvzo",
+        "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/promillegrenze-fahrrad/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "e-scooter-rules",
+      "category": "everyday",
+      "title": {
+        "en": "Ride an e-scooter by the rules"
+      },
+      "summary": {
+        "en": "E-scooters are for ages 14 and up, one person only, on bike lanes or the road, never on pavements. Alcohol limits are the same as for car drivers."
+      },
+      "why": {
+        "en": "Fines add up fast: €100 and a point for using your phone, up to €180 for a red light."
+      },
+      "steps": [
+        {
+          "en": "Ride on the bike lane; use the road only if there is none."
+        },
+        {
+          "en": "One person per scooter."
+        },
+        {
+          "en": "Do not drink and ride: from 0.5 per mille it is a fine and a ban, from 1.1 a crime."
+        },
+        {
+          "en": "Park where the city allows it."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Under 21, and in a driving licence trial period, the limit is 0.0."
+        },
+        {
+          "en": "Your own scooter needs insurance, shown by a sticker at the back."
+        }
+      ],
+      "next": [
+        "bike-rules"
+      ],
+      "block": "B08",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektrofahrzeuge/e-scooter/"
+      ],
+      "status": "verified"
+    }
+  ]
+}

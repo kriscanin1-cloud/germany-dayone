@@ -1,0 +1,520 @@
+{
+  "words": [
+    {
+      "id": "icke",
+      "word": "icke",
+      "say": "ICK-e",
+      "kind": "everyday",
+      "cities": [
+        "berlin"
+      ],
+      "states": [
+        "DE-BE"
+      ],
+      "meaning": {
+        "en": "Berlin for \"ich\", I."
+      },
+      "use": {
+        "en": "You hear it in casual Berlin talk. Understanding it is enough; you do not need to say it."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/tourismus/berlinerisch/4536545-4528094-berliner-mundart-und-sprueche.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "keule",
+      "word": "Keule",
+      "say": "KOY-le",
+      "kind": "greeting",
+      "cities": [
+        "berlin"
+      ],
+      "states": [
+        "DE-BE"
+      ],
+      "meaning": {
+        "en": "Berlin for a brother or a mate."
+      },
+      "use": {
+        "en": "A friendly way to address a friend in Berlin."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/tourismus/berlinerisch/4536545-4528094-berliner-mundart-und-sprueche.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "schrippe",
+      "word": "Schrippe",
+      "say": "SHRIP-pe",
+      "kind": "food",
+      "cities": [
+        "berlin"
+      ],
+      "states": [
+        "DE-BE"
+      ],
+      "meaning": {
+        "en": "A bread roll with a cut along the top."
+      },
+      "use": {
+        "en": "Ask for it at any Berlin bakery."
+      },
+      "example": {
+        "en": "Zwei Schrippen, bitte. (Two rolls, please.)"
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.duden.de/rechtschreibung/Schrippe"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bulette",
+      "word": "Bulette",
+      "say": "boo-LET-te",
+      "kind": "food",
+      "cities": [
+        "berlin"
+      ],
+      "states": [
+        "DE-BE"
+      ],
+      "meaning": {
+        "en": "Berlin word for a meat patty (Frikadelle)."
+      },
+      "use": {
+        "en": "Order it as a Bulette in Berlin."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/tourismus/berlinerisch/4536545-4528094-berliner-mundart-und-sprueche.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "spaeti",
+      "word": "Späti",
+      "say": "SHPAY-tee",
+      "kind": "everyday",
+      "cities": [
+        "berlin"
+      ],
+      "states": [
+        "DE-BE"
+      ],
+      "meaning": {
+        "en": "A late-night corner shop, short for Spätkauf."
+      },
+      "use": {
+        "en": "Your shop for drinks, snacks and basics after the supermarkets close."
+      },
+      "avoid": {
+        "en": "Not every Späti may open on Sundays: the law limits what they sell then."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/special/neu-in-berlin/4971123-744080-spaeti-meeting-point-and-supermarket.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kiez",
+      "word": "Kiez",
+      "say": "keets",
+      "kind": "everyday",
+      "cities": [
+        "berlin"
+      ],
+      "states": [
+        "DE-BE"
+      ],
+      "meaning": {
+        "en": "Your neighbourhood, the few streets around your home."
+      },
+      "use": {
+        "en": "Berliners say \"mein Kiez\" for their part of town."
+      },
+      "example": {
+        "en": "Im Kiez gibt es einen guten Bäcker. (There is a good bakery in the neighbourhood.)"
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/special/stadtteile/kieze/4971205-7429665-kiez-kleine-heimat-in-der-grossen-stadt.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "knorke",
+      "word": "knorke",
+      "say": "KNOR-ke",
+      "kind": "everyday",
+      "cities": [
+        "berlin"
+      ],
+      "states": [
+        "DE-BE"
+      ],
+      "meaning": {
+        "en": "Old Berlin word for great, excellent."
+      },
+      "use": {
+        "en": "An old-fashioned word you may still hear in Berlin."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/tourismus/berlinerisch/4536545-4528094-berliner-mundart-und-sprueche.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "servus",
+      "word": "Servus",
+      "say": "SER-voos",
+      "kind": "greeting",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "Hello or goodbye."
+      },
+      "use": {
+        "en": "A friendly greeting in Bavaria, said both when you arrive and when you leave."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "griass-di",
+      "word": "Griaß di / Griaß eich",
+      "say": "GREE-ass dee",
+      "kind": "greeting",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "Hello, to one person / to several."
+      },
+      "use": {
+        "en": "Everyday Bavarian greeting."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "semmel",
+      "word": "Semmel",
+      "say": "ZEM-mel",
+      "kind": "food",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "A bread roll."
+      },
+      "use": {
+        "en": "Ask for \"Semmeln\" at any bakery in Bavaria."
+      },
+      "example": {
+        "en": "Zwei Semmeln, bitte. (Two rolls, please.)"
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.duden.de/rechtschreibung/Semmel"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "brezn",
+      "word": "Brezn",
+      "say": "BRATE-sn",
+      "kind": "food",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "A pretzel."
+      },
+      "use": {
+        "en": "The Bavarian name for the pretzel, at every bakery and beer garden."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "brotzeit",
+      "word": "Brotzeit",
+      "say": "BROHT-tsite",
+      "kind": "food",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "A cold meal of bread, cold cuts and cheese."
+      },
+      "use": {
+        "en": "A snack or light meal, often in a beer garden."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "obazda",
+      "word": "Obazda",
+      "say": "OH-batz-da",
+      "kind": "food",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "A savoury cheese spread made with Camembert."
+      },
+      "use": {
+        "en": "On beer garden menus, eaten with a Brezn."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bassd-scho",
+      "word": "Bassd scho",
+      "say": "basst sho",
+      "kind": "everyday",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "\"That works\" or \"It’s fine\"."
+      },
+      "use": {
+        "en": "A relaxed way to say yes or that something is fine."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "zuagroaster",
+      "word": "Zuagroaster",
+      "say": "TSOO-a-gro-a-ster",
+      "kind": "everyday",
+      "states": [
+        "DE-BY"
+      ],
+      "meaning": {
+        "en": "Someone who moved to the area from elsewhere."
+      },
+      "use": {
+        "en": "You may hear it about yourself as a newcomer."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wiesn",
+      "word": "Wiesn",
+      "say": "VEE-zn",
+      "kind": "everyday",
+      "cities": [
+        "muenchen"
+      ],
+      "meaning": {
+        "en": "The Oktoberfest."
+      },
+      "use": {
+        "en": "Locals say \"auf die Wiesn gehen\" (go to the Oktoberfest)."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.muenchen.de/en/events/oktoberfest/learn-bavarian-dialect"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tschoe",
+      "word": "Tschö",
+      "say": "chur",
+      "kind": "greeting",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "Goodbye."
+      },
+      "use": {
+        "en": "The usual casual goodbye in Cologne."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://koeln.mitvergnuegen.com/2025/koelsche-redensarten/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "veedel",
+      "word": "Veedel",
+      "say": "FAY-del",
+      "kind": "everyday",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "Your neighbourhood or district."
+      },
+      "use": {
+        "en": "People in Cologne feel strongly about their Veedel."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://koeln.mitvergnuegen.com/2025/koelsche-redensarten/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "jeck",
+      "word": "Jeck",
+      "say": "yeck",
+      "kind": "everyday",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "A crazy person, also a carnival fan."
+      },
+      "use": {
+        "en": "\"Bisse jeck?\" means \"Are you crazy?\"."
+      },
+      "avoid": {
+        "en": "It can be an insult or a compliment, so tone matters."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://koeln.mitvergnuegen.com/2025/koelsche-redensarten/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "imi",
+      "word": "Imi",
+      "say": "EE-mee",
+      "kind": "everyday",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "Someone who moved to Cologne from elsewhere."
+      },
+      "use": {
+        "en": "Not meant as an insult. How long you stay an Imi is up for debate."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://koeln.mitvergnuegen.com/2025/koelsche-redensarten/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "paenz",
+      "word": "Pänz",
+      "say": "pents",
+      "kind": "everyday",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "Children."
+      },
+      "use": {
+        "en": "You hear it in everyday talk and carnival songs."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://koeln.mitvergnuegen.com/2025/koelsche-redensarten/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "koelsch-beer",
+      "word": "Kölsch",
+      "say": "kurlsh",
+      "kind": "food",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "The local beer of Cologne."
+      },
+      "use": {
+        "en": "Served in a slim 0.2 litre glass called a Stange."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.koeln.de/tourismus/koelsch/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "koebes",
+      "word": "Köbes",
+      "say": "KUR-bes",
+      "kind": "food",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "The waiter in a Cologne brewery pub (Brauhaus)."
+      },
+      "use": {
+        "en": "He brings Kölsch in Stangen to your table."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.koeln.de/tourismus/koelsch/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "buedchen",
+      "word": "Büdchen",
+      "say": "BUET-shen",
+      "kind": "everyday",
+      "cities": [
+        "koeln"
+      ],
+      "meaning": {
+        "en": "A small neighbourhood kiosk."
+      },
+      "use": {
+        "en": "For drinks, sweets and odds and ends, and a meeting point in the street. Cologne has more than 1,000."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.cologne-tourism.com/experiences-lifestyle/lifestyle/kiosk-culture"
+      ],
+      "status": "verified"
+    }
+  ]
+}
