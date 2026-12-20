@@ -50,6 +50,10 @@ The spec (owner's document) splits the work into five small PRs. Rules from it t
 - Built ahead of content on the owner's go (20 Dec): `src/lib/regional.ts` (glob loader, `wordsFor`, `searchWords`), `components/RegionalWordList.tsx`, section "How people talk here" at the end of `CityGuide.tsx`, "All words / Local" filter in `/glossary` (only when the person's city or state has words; with no glossary terms the screen shows the local words alone). `city.none` no longer lists cities. Test fixture: `src/lib/regionalFixture.ts`.
 - When `regional.de.json` arrives: put it in as it is, run the checks, look at Berlin, München and Köln.
 
+### Navigation, search and topics (20 Dec, owner's decisions)
+Plan: `/mnt/project-files/proposals/navigation-search-plan-views.md` (project files, not in the repo). Decided: five menu items Plan · Topics · Discover · Words · Me (People becomes a card in Discover); start screen Plan; 10 topics, proposed by `scripts/suggest-taxonomy.mjs` and checked by the owner; guides stay in Plan as a closed group "Good to know"; search events carry only scope and result count, never the text.
+Done: #23 (lazy supabase-js and screens, Back keeps list position, offline fonts, accessibility), #24 (search, Words tab). Next: taxonomy (check 12, draft tags), then the Topics screen and the new menu, then the "Good to know" group in Plan.
+
 ### Decisions already taken in stages 1–2 (do not redo)
 - Checks are pure functions (`contentChecks.ts`) with tests that feed each one a seeded error.
 - The protection-status and `sim-card` tests stay in `engine.test.ts` (specific old cards).

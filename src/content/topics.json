@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "note": "Topics for the 'By topic' view. Order here is the order on screen.",
+  "topics": [
+    { "id": "first-days", "title": { "en": "First days" }, "intro": { "en": "Cash, tickets, shops, rubbish and the small rules that surprise newcomers." } },
+    { "id": "papers", "title": { "en": "Papers and status" }, "intro": { "en": "Registering your address, your residence permit and what to do when documents go wrong." } },
+    { "id": "work-tax", "title": { "en": "Work and taxes" }, "intro": { "en": "Your contract, payslip, tax numbers and your rights at work." } },
+    { "id": "study", "title": { "en": "Study" }, "intro": { "en": "Enrolment, fees, student work, money for students and student discounts." } },
+    { "id": "housing", "title": { "en": "Housing" }, "intro": { "en": "Finding a flat, the lease, the deposit, bills and what your landlord may and may not do." } },
+    { "id": "money-health", "title": { "en": "Money, insurance and health" }, "intro": { "en": "Bank, cards, insurance, doctors and pharmacies." } },
+    { "id": "phone-online", "title": { "en": "Phone, internet and scams" }, "intro": { "en": "SIM and home internet, contracts, online accounts and how not to get cheated." } },
+    { "id": "getting-around", "title": { "en": "Getting around" }, "intro": { "en": "Tickets, trains, bikes and cars, with the rules that matter." } },
+    { "id": "family-people", "title": { "en": "Family, language and people" }, "intro": { "en": "Children, Kita and school, German courses, and meeting people." } },
+    { "id": "help-rights", "title": { "en": "Help and rights" }, "intro": { "en": "Free advice, hotlines and who to call when something goes wrong." } }
+  ]
+}

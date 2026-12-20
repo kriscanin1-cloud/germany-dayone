@@ -2,11 +2,12 @@
 import { describe, expect, it } from 'vitest'
 import {
   blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
-  invisibleCards, lateDependencies, reviewProblems, unknownPlaces, verifiedProblems,
+  invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
   type ContentSet, type Located,
 } from './contentChecks'
 import { parseDate } from './engine'
-import type { RegionalWord, Task, Term } from './types'
+import type { Taxonomy } from './taxonomy'
+import type { Entitlement, RegionalWord, Task, Term } from './types'
 
 const OLD = 'src/content/first30days.de.json'
 const NEW = 'src/content/tasks/b01-arrival.json'
@@ -228,5 +229,36 @@ describe('11. block coverage', () => {
     expect(out.join('\n')).toContain('P1 non-EU student')
     expect(out.join('\n')).not.toContain('P2 EU student')
     expect(out.join('\n')).not.toContain('B01')
+  })
+})
+
+describe('12. topics and kinds', () => {
+  const benefit = (id: string): Entitlement =>
+    ({ id, category: 'money', title: { en: id }, valueHint: { en: 'x' }, who: { en: 'x' }, conditions: [], howTo: { en: 'x' }, appliesTo: { purposes: 'all' }, links: [], lastVerified: '2026-12-01', status: 'verified' }) as Entitlement
+  const c = set({ tasks: at(NEW, task({ id: 't1' }), task({ id: 't2' })), entitlements: at(OLD, benefit('b1')) })
+  const good: Taxonomy = { tasks: { t1: { topic: 'a', kind: 'action' }, t2: { topic: 'a', kind: 'guide' } }, benefits: { b1: { topic: 'a' } } }
+
+  it('passes when everything is tagged and a topic has enough items', () => {
+    expect(taxonomyProblems(c, ['a'], good)).toEqual([])
+  })
+  it('finds a card and a benefit without an entry', () => {
+    const out = taxonomyProblems(c, ['a'], { tasks: { t1: good.tasks.t1 }, benefits: {} })
+    expect(out).toContain(`${NEW} · t2: no topic and kind in src/content/taxonomy.json (tasks)`)
+    expect(out).toContain(`${OLD} · b1: no topic in src/content/taxonomy.json (benefits)`)
+  })
+  it('finds an unknown topic and a wrong kind', () => {
+    const tax = { tasks: { t1: { topic: 'zzz', kind: 'action' }, t2: { topic: 'a', kind: 'maybe' } }, benefits: { b1: { topic: 'a' } } } as unknown as Taxonomy
+    const out = taxonomyProblems(c, ['a'], tax)
+    expect(out).toContain(`${NEW} · t1: topic "zzz" is not in topics.json`)
+    expect(out).toContain(`${NEW} · t2: kind "maybe" is not action or guide`)
+  })
+  it('finds entries that point at ids that do not exist', () => {
+    const out = taxonomyProblems(c, ['a'], { ...good, tasks: { ...good.tasks, ghost: { topic: 'a', kind: 'action' } }, benefits: { ...good.benefits, phantom: { topic: 'a' } } })
+    expect(out).toContain('src/content/taxonomy.json · ghost: no card with this id')
+    expect(out).toContain('src/content/taxonomy.json · phantom: no benefit with this id')
+  })
+  it('finds a topic with too few items and a duplicate topic id', () => {
+    expect(taxonomyProblems(c, ['a', 'b'], good)).toContain('src/content/topics.json · b: only 0 cards and benefits (at least 3)')
+    expect(taxonomyProblems(c, ['a', 'a'], good)).toContain('src/content/topics.json: duplicate topic id')
   })
 })

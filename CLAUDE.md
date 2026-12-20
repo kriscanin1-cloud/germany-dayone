@@ -30,7 +30,7 @@ Live: https://kriscanin1-cloud.github.io/germany-dayone/ (GitHub Pages, base pat
 npm ci
 npm run dev            # http://localhost:5173/germany-dayone/
 npm run lint           # oxlint --deny-warnings — warnings fail CI
-npm test               # vitest, 177 tests in 19 files
+npm test               # vitest, 186 tests in 20 files
 npm run build          # tsc -b && vite build → dist/
 npm run content:stale  # cards past their reviewBy date (-- --strict exits 1)
 ```
@@ -39,7 +39,8 @@ Run **lint + test + build** before every push. CI (`ci.yml` on PRs, `deploy.yml`
 ## Code map
 - `src/lib/engine.ts` filters tasks by profile, computes dates and order. `types.ts` is the schema.
 - `src/lib/content.ts` assembles `scenario`: `first30days.de.json` + every `src/content/tasks/*.json` (`{ "tasks": [...] }`, read in file-name order).
-- `src/lib/contentChecks.ts` + `content.test.ts`: 11 integrity checks over all content; every problem names file and id. `contentChecks.test.ts` proves each check catches a seeded error.
+- `src/lib/contentChecks.ts` + `content.test.ts`: 12 integrity checks over all content; every problem names file and id. `contentChecks.test.ts` proves each check catches a seeded error.
+- `src/content/topics.json` (10 topics) + `src/content/taxonomy.json` (topic and kind per card id, topic per benefit id) + `src/lib/taxonomy.ts`. `scripts/suggest-taxonomy.mjs` proposes them (rules inside; `--write` rewrites taxonomy.json). A new card or benefit needs an entry or check 12 fails. Kind `guide` = rules and tips, `action` = something to do.
 - `src/lib/search.ts` (pure: index, AND search, weights, umlauts) + `searchIndex.ts` (what the app-wide search covers) + `text.ts` (`fold`). Screen `/search`; filters in Plan and Discover use the same engine. Never put the query in `track()` props.
 - `src/lib/taskView.ts` (+ `taskFixture.ts`, tests only): what the task card shows, as pure functions.
 - `src/lib/storage.ts`: everything in `localStorage`, validated on load by `sanitize()`.
