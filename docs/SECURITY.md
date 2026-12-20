@@ -46,3 +46,11 @@ Still open (need a host with real response headers — see BACKLOG, domain/hosti
 - **`screen_viewed` event:** route name only (no task ids), plus whether the person is in example mode.
 - The privacy text in About now covers feedback.
 - **Real headers ready for Cloudflare Pages:** `DEPLOY_TARGET=cloudflare` builds from `/` and writes `dist/_headers` from the same CSP (plus `frame-ancestors 'none'`, X-Frame-Options, HSTS, nosniff, Permissions-Policy, COOP). Closes the header residual risks once the site runs there.
+
+## Changes 2026-12-20 (content spec, stages 1–2)
+
+Each stage was checked before merging: no new dependencies, workflows or CSP changes, `npm audit` 0 vulnerabilities, no `innerHTML` or `eval`, no new network calls or analytics events, test and check code not in the shipped bundle.
+- Content is first-party JSON read at build time (`import.meta.glob`); a broken file fails the build, never the app. Texts are rendered by React (escaped).
+- Choice links still go through `safeUrl()` (https only); "After this" links are internal and built only from ids found in the content. Anchor ids for choices are made of `[a-z0-9-]` only.
+- A "Partner" label depends only on a content flag and never changes the order of options.
+- `scripts/content-stale.mjs` only reads JSON files in the repository: no writes, no network.

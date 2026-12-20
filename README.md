@@ -20,6 +20,7 @@ npm run preview  # serve the build (service worker active)
 ```
 
 Run lint, tests and build before every push. CI runs the same checks.
+Picking the work up in a new chat or session: read `CLAUDE.md`, then `docs/HANDOVER.md`.
 
 ## Deploy
 
@@ -47,14 +48,17 @@ src/
   components/       Layout (bottom nav), InstallBar, PhoneBar (desktop QR), ConfirmDialog, FeedbackCard
   screens/          Welcome, Install, Onboarding, Timeline (Next steps + Discover), TaskDetail, Entitled,
                     People, NewMeetup, Me, About, Personalise, CityGuide, ErrorScreen
-  lib/              engine, questionnaire, storage (validates everything it loads), analytics, feedback, …
+  lib/              engine, questionnaire, storage (validates everything it loads), analytics, feedback,
+                    content (assembles all cards), contentChecks (integrity checks), taskView (task card logic), …
   content/          first30days.de.json (25 tasks, 34 entitlements, 6 milestones), tasks/ (more cards),
                     questionnaire.json,
                     activities, local spots, city guides (6 pilot cities), places, i18n/en.json
 supabase/
   migrations/       run in order in Supabase → SQL Editor (see below)
   queries/metrics.sql  funnel, first metrics, use per part, feedback
-docs/               ARCHITECTURE (original MVP plan), BACKLOG, QUESTIONNAIRE, SECURITY, USER_TESTING
+docs/               HANDOVER (state and next steps), BACKLOG, QUESTIONNAIRE, SECURITY, USER_TESTING,
+                    ARCHITECTURE (original MVP plan, historical)
+CLAUDE.md           rules and conventions for Claude Code sessions
 ```
 
 ### Migrations
