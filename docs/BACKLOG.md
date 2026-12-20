@@ -2,14 +2,22 @@
 
 Priority order, as of 19 Dec 2026. Order inside a section = rough priority.
 
+> The current state, the content-spec stages and the verification recipes are in `docs/HANDOVER.md`. This file is the longer wish list.
+
+## 0. Content spec (wave 1)
+- [x] Stage 1: schema, `tasks/` loader, content checks, `content:stale`
+- [x] Stage 2: new blocks on the task card
+- [ ] Stage 3: glossary (`/glossary`, chips on the task card)
+- [ ] Stage 4: wave 1 content (165 cards, 80 terms), strict block check, bundle-size decision
+- [ ] Stage 5: regional words in the city guide, "Local" filter, `city.none` text without the city list
+
 ## A. Before real user testing (January / before the Circle U. week)
 1. **Domain + Cloudflare Pages.** Must happen before testers start: localStorage doesn't move between addresses.
-   - Base path becomes `/` (`BASE` in vite.config and the manifest).
-   - `_headers`: HSTS, `frame-ancestors 'none'`, X-Content-Type-Options, Permissions-Policy, CSP as a real header.
+   - Code is ready: `DEPLOY_TARGET=cloudflare` builds from `/` and writes `dist/_headers` (see README). Missing: the domain and a Cloudflare account.
    - Cloudflare Email Routing for a contact address.
    - Optional "transfer my plan" link from the old address.
 2. **Impressum + privacy policy pages.** Required before a public launch. DPIA-light: residence status is processed on the device.
-3. **Supabase:** confirm 005 and 006 are applied, the project isn't paused, events, situations and feedback arrive. Optional keep-alive.
+3. **Supabase:** 005 and 006 are applied (confirmed 19 Dec). Keep an eye on pauses of the free project; optional keep-alive.
 4. **User-testing kit**
    - [x] Session script and notes sheet (`docs/USER_TESTING.md`)
    - [x] Feedback card in the app (Next steps from day 2, always in Me)

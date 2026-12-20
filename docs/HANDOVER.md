@@ -1,0 +1,78 @@
+# Handover — state on 20 Dec 2026
+
+For a new chat or session. Read `CLAUDE.md` first (rules, commands, conventions). This file says where the work stands, what comes next and how to verify. Keep it current: change the "State" and "Next" parts at the end of every working session.
+
+## How to start a new chat
+1. Give the new session access to this repository only (`kriscanin1-cloud/germany-dayone`).
+2. Paste the owner's private business context file, if it is needed for the task. It is not in this repository.
+3. For content work, paste the current content spec (the "ТЗ для Claude Code" document) and write "do stage N".
+4. First message, for example: *"Read CLAUDE.md and docs/HANDOVER.md, check `git log` and open PRs, then continue with <next step>."*
+
+## State
+- `main` is live on GitHub Pages. 132 tests (13 files), lint and build clean, `npm audit`: 0 vulnerabilities.
+- **Merged since the first handover (19 Dec):**
+  - [#11](https://github.com/kriscanin1-cloud/germany-dayone/pull/11): in-app feedback (rating + text, no ID), `screen_viewed` event, metrics queries 13–16, user-testing kit (`docs/USER_TESTING.md`), docs refresh, Cloudflare-ready build (`DEPLOY_TARGET=cloudflare`).
+  - [#12](https://github.com/kriscanin1-cloud/germany-dayone/pull/12): date and time fields no longer push the page wider than an iPhone screen.
+  - [#13](https://github.com/kriscanin1-cloud/germany-dayone/pull/13): content stage 1 — schema, `src/content/tasks/` loader, 11 content checks, `npm run content:stale`.
+  - [#15](https://github.com/kriscanin1-cloud/germany-dayone/pull/15): content stage 2 — new blocks on the task card.
+- **Supabase migrations:** 001, 002, 004, 005, 006 applied (owner confirmed 005 and 006 on 19 Dec). **003 (real meetups, auth) is a draft and not applied.** The free project pauses after inactivity: if events stop arriving, the owner resumes it in the dashboard.
+- **Open pull requests:** [#14](https://github.com/kriscanin1-cloud/germany-dayone/pull/14) (Dependabot, minor and patch group) and [#6](https://github.com/kriscanin1-cloud/germany-dayone/pull/6) (Dependabot, setup-node 6 → 7). Not reviewed yet. Dependency and workflow changes count as large: security check, then ask.
+- Old merged branches (`claude/*`) can be deleted; nothing depends on them.
+- The live content is still the original set: 25 tasks, 34 entitlements, 6 milestones, 6 city guides. The new card fields exist in code but no card uses them yet.
+
+## Content spec: stages
+The spec (owner's document) splits the work into five small PRs. Rules from it that always apply: do not change facts, `status`, `lastVerified` or `sources`; do not fix content errors silently (report file, id, rule); no new dependencies or backend; UI text in English via `en.json`; existing Tailwind classes and components only; all new schema fields optional; old cards must look the same.
+
+| Stage | What | State |
+|---|---|---|
+| 1 | Types, `tasks/` loader, content checks 1–11, `content:stale` | **done** (#13) |
+| 2 | Task card: step where/when/cost, verdicts, price, needs, Partner label, asOf, Watch out, If something goes wrong, After this | **done** (#15) |
+| 3 | Glossary: `glossary.ts`, `/glossary` screen, entries from Discover and Me, "Words to know" chips on the task card | **next** (spec date 23 Dec) |
+| 4 | Content wave 1: owner delivers JSON files by block; load them, run checks, open cards per persona, report errors | after content arrives (24 Dec – 2 Jan) |
+| 5 | Regional words in the city guide and a "Local" filter in the glossary | by 3 Jan |
+
+### Stage 3 — what to build (from the spec)
+- Pure helpers in `src/lib/glossary.ts` with tests: search is case-insensitive and diacritic-insensitive (`ä ö ü ß` found by `a o u ss`; `Kündigung` found by `kundigung` and `kuendigung`), searches `term`, `short`, `explain`; groups by first letter ignoring diacritics; an empty query returns everything.
+- Screen `src/screens/Glossary.tsx`, route in `App.tsx` inside the Layout next to `/discover/city`. Search box on top; alphabetical list with letter headings; row = German word (bold, `font-sign`), `say` grey on the right, `short` below; tap opens a `<details>` with `explain`, `seeAlso` links (same screen, anchor by id) and links to the cards in `tasks`. `/glossary#anmeldung` opens and scrolls to that term. Back = `navigate(-1)`, or `/timeline?view=discover` when there is no history. Under the list: "Checked on <date>" from the oldest `lastVerified`.
+- Entries: a card in the Discover tab next to the city guide (keys `glossary.cta`, `glossary.ctaHint`), a link on Me. Add `'glossary'` to `SCREENS` in `src/lib/screen.ts` and a test in `screen.test.ts`.
+- "Words to know" chips on the task card under "Why it matters": German word + `short`, tap opens `/glossary#<id>` (`task.terms` already exists in the schema).
+- Test with a small fixture in code (`taskFixture.ts` style), not in `src/content`. For a manual look, a temporary file may be used and must not be committed.
+- **Open point:** `glossary.de.json` does not exist yet. The loader must tolerate its absence (then no entry card and no chips), or the build breaks. Decide and say so in the PR.
+
+### Stage 4 — notes
+- Files: `src/content/tasks/b01-arrival.json`, `b02-mandatory`, `b04-choices`, `b06-housing`, `b07-connectivity`, `b08-transport`, plus `src/content/glossary.de.json`. They come ready from the owner and go in as they are.
+- Check 11 (every persona sees a card from each block) only applies to blocks that already have cards. When wave 1 is complete, make it strict for all six blocks (`BLOCKS` in `contentChecks.ts`).
+- **Bundle size:** `vite build` already warns about a chunk over 500 kB (before any new content). 165 more cards will grow it. Moving content to a lazy chunk changes app start, because `scenario` is read synchronously on every screen. Decide with real file sizes; offline use must keep working (PWA precache).
+- Run `npm run content:stale` before each release; consider a scheduled reminder with `--strict`.
+
+### Stage 5 — notes
+- Types `RegionalWord` exist. Add the loader for `regional.de.json`, a section "How people talk here" at the end of `CityGuide.tsx` (city words first, then state words, then by `kind`: greeting, food, transport, everyday; "Better not" for `avoid`), and a "Local" filter in the glossary.
+- Change the `city.none` string in `en.json` to "We don't have a guide for your city yet." (it still lists the pilot cities).
+
+### Decisions already taken in stages 1–2 (do not redo)
+- Checks are pure functions (`contentChecks.ts`) with tests that feed each one a seeded error.
+- The protection-status and `sim-card` tests stay in `engine.test.ts` (specific old cards).
+- Personas P1–P6 all arrive on 2026-10-01. P7–P9 are postponed by the owner.
+- "After this" sits after "Official information" and before the "Checked on…" note; it hides cards that do not apply or are drafts hidden from the plan. The commission line goes under the choices list, then the note, then "Prices checked on <date>".
+- A verdict tap scrolls by function (the hash belongs to the router).
+
+## Other open work (owner's priority list)
+1. **Domain + Cloudflare Pages.** Must happen before real testers start: `localStorage` does not move between addresses. Code is ready (`DEPLOY_TARGET=cloudflare`, steps in README). Needs the domain and a Cloudflare account. Also update the old `github.io` link in `first30days.de.json` (task with the People link).
+2. **Impressum and privacy policy pages.** Required before a public launch. Needs the owner's name, postal address, contact email, and the country the owner operates from. The current privacy text in About says a full policy follows.
+3. **Willingness-to-pay fake door** ("Arrival Pack"): offer page with 2–3 price points that counts taps. Prices are the owner's decision (a starting idea was €9 / €19 / €39 one-off).
+4. Pin GitHub Actions to commit SHAs. Do **not** open `actions/*` repositories; the owner looks up the SHAs or uses Dependabot.
+5. Optional: keep-alive for the free Supabase project.
+6. Product ideas live in `docs/BACKLOG.md` (reminders, Anmeldung helper, People for real, translations).
+
+## Verification recipes
+- **Old cards unchanged:** build `main`, screenshot six cards (`anmeldung`, `sim-card`, `residence-permit`, `health-insurance`, `tax-id`, `bank-account`) at 390 and 320 px with Playwright, build the branch, compare the PNGs byte for byte.
+- **New card fields without real content:** `node --experimental-strip-types` can turn `src/lib/taskFixture.ts` into a JSON file in `src/content/tasks/` for a local look. Delete it before committing; the content checks would fail on it.
+- **Migrations:** local Postgres 16 (`/usr/lib/postgresql/16/bin`), run `initdb` as the `postgres` user in a folder it can read (for example under `/var/lib/postgresql/`), create roles `anon` and `authenticated`, run the migrations twice, then try inserts and reads as `anon`.
+- **Phone width:** no page may be wider than 320 px; filter rows (Discover, Entitled, People) scroll sideways on purpose.
+- Real Safari/WebKit is not available in a cloud session; iPhone checks are done by the owner.
+
+## Cloud session notes
+- GitHub GraphQL is blocked: `gh pr create` fails. Open a PR with `gh api repos/<owner>/<repo>/pulls -f title=… -f head=… -f base=main -F body=@file`, and merge with `gh api -X PUT repos/<owner>/<repo>/pulls/<n>/merge -f merge_method=merge -f sha=<head sha from the PR>`. Take the head sha from the PR itself.
+- After a merge, `deploy.yml` publishes to GitHub Pages in about two minutes. The live site is not reachable from the cloud session (host not allowed), so the owner checks it on a phone.
+- Chromium and Playwright are preinstalled (`require('playwright')`).
+- Use the session scratchpad for screenshots and temporary files, never the repository.
