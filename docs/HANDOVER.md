@@ -9,7 +9,7 @@ For a new chat or session. Read `CLAUDE.md` first (rules, commands, conventions)
 4. First message, for example: *"Read CLAUDE.md and docs/HANDOVER.md, check `git log` and open PRs, then continue with <next step>."*
 
 ## State
-- `main` is live on GitHub Pages. 142 tests (14 files), lint and build clean, `npm audit`: 0 vulnerabilities.
+- `main` is live on GitHub Pages. 149 tests (15 files), lint and build clean, `npm audit`: 0 vulnerabilities.
 - **Merged since the first handover (19 Dec):**
   - [#11](https://github.com/kriscanin1-cloud/germany-dayone/pull/11): in-app feedback (rating + text, no ID), `screen_viewed` event, metrics queries 13–16, user-testing kit (`docs/USER_TESTING.md`), docs refresh, Cloudflare-ready build (`DEPLOY_TARGET=cloudflare`).
   - [#12](https://github.com/kriscanin1-cloud/germany-dayone/pull/12): date and time fields no longer push the page wider than an iPhone screen.
@@ -27,9 +27,9 @@ The spec (owner's document) splits the work into five small PRs. Rules from it t
 |---|---|---|
 | 1 | Types, `tasks/` loader, content checks 1–11, `content:stale` | **done** (#13) |
 | 2 | Task card: step where/when/cost, verdicts, price, needs, Partner label, asOf, Watch out, If something goes wrong, After this | **done** (#15) |
-| 3 | Glossary: `glossary.ts`, `/glossary` screen, entries from Discover and Me, "Words to know" chips on the task card | **done, PR open** (waits for `glossary.de.json`) |
+| 3 | Glossary: `glossary.ts`, `/glossary` screen, entries from Discover and Me, "Words to know" chips on the task card | **done** (#17, waits for `glossary.de.json`) |
 | 4 | Content wave 1: owner delivers JSON files by block; load them, run checks, open cards per persona, report errors | after content arrives (24 Dec – 2 Jan) |
-| 5 | Regional words in the city guide and a "Local" filter in the glossary | by 3 Jan |
+| 5 | Regional words in the city guide and a "Local" filter in the glossary | **code done on a fixture, PR open** (waits for `regional.de.json`) |
 
 ### Stage 3 — what to build (from the spec)
 - Pure helpers in `src/lib/glossary.ts` with tests: search is case-insensitive and diacritic-insensitive (`ä ö ü ß` found by `a o u ss`; `Kündigung` found by `kundigung` and `kuendigung`), searches `term`, `short`, `explain`; groups by first letter ignoring diacritics; an empty query returns everything.
@@ -46,8 +46,8 @@ The spec (owner's document) splits the work into five small PRs. Rules from it t
 - Run `npm run content:stale` before each release; consider a scheduled reminder with `--strict`.
 
 ### Stage 5 — notes
-- Types `RegionalWord` exist. Add the loader for `regional.de.json`, a section "How people talk here" at the end of `CityGuide.tsx` (city words first, then state words, then by `kind`: greeting, food, transport, everyday; "Better not" for `avoid`), and a "Local" filter in the glossary.
-- Change the `city.none` string in `en.json` to "We don't have a guide for your city yet." (it still lists the pilot cities).
+- Built ahead of content on the owner's go (20 Dec): `src/lib/regional.ts` (glob loader, `wordsFor`, `searchWords`), `components/RegionalWordList.tsx`, section "How people talk here" at the end of `CityGuide.tsx`, "All words / Local" filter in `/glossary` (only when the person's city or state has words; with no glossary terms the screen shows the local words alone). `city.none` no longer lists cities. Test fixture: `src/lib/regionalFixture.ts`.
+- When `regional.de.json` arrives: put it in as it is, run the checks, look at Berlin, München and Köln.
 
 ### Decisions already taken in stages 1–2 (do not redo)
 - Checks are pure functions (`contentChecks.ts`) with tests that feed each one a seeded error.

@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
+import { RegionalWordList } from '../components/RegionalWordList'
 import { cityGuide } from '../lib/cities'
 import { fmtChecked } from '../lib/dates'
 import { t } from '../lib/i18n'
 import { toProfile } from '../lib/questionnaire'
+import { regionalWords, wordsFor } from '../lib/regional'
 import { sampleProfile } from '../lib/sample'
 import { load } from '../lib/storage'
 import { safeUrl } from '../lib/url'
@@ -12,6 +14,7 @@ export function CityGuide() {
   const saved = load()
   const profile = saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())
   const guide = cityGuide(profile.cityId)
+  const words = wordsFor(regionalWords, profile.cityId, profile.state)
 
   return (
     <section>
@@ -63,6 +66,13 @@ export function CityGuide() {
               ]
             })}
           </p>
+
+          {words.length > 0 && (
+            <>
+              <h2 className="mt-8 border-b-2 border-ink pb-1 font-sign text-xl font-bold">{t('city.words')}</h2>
+              <RegionalWordList words={words} />
+            </>
+          )}
         </>
       )}
     </section>
