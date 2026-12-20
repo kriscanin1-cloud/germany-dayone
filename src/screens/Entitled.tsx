@@ -1,4 +1,5 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import { sampleProfile } from '../lib/sample'
 import { fmtChecked } from '../lib/dates'
 import { track } from '../lib/analytics'
@@ -17,6 +18,12 @@ export function Entitled() {
   const profile =
     saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())
   const [cat, setCat] = useState<EntitlementCategory | 'all'>('all')
+  // /entitled?open=kindergeld (from a search result): that card starts open and scrolls into view
+  const [params] = useSearchParams()
+  const openId = params.get('open')
+  useEffect(() => {
+    if (openId) setTimeout(() => document.getElementById(`benefit-${openId}`)?.scrollIntoView({ block: 'start' }), 0)
+  }, [openId])
 
   const { mine, other } = useMemo(() => {
     const visible = scenario.entitlements.filter((e) => SHOW_DRAFTS || e.status === 'verified')
@@ -51,7 +58,7 @@ export function Entitled() {
 
       <ul className="mt-4 space-y-3">
         {mine.filter(inCat).map((e) => (
-          <Card key={e.id} e={e} />
+          <Card key={e.id} e={e} open={e.id === openId} />
         ))}
       </ul>
 
@@ -79,10 +86,10 @@ export function Entitled() {
   )
 }
 
-function Card({ e }: { e: Entitlement }) {
+function Card({ e, open }: { e: Entitlement; open?: boolean }) {
   return (
-    <li className="rounded-md border-2 border-ink/20">
-      <details onToggle={(ev) => (ev.currentTarget as HTMLDetailsElement).open && track('entitlement_opened', { id: e.id })}>
+    <li id={`benefit-${e.id}`} className="scroll-mt-4 rounded-md border-2 border-ink/20">
+      <details open={open} onToggle={(ev) => (ev.currentTarget as HTMLDetailsElement).open && track('entitlement_opened', { id: e.id })}>
         <summary className="cursor-pointer list-none p-4 [&::-webkit-details-marker]:hidden">
           <p className="text-xs font-semibold text-muted">
             {t(`entitled.cat.${e.category}`)}

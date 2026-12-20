@@ -3,7 +3,7 @@ import { pageTitle, withApp } from './pageTitle'
 
 describe('page title', () => {
   it('names the screen and the app', () => {
-    expect(pageTitle('/timeline')).toBe('Next steps · Day One Germany')
+    expect(pageTitle('/timeline')).toBe('Your plan · Day One Germany')
     expect(pageTitle('/glossary')).toBe('German words · Day One Germany')
     expect(pageTitle('/people/new')).toBe('People · Day One Germany')
   })

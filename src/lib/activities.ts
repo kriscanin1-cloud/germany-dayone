@@ -134,6 +134,18 @@ function hash(s: string): number {
 
 export const MAX_PER_CATEGORY = 10
 
+/** Every idea that is possible for this person today: their place, in season, allowed by their taste, not removed. */
+export function eligibleActivities(
+  p: Pick<Profile, 'state' | 'cityId'>,
+  removed: Iterable<string> = [],
+  today: Date = new Date(),
+  taste: Portrait['taste'] = {},
+): Activity[] {
+  const gone = new Set(removed)
+  const month = today.getMonth() + 1
+  return activities.filter((a) => !gone.has(a.id) && inPlace(a.where, p) && (!a.months || a.months.includes(month)) && allowed(a, taste))
+}
+
 export interface Suggestion {
   activity: Activity
   reasons: Reason[]
@@ -152,10 +164,7 @@ export function suggestions(
   portrait: Portrait = {},
   placeName?: string,
 ): Record<Category, Suggestion[]> {
-  const gone = new Set(removed)
-  const month = today.getMonth() + 1
-  const scored = activities
-    .filter((a) => !gone.has(a.id) && inPlace(a.where, p) && (!a.months || a.months.includes(month)) && allowed(a, portrait.taste))
+  const scored = eligibleActivities(p, removed, today, portrait.taste)
     .map((a) => ({ a, ...score(a, p, portrait, placeName) }))
     .sort((x, y) => y.score - x.score || hash(seed + x.a.id) - hash(seed + y.a.id))
   const out = Object.fromEntries(CATEGORIES.map((c) => [c, [] as Suggestion[]])) as Record<Category, Suggestion[]>

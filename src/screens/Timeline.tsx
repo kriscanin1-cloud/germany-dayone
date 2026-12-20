@@ -2,7 +2,8 @@ import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { ConfirmDialog } from '../components/ConfirmDialog'
 import { FeedbackCard } from '../components/FeedbackCard'
-import { CATEGORIES, suggestions, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
+import { SearchField } from '../components/SearchField'
+import { CATEGORIES, eligibleActivities, suggestions, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
 import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
 import { cities, scenario, SHOW_DRAFTS } from '../lib/content'
@@ -15,6 +16,9 @@ import { daysBetween, parseDate, planMilestones, planTasks, type PlannedTask } f
 import { glossary } from '../lib/glossary'
 import { t, type Key } from '../lib/i18n'
 import { shouldAskFeedback } from '../lib/feedback'
+import { matchingIds } from '../lib/search'
+import { ideaIndex, taskIndex } from '../lib/searchIndex'
+import { useSearchTrack } from '../lib/useSearchTrack'
 import { toProfile } from '../lib/questionnaire'
 import { update, type Saved } from '../lib/storage'
 import { useDone } from '../lib/useDone'
@@ -68,13 +72,38 @@ export function Timeline() {
   const personalised = Boolean(saved.taste && Object.values(saved.taste).some(Boolean))
   const hols = useMemo(() => upcomingHolidays(profile, today).slice(0, 4), [profile, today])
 
-  const later = plan.filter((p) => p.week > lastWeek)
   const doneCount = plan.filter((p) => p.done).length
   const tried = new Set(saved.tried ?? [])
 
   // two views: what you must do, and what you can discover; kept in the URL so Back returns to the same view
   const [params, setParams] = useSearchParams()
   const view: 'todo' | 'discover' = params.get('view') === 'discover' ? 'discover' : 'todo'
+  // the filter box: its text is in the address too (?q=), on this device only, so Back returns to the filtered list
+  const q = params.get('q') ?? ''
+  const searching = q.trim().length > 0
+  const setQ = (v: string) =>
+    setParams(
+      (prev) => {
+        const next = new URLSearchParams(prev)
+        if (v) next.set('q', v)
+        else next.delete('q')
+        return next
+      },
+      { replace: true, preventScrollReset: true },
+    )
+  const found = useMemo(() => (searching && view === 'todo' ? matchingIds(taskIndex(), q) : null), [searching, view, q])
+  const shown = found ? plan.filter((p) => found.has(p.task.id)) : plan
+  const later = shown.filter((p) => p.week > lastWeek)
+  const eligible = useMemo(
+    () => (view === 'discover' ? eligibleActivities(profile, saved.removed, today, saved.taste) : []),
+    [view, profile, saved.removed, saved.taste, today],
+  )
+  const ideaHits = useMemo(() => {
+    if (!searching || view !== 'discover') return null
+    const ids = matchingIds(ideaIndex(eligible), q)
+    return eligible.filter((a) => ids.has(a.id)).map((activity) => ({ activity, reasons: [] }) as Suggestion)
+  }, [searching, view, eligible, q])
+  useSearchTrack(view === 'todo' ? 'plan' : 'discover', q, view === 'todo' ? shown.length : (ideaHits?.length ?? 0))
   const openTasks = plan.filter((p) => !p.done).length
   const cat: Category = CATEGORIES.find((c) => c === params.get('cat')) ?? 'food'
 
@@ -132,6 +161,20 @@ export function Timeline() {
 
       {view === 'todo' && (<>
       <div className="mt-5">
+        <SearchField value={q} onChange={setQ} label={t('search.plan')} placeholder={t('search.planPh')} />
+        {searching && (
+          <p role="status" className="mt-2 text-sm text-muted">
+            {shown.length === 0 ? t('search.planNone', { q: q.trim() }) : t('search.planCount', { n: String(shown.length), total: String(plan.length) })}
+            {shown.length === 0 && (
+              <>
+                {' '}
+                <Link to={`/search?q=${encodeURIComponent(q.trim())}`} className="font-semibold underline">{t('search.everywhere')}</Link>
+              </>
+            )}
+          </p>
+        )}
+      </div>
+      <div className="mt-5">
         <p className="text-sm text-muted">{t('timeline.progress', { done: String(doneCount), total: String(plan.length) })}</p>
         <div className="mt-1.5 h-2 bg-concrete">
           <div className="h-2 bg-ink" style={{ width: `${plan.length ? (doneCount / plan.length) * 100 : 0}%` }} />
@@ -139,7 +182,7 @@ export function Timeline() {
       </div>
 
       {weeks.map((week) => {
-        const tasks = plan.filter((p) => p.week === week)
+        const tasks = shown.filter((p) => p.week === week)
         if (!tasks.length) return null
         const isPast = week < currentWeek
         const open = tasks.filter((p) => !p.done)
@@ -190,7 +233,7 @@ export function Timeline() {
         <p className="mt-8 border-l-4 border-sign pl-3 text-muted">{t('timeline.empty')}</p>
       )}
 
-      {askFeedback && (
+      {askFeedback && !searching && (
         <div className="mt-10">
           <FeedbackCard
             onSent={() => setSaved(update((s) => ({ ...s, feedback: 'sent' })))}
@@ -203,7 +246,7 @@ export function Timeline() {
         </div>
       )}
 
-      {milestones.length > 0 && (
+      {milestones.length > 0 && !searching && (
         <div className="mt-10">
           <h2 className="border-b-2 border-ink pb-1.5 font-sign text-2xl font-bold">{t('timeline.ahead')}</h2>
           <ol>
@@ -227,6 +270,9 @@ export function Timeline() {
           <p className="mt-4 text-muted">
             {t('discover.intro')} <span className="font-semibold text-ink">{t('discover.tried', { n: String(tried.size) })}</span>
           </p>
+          <div className="mt-4">
+            <SearchField value={q} onChange={setQ} label={t('search.ideasPh')} placeholder={t('search.ideasPh')} />
+          </div>
 
           <Link
             to="/discover/personalise"
@@ -264,7 +310,7 @@ export function Timeline() {
             </Link>
           )}
 
-          {hols.length > 0 && (
+          {!searching && hols.length > 0 && (
             <div className="mt-5 rounded-md border-2 border-ink p-3">
               <p className="text-sm font-semibold">{t('discover.comingUp')}</p>
               <ul className="mt-1.5 divide-y divide-ink/10">
@@ -275,7 +321,7 @@ export function Timeline() {
             </div>
           )}
 
-          {dayTrips.length > 0 && cityName && (
+          {!searching && dayTrips.length > 0 && cityName && (
             <div className="mt-5">
               <p className="font-semibold">{t('discover.trips', { city: cityName })}</p>
               <p className="text-sm text-muted">{t('discover.tripsNote')}</p>
@@ -287,41 +333,72 @@ export function Timeline() {
             </div>
           )}
 
-          <div role="group" aria-label={t('discover.categories')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">
-            {CATEGORIES.map((c) => (
-              <button
-                key={c}
-                type="button"
-                aria-pressed={cat === c}
-                onClick={() => {
-                  setParams({ view: 'discover', ...(c === 'food' ? {} : { cat: c }) }, { replace: true, preventScrollReset: true })
-                  track('discover_category', { category: c })
-                }}
-                className={`shrink-0 rounded-md border-2 px-3 py-1.5 text-[15px] font-semibold ${
-                  cat === c ? 'border-ink bg-ink text-paper' : 'border-ink/20'
-                }`}
-              >
-                {t(`cat.${c}`)} <span className={cat === c ? 'text-sign' : 'text-muted'}>{fun[c].length}</span>
-              </button>
-            ))}
-          </div>
-          <p className="mt-3 text-sm text-muted">{t(`cat.${cat}.intro`)}</p>
-          <ul className="mt-3 space-y-2">
-            {fun[cat].map((sug) => (
-              <ActivityCard
-                key={sug.activity.id}
-                s={sug}
-                spots={spotsFor(sug.activity.id, profile.cityId)}
-                cityName={cityName}
-                hideAlt={saved.taste?.alcohol === 'yes'}
-                tried={tried.has(sug.activity.id)}
-                locked={example}
-                onTried={() => toggleTried(sug.activity.id)}
-                onRemove={() => remove(sug.activity.id)}
-              />
-            ))}
-          </ul>
-          {fun[cat].length === 0 && <p className="mt-3 text-muted">{t('discover.empty')}</p>}
+          {searching ? (
+            <>
+              <p role="status" className="mt-4 text-sm text-muted">
+                {ideaHits?.length ? t('search.count', { n: String(ideaHits.length) }) : t('search.ideasNone', { q: q.trim() })}
+                {!ideaHits?.length && (
+                  <>
+                    {' '}
+                    <Link to={`/search?q=${encodeURIComponent(q.trim())}`} className="font-semibold underline">{t('search.everywhere')}</Link>
+                  </>
+                )}
+              </p>
+              <ul className="mt-3 space-y-2">
+                {ideaHits?.map((sug) => (
+                  <ActivityCard
+                    key={sug.activity.id}
+                    s={sug}
+                    spots={spotsFor(sug.activity.id, profile.cityId)}
+                    cityName={cityName}
+                    hideAlt={saved.taste?.alcohol === 'yes'}
+                    tried={tried.has(sug.activity.id)}
+                    locked={example}
+                    onTried={() => toggleTried(sug.activity.id)}
+                    onRemove={() => remove(sug.activity.id)}
+                  />
+                ))}
+              </ul>
+            </>
+          ) : (
+            <>
+            <div role="group" aria-label={t('discover.categories')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">
+              {CATEGORIES.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-pressed={cat === c}
+                  onClick={() => {
+                    setParams({ view: 'discover', ...(c === 'food' ? {} : { cat: c }) }, { replace: true, preventScrollReset: true })
+                    track('discover_category', { category: c })
+                  }}
+                  className={`shrink-0 rounded-md border-2 px-3 py-1.5 text-[15px] font-semibold ${
+                    cat === c ? 'border-ink bg-ink text-paper' : 'border-ink/20'
+                  }`}
+                >
+                  {t(`cat.${c}`)} <span className={cat === c ? 'text-sign' : 'text-muted'}>{fun[c].length}</span>
+                </button>
+              ))}
+            </div>
+            <p className="mt-3 text-sm text-muted">{t(`cat.${cat}.intro`)}</p>
+            <ul className="mt-3 space-y-2">
+              {fun[cat].map((sug) => (
+                <ActivityCard
+                  key={sug.activity.id}
+                  s={sug}
+                  spots={spotsFor(sug.activity.id, profile.cityId)}
+                  cityName={cityName}
+                  hideAlt={saved.taste?.alcohol === 'yes'}
+                  tried={tried.has(sug.activity.id)}
+                  locked={example}
+                  onTried={() => toggleTried(sug.activity.id)}
+                  onRemove={() => remove(sug.activity.id)}
+                />
+              ))}
+            </ul>
+            {fun[cat].length === 0 && <p className="mt-3 text-muted">{t('discover.empty')}</p>}
+            </>
+          )}
           {(saved.removed?.length ?? 0) > 0 && (
             <button
               type="button"

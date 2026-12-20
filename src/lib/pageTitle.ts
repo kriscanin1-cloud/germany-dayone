@@ -12,6 +12,7 @@ const TITLE_KEYS: Partial<Record<Screen, Key>> = {
   me: 'me.title',
   about: 'about.title',
   glossary: 'glossary.title',
+  search: 'search.title',
 }
 
 /** Text for document.title, so a screen reader and the browser history say where the person is. Null = leave it to the screen. */
