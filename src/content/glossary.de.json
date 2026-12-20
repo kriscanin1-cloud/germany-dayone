@@ -1751,6 +1751,126 @@
         "https://www.berliner-mieterverein.de/recht/infoblaetter/info-45-rauchwarnmelderpflicht-fuer-berlin-20-fragen-und-antworten/"
       ],
       "status": "verified"
+    },
+    {
+      "id": "rufnummernmitnahme",
+      "term": "Rufnummernmitnahme",
+      "short": {
+        "en": "Taking your phone number to a new provider."
+      },
+      "explain": {
+        "en": "Since 1 December 2021 the transfer is free. You order it through your new provider. Your name, address and birth date must match the old provider’s records."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesnetzagentur.de/DE/Vportal/TK/InternetTelefon/Wechsel/start.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "kuendigungsbutton",
+      "term": "Kündigungsbutton",
+      "short": {
+        "en": "The cancel button on a website."
+      },
+      "explain": {
+        "en": "Sites that sell continuing paid services online must show a button labelled \"Verträge hier kündigen\" or similar. It leads to a form and a second button, \"jetzt kündigen\"."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/bgb/__312k.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "sparpreis",
+      "term": "Sparpreis / Flexpreis",
+      "short": {
+        "en": "The two main fare types of Deutsche Bahn."
+      },
+      "explain": {
+        "en": "Sparpreis is tied to the booked ICE or IC train on that day. Flexpreis lets you travel at any time on the travel day."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/faq/pk/angebot/sparpreis/sparpreis"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "winterreifenpflicht",
+      "term": "Winterreifenpflicht",
+      "short": {
+        "en": "The winter tyre rule."
+      },
+      "explain": {
+        "en": "There is no fixed date. Winter tyres with the mountain-and-snowflake symbol are required when the road is icy, snowy, slushy or has hoarfrost."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/reifen/sicherheit/winterreifenpflicht-deutschland/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "rettungsgasse",
+      "term": "Rettungsgasse",
+      "short": {
+        "en": "The free lane for rescue vehicles in a jam."
+      },
+      "explain": {
+        "en": "When traffic slows to walking pace or stops, cars form a free lane between the far-left lane and the lane next to it."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/stvo_2013/__11.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "basiskonto",
+      "term": "Basiskonto",
+      "short": {
+        "en": "A basic bank account."
+      },
+      "explain": {
+        "en": "Anyone who lives legally in the EU can claim one from a bank that offers accounts to consumers. The bank must offer the contract within 10 business days."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/zkg/__31.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "dispo",
+      "term": "Dispo",
+      "short": {
+        "en": "An agreed overdraft on your account."
+      },
+      "explain": {
+        "en": "The bank allows you to go below zero up to a set limit, for a rate that the Verbraucherzentrale says can reach 17 percent. Going beyond the limit usually costs more."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/95567"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tan",
+      "term": "TAN",
+      "short": {
+        "en": "The one-time code that confirms a bank transfer."
+      },
+      "explain": {
+        "en": "It can come by SMS, from an app or from a small device. Check which methods your bank offers."
+      },
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/node/95567"
+      ],
+      "status": "verified"
     }
   ]
 }
