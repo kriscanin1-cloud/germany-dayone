@@ -55,7 +55,7 @@ export function Search() {
           <Group title={t('search.words')} hits={of(mine, 'word')} />
           {ideas > 0 && (
             <Link
-              to={`/timeline?view=discover&q=${encodeURIComponent(q.trim())}`}
+              to={`/discover?q=${encodeURIComponent(q.trim())}`}
               className="mt-6 flex items-center justify-between gap-3 rounded-md border-2 border-ink p-3 font-semibold"
             >
               {t('search.ideas', { n: String(ideas) })}

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { Link, useSearchParams } from 'react-router-dom'
 import { sampleProfile } from '../lib/sample'
 import { fmtChecked } from '../lib/dates'
 import { track } from '../lib/analytics'
@@ -37,7 +37,8 @@ export function Entitled() {
 
   return (
     <section>
-      <h1 className="font-sign text-[32px] leading-none font-bold">{t('entitled.title')}</h1>
+      <Link to="/topics" className="-ml-1 inline-block py-2 font-semibold">{t('entitled.backTopics')}</Link>
+      <h1 className="mt-2 font-sign text-[32px] leading-none font-bold">{t('entitled.title')}</h1>
       <p className="mt-3 text-muted">{t('entitled.intro')}</p>
 
       <div role="group" aria-label={t('entitled.filter')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">

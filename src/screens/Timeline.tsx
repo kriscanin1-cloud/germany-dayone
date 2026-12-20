@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { ConfirmDialog } from '../components/ConfirmDialog'
+import { GuideGroup } from '../components/GuideGroup'
+import { DoneDialog, TaskRow } from '../components/TaskRow'
 import { FeedbackCard } from '../components/FeedbackCard'
 import { SearchField } from '../components/SearchField'
 import { CATEGORIES, eligibleActivities, suggestions, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
@@ -12,12 +13,14 @@ import { cityGuide } from '../lib/cities'
 import type { Portrait } from '../lib/personal'
 import { safeUrl } from '../lib/url'
 import { countdown, humanDays } from '../lib/dates'
-import { daysBetween, parseDate, planMilestones, planTasks, type PlannedTask } from '../lib/engine'
+import { daysBetween, parseDate, planMilestones, planTasks } from '../lib/engine'
 import { glossary } from '../lib/glossary'
 import { t, type Key } from '../lib/i18n'
 import { shouldAskFeedback } from '../lib/feedback'
 import { matchingIds } from '../lib/search'
 import { ideaIndex, taskIndex } from '../lib/searchIndex'
+import { splitByKind } from '../lib/topicView'
+import { taxonomy } from '../lib/taxonomy'
 import { useSearchTrack } from '../lib/useSearchTrack'
 import { toProfile } from '../lib/questionnaire'
 import { update, type Saved } from '../lib/storage'
@@ -29,7 +32,10 @@ import { useDone } from '../lib/useDone'
 const WEEKS_SHOWN = 8
 const fmtHoliday = new Intl.DateTimeFormat('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })
 
-export function Timeline() {
+const NO_IDEAS = Object.fromEntries(CATEGORIES.map((c) => [c, []])) as unknown as Record<Category, Suggestion[]>
+
+/** The plan (`todo`: actions by week, guides in a closed group) or Discover (`discover`). One screen, two routes: /plan and /discover. */
+export function Timeline({ view }: { view: 'todo' | 'discover' }) {
   const { saved, setSaved, ask, asking, confirm, close } = useDone()
   // profiles saved before questionnaire v3 have no citizenship: rebuild them from the saved answers
   const profile = useMemo(
@@ -65,19 +71,23 @@ export function Timeline() {
     [saved.taste, saved.me?.interests, profile.household, saved.tried],
   )
   const fun = useMemo(
-    () => suggestions(profile, saved.anonId, saved.removed, today, portrait, cityName),
-    [profile, saved.anonId, saved.removed, today, portrait, cityName],
+    () => (view === 'discover' ? suggestions(profile, saved.anonId, saved.removed, today, portrait, cityName) : NO_IDEAS),
+    [view, profile, saved.anonId, saved.removed, today, portrait, cityName],
   )
-  const dayTrips = useMemo(() => tripsFor(profile.cityId, portrait, today, SHOW_DRAFTS).slice(0, 3), [profile.cityId, portrait, today])
+  const dayTrips = useMemo(
+    () => (view === 'discover' ? tripsFor(profile.cityId, portrait, today, SHOW_DRAFTS).slice(0, 3) : []),
+    [view, profile.cityId, portrait, today],
+  )
   const personalised = Boolean(saved.taste && Object.values(saved.taste).some(Boolean))
-  const hols = useMemo(() => upcomingHolidays(profile, today).slice(0, 4), [profile, today])
+  const hols = useMemo(() => (view === 'discover' ? upcomingHolidays(profile, today).slice(0, 4) : []), [view, profile, today])
 
-  const doneCount = plan.filter((p) => p.done).length
+  // the plan counts what the person has to do; guides (rules, rights, tips) are good to know, not a task
+  const { actions, guides } = useMemo(() => splitByKind(plan, taxonomy), [plan])
+  const doneCount = actions.filter((p) => p.done).length
   const tried = new Set(saved.tried ?? [])
 
-  // two views: what you must do, and what you can discover; kept in the URL so Back returns to the same view
+  // ?cat= (Discover category) and ?q= (the filter box) live in the address, so Back returns to the same place
   const [params, setParams] = useSearchParams()
-  const view: 'todo' | 'discover' = params.get('view') === 'discover' ? 'discover' : 'todo'
   // the filter box: its text is in the address too (?q=), on this device only, so Back returns to the filtered list
   const q = params.get('q') ?? ''
   const searching = q.trim().length > 0
@@ -92,8 +102,11 @@ export function Timeline() {
       { replace: true, preventScrollReset: true },
     )
   const found = useMemo(() => (searching && view === 'todo' ? matchingIds(taskIndex(), q) : null), [searching, view, q])
-  const shown = found ? plan.filter((p) => found.has(p.task.id)) : plan
-  const later = shown.filter((p) => p.week > lastWeek)
+  const shownActions = found ? actions.filter((p) => found.has(p.task.id)) : actions
+  const shownGuides = found ? guides.filter((p) => found.has(p.task.id)) : guides
+  const shownCount = shownActions.length + shownGuides.length
+  const lateActions = shownActions.filter((p) => p.week > lastWeek)
+  const lateGuides = shownGuides.filter((p) => p.week > lastWeek)
   const eligible = useMemo(
     () => (view === 'discover' ? eligibleActivities(profile, saved.removed, today, saved.taste) : []),
     [view, profile, saved.removed, saved.taste, today],
@@ -103,8 +116,7 @@ export function Timeline() {
     const ids = matchingIds(ideaIndex(eligible), q)
     return eligible.filter((a) => ids.has(a.id)).map((activity) => ({ activity, reasons: [] }) as Suggestion)
   }, [searching, view, eligible, q])
-  useSearchTrack(view === 'todo' ? 'plan' : 'discover', q, view === 'todo' ? shown.length : (ideaHits?.length ?? 0))
-  const openTasks = plan.filter((p) => !p.done).length
+  useSearchTrack(view === 'todo' ? 'plan' : 'discover', q, view === 'todo' ? shownCount : (ideaHits?.length ?? 0))
   const cat: Category = CATEGORIES.find((c) => c === params.get('cat')) ?? 'food'
 
   const persist = (change: (s: Saved) => Saved) => setSaved(update(change))
@@ -118,12 +130,14 @@ export function Timeline() {
   return (
     <section>
       <div className="flex items-end justify-between gap-4">
-        <h1 className="font-sign text-[32px] leading-none font-bold">{t('timeline.title')}</h1>
-        <p className="shrink-0 rounded-md bg-sign px-2.5 py-1 font-sign text-lg leading-none font-bold">
-          {t('week.n', { n: String(currentWeek) })}
-        </p>
+        <h1 className="font-sign text-[32px] leading-none font-bold">{view === 'todo' ? t('timeline.title') : t('discover.title')}</h1>
+        {view === 'todo' && (
+          <p className="shrink-0 rounded-md bg-sign px-2.5 py-1 font-sign text-lg leading-none font-bold">
+            {t('week.n', { n: String(currentWeek) })}
+          </p>
+        )}
       </div>
-      {saved.profile &&
+      {view === 'todo' && saved.profile &&
         [
           { key: 'visa', iso: profile.visaEnd, label: t('me.visaEnd'), advice: t('me.visaAdvice') },
           { key: 'passport', iso: saved.me?.passportEnd, label: t('me.passportEnd'), advice: t('me.passportAdvice') },
@@ -141,31 +155,13 @@ export function Timeline() {
             )
           })}
 
-      <div role="group" aria-label={t('timeline.title')} className="mt-5 grid grid-cols-2 rounded-md border-2 border-ink p-1">
-        {(['todo', 'discover'] as const).map((v) => (
-          <button
-            key={v}
-            type="button"
-            aria-pressed={view === v}
-            onClick={() => {
-              setParams(v === 'todo' ? {} : { view: v }, { replace: true, preventScrollReset: true })
-              track('next_steps_view', { view: v })
-            }}
-            className={`rounded py-2.5 text-[17px] font-semibold ${view === v ? 'bg-ink text-paper' : ''}`}
-          >
-            {t(`steps.${v}`)}{' '}
-            {v === 'todo' && <span className={view === v ? 'text-sign' : 'text-muted'}>{openTasks}</span>}
-          </button>
-        ))}
-      </div>
-
       {view === 'todo' && (<>
       <div className="mt-5">
         <SearchField value={q} onChange={setQ} label={t('search.plan')} placeholder={t('search.planPh')} />
         {searching && (
           <p role="status" className="mt-2 text-sm text-muted">
-            {shown.length === 0 ? t('search.planNone', { q: q.trim() }) : t('search.planCount', { n: String(shown.length), total: String(plan.length) })}
-            {shown.length === 0 && (
+            {shownCount === 0 ? t('search.planNone', { q: q.trim() }) : t('search.planCount', { n: String(shownCount), total: String(plan.length) })}
+            {shownCount === 0 && (
               <>
                 {' '}
                 <Link to={`/search?q=${encodeURIComponent(q.trim())}`} className="font-semibold underline">{t('search.everywhere')}</Link>
@@ -175,15 +171,16 @@ export function Timeline() {
         )}
       </div>
       <div className="mt-5">
-        <p className="text-sm text-muted">{t('timeline.progress', { done: String(doneCount), total: String(plan.length) })}</p>
+        <p className="text-sm text-muted">{t('timeline.progress', { done: String(doneCount), total: String(actions.length) })}</p>
         <div className="mt-1.5 h-2 bg-concrete">
-          <div className="h-2 bg-ink" style={{ width: `${plan.length ? (doneCount / plan.length) * 100 : 0}%` }} />
+          <div className="h-2 bg-ink" style={{ width: `${actions.length ? (doneCount / actions.length) * 100 : 0}%` }} />
         </div>
       </div>
 
       {weeks.map((week) => {
-        const tasks = shown.filter((p) => p.week === week)
-        if (!tasks.length) return null
+        const tasks = shownActions.filter((p) => p.week === week)
+        const guideRows = shownGuides.filter((p) => p.week === week)
+        if (!tasks.length && !guideRows.length) return null
         const isPast = week < currentWeek
         const open = tasks.filter((p) => !p.done)
         return (
@@ -194,11 +191,12 @@ export function Timeline() {
                 {week === currentWeek && <span className="rounded bg-sign px-2 py-0.5 text-sm font-semibold">{t('week.this')}</span>}
                 {week === currentWeek + 1 && <span className="text-sm text-muted">{t('week.next')}</span>}
               </span>
-              {open.length === 0 ? (
-                <span className="text-sm font-semibold">{t('week.allDone')}</span>
-              ) : (
-                isPast && <span className="text-sm font-semibold text-alert">{t('week.stillOpen')}</span>
-              )}
+              {tasks.length > 0 &&
+                (open.length === 0 ? (
+                  <span className="text-sm font-semibold">{t('week.allDone')}</span>
+                ) : (
+                  isPast && <span className="text-sm font-semibold text-alert">{t('week.stillOpen')}</span>
+                ))}
             </h2>
             {tasks.length > 0 && (
               <ol>
@@ -207,15 +205,16 @@ export function Timeline() {
                 ))}
               </ol>
             )}
+            <GuideGroup guides={guideRows} titles={titles} open={searching} />
           </div>
         )
       })}
 
-      {later.length > 0 && (
+      {(lateActions.length > 0 || lateGuides.length > 0) && (
         <div className="mt-8">
           <h2 className="border-b-2 border-ink pb-1.5 font-sign text-2xl font-bold">{t('week.later')}</h2>
           <ol>
-            {later.map((p) => (
+            {lateActions.map((p) => (
               <TaskRow
                 locked={example}
                 key={p.task.id}
@@ -226,6 +225,7 @@ export function Timeline() {
               />
             ))}
           </ol>
+          <GuideGroup guides={lateGuides} titles={titles} open={searching} label={(p) => t('month.n', { n: String(Math.ceil(p.day / 30)) })} />
         </div>
       )}
 
@@ -305,6 +305,16 @@ export function Timeline() {
               <span>
                 <span className="block font-semibold">{t('glossary.cta')}</span>
                 <span className="block text-sm text-muted">{t('glossary.ctaHint')}</span>
+              </span>
+              <span aria-hidden className="text-xl">›</span>
+            </Link>
+          )}
+
+          {!searching && (
+            <Link to="/people" className="mt-3 flex items-center justify-between gap-3 rounded-md border-2 border-ink p-3">
+              <span>
+                <span className="block font-semibold">{t('discover.people')}</span>
+                <span className="block text-sm text-muted">{t('discover.peopleHint')}</span>
               </span>
               <span aria-hidden className="text-xl">›</span>
             </Link>
@@ -415,83 +425,6 @@ export function Timeline() {
     </section>
   )
 }
-
-export function DoneDialog({
-  asking,
-  confirm,
-  close,
-}: {
-  asking: { title: string; done: boolean } | null
-  confirm: () => void
-  close: () => void
-}) {
-  return (
-    <ConfirmDialog
-      open={Boolean(asking)}
-      title={asking?.done ? t('done.undoTitle') : t('done.askTitle')}
-      body={asking?.title}
-      yes={asking?.done ? t('done.undoYes') : t('done.yes')}
-      no={asking?.done ? t('done.undoNo') : t('done.no')}
-      onYes={confirm}
-      onClose={close}
-    />
-  )
-}
-
-function TaskRow({
-  p,
-  titles,
-  label,
-  locked,
-  onToggle,
-}: {
-  p: PlannedTask
-  titles: Map<string, string>
-  label?: string
-  locked?: boolean
-  onToggle: () => void
-}) {
-  const { task, done, blockedBy } = p
-  return (
-    <li className="flex gap-3 border-b border-ink/15 py-3.5">
-      {locked ? (
-        <span aria-hidden className="mt-0.5 h-7 w-7 shrink-0 rounded-full border-2 border-dashed border-ink/30" />
-      ) : (
-      <button
-        type="button"
-        role="checkbox"
-        aria-checked={done}
-        aria-label={t('task.markDone', { title: task.title.en })}
-        onClick={onToggle}
-        className={`relative mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-ink text-sm font-bold after:absolute after:-inset-2.5 after:content-[''] ${
-          done ? 'bg-ink text-sign' : ''
-        }`}
-      >
-        {done ? '✓' : ''}
-      </button>
-      )}
-      <div className="min-w-0">
-        {label && <p className="text-sm font-semibold">{label}</p>}
-        <Link
-          to={`/task/${task.id}`}
-          className={`block text-[17px] leading-snug font-semibold ${done ? 'text-muted line-through' : ''}`}
-        >
-          {task.title.en} <span aria-hidden className="text-muted no-underline">›</span>
-        </Link>
-        {!done && (
-          <p className="mt-1 text-sm text-muted">
-            {task.deadline.hard && <span className="font-semibold text-alert">{t('task.legal')} </span>}
-            {blockedBy.length > 0 && (
-              <span>{t('task.first', { list: blockedBy.map((id) => titles.get(id) ?? id).join('; ') })} </span>
-            )}
-            {task.status === 'draft' && <span className="bg-sign-soft px-1">{t('draft.badge')}</span>}
-          </p>
-        )}
-      </div>
-    </li>
-  )
-}
-
 
 function ActivityCard({
   s,

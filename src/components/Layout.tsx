@@ -1,5 +1,5 @@
 import { Suspense, useEffect, useRef } from 'react'
-import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
+import { Link, Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import { HAS_DRAFTS, SHOW_DRAFTS } from '../lib/content'
 import { glossary } from '../lib/glossary'
 import { t } from '../lib/i18n'
@@ -7,20 +7,21 @@ import { PhoneBar } from './PhoneBar'
 import { InstallBar } from './InstallBar'
 import { load } from '../lib/storage'
 import { track } from '../lib/analytics'
+import { tabFor, type Tab } from '../lib/nav'
 import { pageTitle } from '../lib/pageTitle'
 import { screenOf } from '../lib/screen'
 
-// Words has its own tab once there are words to show
-const tabs = [
-  { to: '/timeline', label: t('nav.timeline') },
-  { to: '/entitled', label: t('nav.entitled') },
-  ...(glossary.length > 0 ? [{ to: '/glossary', label: t('nav.words'), fromTab: true }] : []),
-  { to: '/people', label: t('nav.people') },
-  { to: '/me', label: t('nav.me') },
+// Words has its own item once there are words to show
+const tabs: { id: Tab; to: string; label: string; fromTab?: boolean }[] = [
+  { id: 'plan', to: '/plan', label: t('nav.timeline') },
+  { id: 'topics', to: '/topics', label: t('nav.topics') },
+  { id: 'discover', to: '/discover', label: t('nav.discover') },
+  ...(glossary.length > 0 ? [{ id: 'glossary' as const, to: '/glossary', label: t('nav.words'), fromTab: true }] : []),
+  { id: 'me', to: '/me', label: t('nav.me') },
 ]
 
 export function Layout() {
-  const { pathname } = useLocation()
+  const { pathname, state } = useLocation()
   // the browser tab / history says where the person is
   useEffect(() => {
     const title = pageTitle(pathname)
@@ -61,7 +62,7 @@ export function Layout() {
     if (screen) void track('screen_viewed', { screen, example: !load().profile })
   }, [pathname])
   // task pages belong to the Timeline tab
-  const active = (to: string) => pathname.startsWith(to) || (to === '/timeline' && pathname.startsWith('/task/'))
+  const current = tabFor(pathname, (state as { from?: string } | null)?.from)
   return (
     <div className="mx-auto flex min-h-full max-w-md flex-col bg-paper">
       {/* new screens start at the top; Back returns to where the person was in the list */}
@@ -105,16 +106,17 @@ export function Layout() {
       <nav aria-label={t('nav.label')} className="safe-bottom fixed inset-x-0 bottom-0 mx-auto max-w-md border-t-2 border-ink bg-paper">
         <ul className={`grid gap-1 p-1.5 ${tabs.length > 4 ? 'grid-cols-5' : 'grid-cols-4'}`}>
           {tabs.map((tab) => (
-            <li key={tab.to}>
-              <NavLink
+            <li key={tab.id}>
+              <Link
                 to={tab.to}
-                state={'fromTab' in tab ? { tab: true } : undefined}
+                aria-current={tab.id === current ? 'page' : undefined}
+                state={tab.fromTab ? { tab: true } : undefined}
                 className={`block rounded-md py-3 text-center text-[15px] font-semibold ${
-                  active(tab.to) ? 'bg-sign text-ink' : 'text-muted'
+                  tab.id === current ? 'bg-sign text-ink' : 'text-muted'
                 }`}
               >
                 {tab.label}
-              </NavLink>
+              </Link>
             </li>
           ))}
         </ul>

@@ -28,12 +28,12 @@ export function Personalise() {
     update((s) => ({ ...s, taste, me: { ...s.me, interests } }))
     // only that it happened — never the answers (diet and alcohol can reveal religion)
     track('taste_saved', {})
-    navigate('/timeline?view=discover', { replace: true })
+    navigate('/discover', { replace: true })
   }
 
   return (
     <section>
-      <Link to="/timeline?view=discover" className="text-sm font-semibold underline">
+      <Link to="/discover" className="text-sm font-semibold underline">
         {t('taste.back')}
       </Link>
       <h1 className="mt-3 font-sign text-[32px] leading-none font-bold">{t('taste.title')}</h1>

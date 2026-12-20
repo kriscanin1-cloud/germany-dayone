@@ -88,15 +88,20 @@ select
 
 -- 14. Which of the four parts people use (of those who finished onboarding)
 --     screen_viewed exists since Dec 2026; earlier users only count through actions.
+--     From 21 Dec 2026 the menu is Plan · Topics · Discover · Words · Me (People is a card in Discover). Screen names:
+--     old 'timeline' = plan (or Discover, told apart by next_steps_view) and 'entitled' (now also reached from Topics);
+--     new 'plan', 'topics', 'topic', 'discover', 'glossary', 'search'. Parts are kept as before so old and new rows add up.
 with onboarded as (select distinct anon_id from public.events where name = 'onboarding_completed'),
 parts as (
   select anon_id,
     case
-      when (name = 'screen_viewed' and props->>'screen' in ('timeline', 'task')) or name in ('task_opened', 'task_done') then '1 next steps'
-      when (name = 'screen_viewed' and props->>'screen' = 'entitled') or name = 'entitlement_opened' then '2 entitled'
+      when (name = 'screen_viewed' and props->>'screen' in ('timeline', 'plan', 'task')) or name in ('task_opened', 'task_done') then '1 next steps'
+      when (name = 'screen_viewed' and props->>'screen' in ('entitled', 'topics', 'topic')) or name in ('entitlement_opened', 'topic_opened') then '2 entitled and topics'
       when (name = 'next_steps_view' and props->>'view' = 'discover') or name in ('discover_category', 'taste_opened', 'city_guide_opened')
         or (name = 'screen_viewed' and props->>'screen' like 'discover%') then '3 discover'
       when (name = 'screen_viewed' and props->>'screen' like 'people%') or name like 'meetup%' or name = 'people_filter' then '4 people'
+      when (name = 'screen_viewed' and props->>'screen' = 'glossary') then '5 words'
+      when (name = 'screen_viewed' and props->>'screen' = 'search') or name = 'search_used' then '6 search'
     end as part
   from public.events
   where not (name = 'screen_viewed' and props->>'example' = 'true')

@@ -20,7 +20,7 @@ export function ErrorScreen() {
       </div>
       <h1 className="mt-6 font-sign text-[30px] leading-tight font-bold">{t('error.title')}</h1>
       <p className="mt-3">{t('error.body')}</p>
-      <a href="#/timeline" onClick={() => window.location.reload()} className="mt-6 inline-block rounded-md bg-ink px-5 py-3 font-semibold text-paper">
+      <a href="#/plan" onClick={() => window.location.reload()} className="mt-6 inline-block rounded-md bg-ink px-5 py-3 font-semibold text-paper">
         {t('error.cta')}
       </a>
     </main>

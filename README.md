@@ -46,7 +46,7 @@ The same code builds for both hosts. GitHub Pages stays the default.
 src/
   App.tsx           router (hash routes); Install first on phones, then Welcome / Onboarding
   components/       Layout (bottom nav), InstallBar, PhoneBar (desktop QR), ConfirmDialog, FeedbackCard
-  screens/          Welcome, Install, Onboarding, Timeline (Next steps + Discover), TaskDetail, Entitled,
+  screens/          Welcome, Install, Onboarding, Timeline (Plan and Discover), Topics, Search, TaskDetail, Entitled,
                     People, NewMeetup, Me, About, Personalise, CityGuide, ErrorScreen
   lib/              engine, questionnaire, storage (validates everything it loads), analytics, feedback,
                     content (assembles all cards), contentChecks (integrity checks), taskView (task card logic), …

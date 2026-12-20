@@ -13,7 +13,7 @@ import { sampleProfile } from '../lib/sample'
 import { choiceRows, hasPartner, nextCards, stepExtras, verdictCards } from '../lib/taskView'
 import { useDone } from '../lib/useDone'
 import type { ChoiceItem } from '../lib/types'
-import { DoneDialog } from './Timeline'
+import { DoneDialog } from '../components/TaskRow'
 
 export function TaskDetail() {
   const { id } = useParams()
@@ -41,7 +41,7 @@ export function TaskDetail() {
     return (
       <section>
         <p className="text-muted">{t('task.notFound')}</p>
-        <Link to="/timeline" className="mt-4 inline-block font-semibold underline">‹ {t('task.back')}</Link>
+        <Link to="/plan" className="mt-4 inline-block font-semibold underline">‹ {t('task.back')}</Link>
       </section>
     )
   }
@@ -59,7 +59,7 @@ export function TaskDetail() {
 
   return (
     <article className="pb-6">
-      <Link to="/timeline" onClick={goBack} className="-ml-1 inline-block py-2 font-semibold">‹ {t('task.back')}</Link>
+      <Link to="/plan" onClick={goBack} className="-ml-1 inline-block py-2 font-semibold">‹ {t('task.back')}</Link>
 
       <div className="mt-4 flex flex-wrap items-center gap-2 text-sm font-semibold">
         {week && <span className="bg-sign px-2 py-0.5">{t('task.when', { n: String(week) })}</span>}
