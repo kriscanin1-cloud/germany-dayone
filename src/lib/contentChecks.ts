@@ -2,6 +2,7 @@
 // Every problem names the file and the id, so it can go back to the author of the content.
 // Used by content.test.ts (real content) and contentChecks.test.ts (seeded errors, to prove the checks catch them).
 import { dueDate, orderTasks, planTasks } from './engine'
+import { KINDS, type Taxonomy } from './taxonomy'
 import type { AppliesTo, Entitlement, Milestone, Profile, RegionalWord, Task, Term } from './types'
 
 export interface Located<T> {
@@ -203,5 +204,39 @@ export function blockCoverage(c: ContentSet, today: Date, personas: Persona[] = 
     for (const { name, profile } of personas)
       if (!planIds(c, profile, today).some((x) => x.task.block === block)) out.push(`${files} · block ${block}: ${name} sees no card from this block`)
   }
+  return out
+}
+
+export const TAXONOMY_FILE = 'src/content/taxonomy.json'
+/** A topic with fewer cards and benefits than this is not worth a screen. */
+export const MIN_TOPIC_ITEMS = 3
+
+/** 12. every card and benefit has a topic from topics.json (cards also a kind), nothing in the taxonomy points at a missing id, no topic is nearly empty */
+export function taxonomyProblems(c: ContentSet, topicIds: string[], tax: Taxonomy): string[] {
+  const out: string[] = []
+  const valid = new Set(topicIds)
+  if (valid.size !== topicIds.length) out.push(`src/content/topics.json: duplicate topic id`)
+  const used = new Map<string, number>(topicIds.map((id) => [id, 0]))
+  const count = (topic: string) => used.set(topic, (used.get(topic) ?? 0) + 1)
+  for (const l of c.tasks) {
+    const e = tax.tasks[l.item.id]
+    if (!e) out.push(`${where(l)}: no topic and kind in ${TAXONOMY_FILE} (tasks)`)
+    else {
+      if (!valid.has(e.topic)) out.push(`${where(l)}: topic "${e.topic}" is not in topics.json`)
+      else count(e.topic)
+      if (!KINDS.includes(e.kind)) out.push(`${where(l)}: kind "${e.kind}" is not action or guide`)
+    }
+  }
+  for (const l of c.entitlements) {
+    const e = tax.benefits[l.item.id]
+    if (!e) out.push(`${where(l)}: no topic in ${TAXONOMY_FILE} (benefits)`)
+    else if (!valid.has(e.topic)) out.push(`${where(l)}: topic "${e.topic}" is not in topics.json`)
+    else count(e.topic)
+  }
+  const taskIds = new Set(c.tasks.map((l) => l.item.id))
+  const benefitIds = new Set(c.entitlements.map((l) => l.item.id))
+  for (const id of Object.keys(tax.tasks)) if (!taskIds.has(id)) out.push(`${TAXONOMY_FILE} · ${id}: no card with this id`)
+  for (const id of Object.keys(tax.benefits)) if (!benefitIds.has(id)) out.push(`${TAXONOMY_FILE} · ${id}: no benefit with this id`)
+  for (const [topic, n] of used) if (n < MIN_TOPIC_ITEMS) out.push(`src/content/topics.json · ${topic}: only ${n} cards and benefits (at least ${MIN_TOPIC_ITEMS})`)
   return out
 }

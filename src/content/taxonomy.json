@@ -1,0 +1,818 @@
+{
+  "version": 1,
+  "note": "Draft proposed by scripts/suggest-taxonomy.mjs; the owner checks it. A card without an entry fails content check 12.",
+  "tasks": {
+    "health-insurance": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "sim-card": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "anmeldung": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "residence-permit": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "bank-account": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "public-transport": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "university-enrolment": {
+      "topic": "study",
+      "kind": "action"
+    },
+    "employer-documents": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "tax-id": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "broadcasting-fee": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "meet-people": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "find-housing": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "residence-permit-visa-free": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "tourist-visa-advice": {
+      "topic": "papers",
+      "kind": "guide"
+    },
+    "social-security-number": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "chancenkarte-job-switch": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "driving-licence": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "protection-counselling": {
+      "topic": "help-rights",
+      "kind": "action"
+    },
+    "emergency-numbers": {
+      "topic": "first-days",
+      "kind": "action"
+    },
+    "family-doctor": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "liability-insurance": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "student-work-limits": {
+      "topic": "study",
+      "kind": "guide"
+    },
+    "blocked-account": {
+      "topic": "study",
+      "kind": "action"
+    },
+    "electricity-internet": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "kita-school": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "arrival-cash": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-sunday-shopping": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-first-ticket": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "arrival-book-registration": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "arrival-pharmacy-night": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-bottle-deposit": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-waste-sorting": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-quiet-hours": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-cash-declaration": {
+      "topic": "first-days",
+      "kind": "action"
+    },
+    "arrival-tap-water": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-warning-apps": {
+      "topic": "first-days",
+      "kind": "action"
+    },
+    "arrival-ventilation": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-id-on-request": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-medicines": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-food-import": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-moving-goods-customs": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-flight-problems": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "arrival-pets": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-public-holidays": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-tipping": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "arrival-plugs": {
+      "topic": "first-days",
+      "kind": "guide"
+    },
+    "eu-right-of-residence": {
+      "topic": "papers",
+      "kind": "guide"
+    },
+    "student-insurance-proof": {
+      "topic": "study",
+      "kind": "action"
+    },
+    "semester-fee": {
+      "topic": "study",
+      "kind": "action"
+    },
+    "tax-class-check": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "kindergeld-apply": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "integration-course-check": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "employment-contract-check": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "probation-notice": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "min-wage-check": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "minijob-limits": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "payslip-check": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "annual-leave": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "working-hours": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "sick-leave": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "church-tax": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "tax-return-basics": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "recognition-of-qualifications": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "kita-application": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "school-enrolment": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "studienkolleg-check": {
+      "topic": "study",
+      "kind": "action"
+    },
+    "lost-documents": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "deregister-when-leaving": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "measles-proof": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "permit-extension-in-time": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "dog-tax": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "blue-card-salary-2027": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "integration-course-places": {
+      "topic": "family-people",
+      "kind": "action"
+    },
+    "choose-health-insurance-type": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "intercity-travel": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "temporary-housing-options": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "phone-contract-length": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "ways-to-pay": {
+      "topic": "money-health",
+      "kind": "guide"
+    },
+    "choose-current-account": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-tan-method": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-home-internet": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-insurances": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-deposit-form": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "choose-money-transfer": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-medical-help": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "specialist-appointment": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-health-fund": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "check-gym-contract": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "loyalty-cards": {
+      "topic": "money-health",
+      "kind": "guide"
+    },
+    "choose-student-housing": {
+      "topic": "study",
+      "kind": "action"
+    },
+    "choose-eprescription-method": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-card-type": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "choose-used-bike": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "landlord-confirmation": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "rental-scams": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "rent-terms": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "rent-deposit": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "schufa-copy": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "move-in-handover": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "rent-brake-check": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "utility-statement": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "notice-period": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "letterbox-name": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "rental-application-data": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "rent-increase-rules": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "stepped-rent": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "fixed-term-lease": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "landlord-termination": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "rent-defects": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "subletting-permission": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "wohngeld-check": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "energy-supply-switch": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "smoke-alarms": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "broker-fee": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "cosmetic-repairs": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "deposit-return": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "pets-in-flat": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "index-rent": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "heating-cost-split": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "balcony-solar": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "wbs-berlin": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "second-home-tax-berlin": {
+      "topic": "housing",
+      "kind": "guide"
+    },
+    "tenants-association": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "moving-company": {
+      "topic": "housing",
+      "kind": "action"
+    },
+    "internet-contract-rights": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "fake-messages": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "roaming-home-sim": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "online-id": {
+      "topic": "papers",
+      "kind": "action"
+    },
+    "elster-account": {
+      "topic": "work-tax",
+      "kind": "action"
+    },
+    "instant-transfers": {
+      "topic": "money-health",
+      "kind": "guide"
+    },
+    "keep-your-number": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "switch-provider-gap": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "move-phone-contract": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "cancel-online-button": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "account-security": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "advertising-calls": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "slow-internet-proof": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "router-security": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "classifieds-scams": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "job-scam-video-ident": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "fake-police-calls": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "hello-mum-scam": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "prepaid-refund": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "non-eu-orders": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "online-withdrawal": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "filesharing-letter": {
+      "topic": "phone-online",
+      "kind": "action"
+    },
+    "epa-health-record": {
+      "topic": "money-health",
+      "kind": "guide"
+    },
+    "nora-emergency-app": {
+      "topic": "first-days",
+      "kind": "action"
+    },
+    "packstation": {
+      "topic": "phone-online",
+      "kind": "guide"
+    },
+    "online-pharmacy-check": {
+      "topic": "money-health",
+      "kind": "guide"
+    },
+    "deutschlandticket-basics": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "ticket-inspection": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "train-delay-compensation": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "rail-strike": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "bike-rules": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "e-scooter-rules": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "sparpreis-vs-flexpreis": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "winter-tyres": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "rescue-lane": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "drink-driving-car": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "car-liability-insurance": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "deutschlandticket-job": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "fernbus-rights": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "bike-on-train": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "pedelec-rules": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "bike-theft": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "phone-while-driving": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "points-check": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "hu-inspection": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "accident-steps": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "thc-driving": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "parking-disc": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "resident-parking-berlin": {
+      "topic": "getting-around",
+      "kind": "action"
+    },
+    "low-emission-zones": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "child-car-seat": {
+      "topic": "family-people",
+      "kind": "guide"
+    },
+    "speed-limits": {
+      "topic": "getting-around",
+      "kind": "guide"
+    },
+    "right-before-left": {
+      "topic": "getting-around",
+      "kind": "guide"
+    }
+  },
+  "benefits": {
+    "kindergeld": {
+      "topic": "family-people"
+    },
+    "kinderzuschlag": {
+      "topic": "family-people"
+    },
+    "elterngeld": {
+      "topic": "family-people"
+    },
+    "tax-refund": {
+      "topic": "work-tax"
+    },
+    "bafoeg": {
+      "topic": "study"
+    },
+    "deutschlandticket": {
+      "topic": "getting-around"
+    },
+    "jobticket": {
+      "topic": "getting-around"
+    },
+    "semesterticket": {
+      "topic": "study"
+    },
+    "student-discounts": {
+      "topic": "study"
+    },
+    "broadcasting-exemption": {
+      "topic": "money-health"
+    },
+    "integration-course": {
+      "topic": "family-people"
+    },
+    "berufssprachkurs": {
+      "topic": "family-people"
+    },
+    "recognition-advice": {
+      "topic": "work-tax"
+    },
+    "scholarships": {
+      "topic": "study"
+    },
+    "university-language": {
+      "topic": "family-people"
+    },
+    "vhs": {
+      "topic": "family-people"
+    },
+    "migration-counselling": {
+      "topic": "help-rights"
+    },
+    "faire-integration": {
+      "topic": "help-rights"
+    },
+    "faire-mobilitaet": {
+      "topic": "help-rights"
+    },
+    "work-hotline": {
+      "topic": "help-rights"
+    },
+    "studierendenwerk": {
+      "topic": "study"
+    },
+    "international-office": {
+      "topic": "study"
+    },
+    "trade-union": {
+      "topic": "help-rights"
+    },
+    "mieterverein": {
+      "topic": "housing"
+    },
+    "verbraucherzentrale": {
+      "topic": "help-rights"
+    },
+    "refugee-council": {
+      "topic": "help-rights"
+    },
+    "crisis-line": {
+      "topic": "help-rights"
+    },
+    "minimum-wage": {
+      "topic": "work-tax"
+    },
+    "unemployment-benefit": {
+      "topic": "work-tax"
+    },
+    "beratungshilfe": {
+      "topic": "help-rights"
+    },
+    "law-clinic": {
+      "topic": "help-rights"
+    },
+    "tafel": {
+      "topic": "help-rights"
+    },
+    "vhs-lernportal": {
+      "topic": "family-people"
+    },
+    "doctor-appointments": {
+      "topic": "money-health"
+    }
+  }
+}

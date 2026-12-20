@@ -6,9 +6,10 @@ import places from '../content/places.de.json'
 import { extraTaskFiles, extraTasks, scenario } from './content'
 import {
   blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
-  invisibleCards, lateDependencies, reviewProblems, unknownPlaces, verifiedProblems,
+  invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
   type ContentSet, type Located,
 } from './contentChecks'
+import { taxonomy, topics } from './taxonomy'
 import type { RegionalWord, Scenario, Term } from './types'
 
 const BASE_FILE = 'src/content/first30days.de.json'
@@ -62,6 +63,8 @@ describe('content checks (all files)', () => {
   it('9. volatile cards have reviewBy, dates are dates', () => expect(reviewProblems(content)).toEqual([]))
   it('10. every card in the new files is visible to some persona', () => expect(invisibleCards(content, today)).toEqual([]))
   it('11. every persona sees a card from each block that has cards', () => expect(blockCoverage(content, today)).toEqual([]))
+  it('12. every card and benefit has a topic (cards also a kind)', () =>
+    expect(taxonomyProblems(content, topics.map((x) => x.id), taxonomy)).toEqual([]))
 })
 
 describe('older content integrity', () => {
