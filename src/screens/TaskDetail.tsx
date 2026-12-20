@@ -1,12 +1,14 @@
-import { useEffect } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { fmtChecked } from '../lib/dates'
 import { track } from '../lib/analytics'
-import { scenario } from '../lib/content'
+import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { dueDate, daysBetween, parseDate } from '../lib/engine'
 import { t } from '../lib/i18n'
 import { safeUrl } from '../lib/url'
 import { toProfile } from '../lib/questionnaire'
+import { sampleProfile } from '../lib/sample'
+import { choiceRows, hasPartner, nextCards, stepExtras, verdictCards } from '../lib/taskView'
 import { useDone } from '../lib/useDone'
 import type { ChoiceItem } from '../lib/types'
 import { DoneDialog } from './Timeline'
@@ -15,6 +17,8 @@ export function TaskDetail() {
   const { id } = useParams()
   const task = scenario.tasks.find((x) => x.id === id)
   const { saved, isDone, ask, asking, confirm, close } = useDone()
+  // the example plan's profile, fixed for this visit (it counts days from "today")
+  const [example] = useState(() => sampleProfile())
 
   useEffect(() => {
     if (task) track('task_opened', { task: task.id })
@@ -36,6 +40,8 @@ export function TaskDetail() {
   const done = isDone(task.id)
   const titles = new Map(scenario.tasks.map((x) => [x.id, x.title.en]))
   const deps = task.dependsOn.filter((d) => !saved.done.includes(d))
+  const verdicts = task.choices ? verdictCards(task.choices) : []
+  const after = nextCards(task, scenario.tasks, profile ?? example, SHOW_DRAFTS)
 
   return (
     <article className="pb-6">
@@ -61,12 +67,34 @@ export function TaskDetail() {
       {task.choices && (
         <Section title={task.choices.title.en}>
           {task.choices.intro && <p className="mb-3">{task.choices.intro.en}</p>}
+          {verdicts.length > 0 && (
+            <ul className="mb-4 space-y-2">
+              {verdicts.map(({ criterion, verdict, anchor }) => (
+                <li key={`${criterion.id}-${verdict.item}`}>
+                  <button
+                    type="button"
+                    onClick={() => scrollToChoice(anchor)}
+                    className="w-full rounded-md border-2 border-ink p-3 text-left"
+                  >
+                    <span className="block font-semibold">
+                      {t('task.verdict', { label: criterion.label.en, item: verdict.item })}
+                    </span>
+                    <span className="mt-0.5 block text-sm">{verdict.why.en}</span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
           <ul className="space-y-3">
-            {task.choices.items.map((c) => (
-              <Choice key={c.name} c={c} />
+            {choiceRows(task.choices).map(({ item, anchor, partner }) => (
+              <Choice key={item.name} c={item} anchor={anchor} partner={partner} />
             ))}
           </ul>
+          {hasPartner(task.choices) && <p className="mt-3 text-sm text-muted">{t('task.commission')}</p>}
           {task.choices.note && <p className="mt-3 text-sm text-muted">{task.choices.note.en}</p>}
+          {task.choices.asOf && (
+            <p className="mt-1 text-sm text-muted">{t('task.pricesChecked', { date: fmtChecked(task.choices.asOf) })}</p>
+          )}
         </Section>
       )}
 
@@ -78,7 +106,14 @@ export function TaskDetail() {
                 <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-ink font-sign font-bold text-sign">
                   {i + 1}
                 </span>
-                <span className="pt-0.5">{s.en}</span>
+                <div className="min-w-0 pt-0.5">
+                  <p>{s.en}</p>
+                  {stepExtras(s).map((e) => (
+                    <p key={e.kind} className="text-sm text-muted">
+                      {t(e.kind === 'when' ? 'task.when.step' : e.kind === 'where' ? 'task.where' : 'task.cost')} {e.text}
+                    </p>
+                  ))}
+                </div>
               </li>
             ))}
           </ol>
@@ -90,6 +125,26 @@ export function TaskDetail() {
           <ul className="list-disc space-y-1 pl-5">
             {task.documents.map((d, i) => (
               <li key={i}>{d.en}</li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {task.pitfalls && task.pitfalls.length > 0 && (
+        <Section title={t('task.pitfalls')}>
+          <ul className="space-y-2">
+            {task.pitfalls.map((x, i) => (
+              <li key={i} className="border-l-4 border-alert pl-3">{x.en}</li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {task.ifItGoesWrong && task.ifItGoesWrong.length > 0 && (
+        <Section title={t('task.ifWrong')}>
+          <ul className="space-y-2">
+            {task.ifItGoesWrong.map((x, i) => (
+              <li key={i}>{x.en}</li>
             ))}
           </ul>
         </Section>
@@ -113,6 +168,20 @@ export function TaskDetail() {
                 <a href={safeUrl(l.url)} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
                   {l.label.en} ↗
                 </a>
+              </li>
+            ))}
+          </ul>
+        </Section>
+      )}
+
+      {after.length > 0 && (
+        <Section title={t('task.next')}>
+          <ul className="space-y-1">
+            {after.map((x) => (
+              <li key={x.id}>
+                <Link to={`/task/${x.id}`} className="font-semibold underline">
+                  {x.title.en} ›
+                </Link>
               </li>
             ))}
           </ul>
@@ -143,6 +212,12 @@ export function TaskDetail() {
   )
 }
 
+/** Scrolls to a choice. Not a #link: the hash is used by the router. */
+function scrollToChoice(anchor: string) {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  document.getElementById(anchor)?.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' })
+}
+
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="mt-7">
@@ -152,11 +227,14 @@ function Section({ title, children }: { title: string; children: React.ReactNode
   )
 }
 
-function Choice({ c }: { c: ChoiceItem }) {
+function Choice({ c, anchor, partner }: { c: ChoiceItem; anchor: string; partner: boolean }) {
   return (
-    <li className="rounded-md border-2 border-ink/20 p-4">
+    <li id={anchor} className="scroll-mt-4 rounded-md border-2 border-ink/20 p-4">
       <div className="flex items-baseline justify-between gap-3">
-        <p className="font-sign text-xl font-bold">{c.name}</p>
+        <p className="min-w-0 font-sign text-xl font-bold">
+          {c.name}
+          {partner && <span className="ml-2 bg-sign px-2 py-0.5 align-middle font-sans text-xs font-semibold">{t('task.partner')}</span>}
+        </p>
         <a
           href={safeUrl(c.url)}
           target="_blank"
@@ -168,6 +246,10 @@ function Choice({ c }: { c: ChoiceItem }) {
         </a>
       </div>
       <p className="text-sm text-muted">{c.tag.en}</p>
+      {c.price && <p className="mt-2 font-semibold">{c.price.en}</p>}
+      {c.needs && c.needs.length > 0 && (
+        <p className="text-sm text-muted">{t('task.youNeed', { list: c.needs.map((n) => n.en).join(', ') })}</p>
+      )}
       <div className="mt-3 grid gap-3 sm:grid-cols-2">
         <div>
           <p className="text-sm font-semibold">{t('task.pros')}</p>

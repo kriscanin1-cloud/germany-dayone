@@ -333,5 +333,16 @@
   "me.feedback": "Feedback",
   "me.feedbackNote": "Tell us what helps and what is missing.",
   "privacy.feedback.h": "Feedback",
-  "privacy.feedback": "If you send feedback, we receive your rating and the text you typed, with the day but no ID. We can't tell who sent it, so it can't be found and deleted later."
+  "privacy.feedback": "If you send feedback, we receive your rating and the text you typed, with the day but no ID. We can't tell who sent it, so it can't be found and deleted later.",
+  "task.pitfalls": "Watch out",
+  "task.ifWrong": "If something goes wrong",
+  "task.next": "After this",
+  "task.where": "Where:",
+  "task.when.step": "When:",
+  "task.cost": "Cost:",
+  "task.youNeed": "You need: {list}",
+  "task.partner": "Partner",
+  "task.commission": "We may earn a commission.",
+  "task.pricesChecked": "Prices checked on {date}",
+  "task.verdict": "{label}: {item}"
 }
