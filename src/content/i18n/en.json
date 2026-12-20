@@ -318,7 +318,7 @@
   "city.ctaHint": "History, people, nature, neighbourhoods — 14 short chapters.",
   "city.kicker": "Learn about your city",
   "city.sources": "Sources:",
-  "city.none": "We don't have a guide for your city yet — the pilot covers Berlin, Dresden, Düsseldorf, Köln, Leipzig and München.",
+  "city.none": "We don't have a guide for your city yet.",
   "city.checked": "Numbers from the city's statistics office, checked on {date}. Sources:",
   "feedback.q": "How useful is Day One so far?",
   "feedback.low": "Not useful",
@@ -358,5 +358,10 @@
   "glossary.tasks": "Where you need it:",
   "glossary.checked": "Checked on {date}.",
   "glossary.back": "‹ Back",
-  "me.glossary": "German words"
+  "me.glossary": "German words",
+  "city.words": "How people talk here",
+  "regional.avoid": "Better not:",
+  "regional.checked": "Words checked on {date}.",
+  "glossary.all": "All words",
+  "glossary.local": "Local"
 }

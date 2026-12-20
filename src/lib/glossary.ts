@@ -22,7 +22,7 @@ export function fold(s: string): string {
 }
 
 /** The way German is typed without umlauts: 'Kündigung' → 'kuendigung'. */
-function spelledOut(s: string): string {
+export function spelledOut(s: string): string {
   return fold(s.toLowerCase().replaceAll('ä', 'ae').replaceAll('ö', 'oe').replaceAll('ü', 'ue'))
 }
 

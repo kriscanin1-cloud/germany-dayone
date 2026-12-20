@@ -2,8 +2,13 @@ import { useEffect, useState } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { fmtChecked } from '../lib/dates'
+import { RegionalWordList } from '../components/RegionalWordList'
 import { glossary, groupByLetter, oldestChecked, searchTerms } from '../lib/glossary'
 import { t } from '../lib/i18n'
+import { toProfile } from '../lib/questionnaire'
+import { regionalWords, searchWords, wordsFor } from '../lib/regional'
+import { sampleProfile } from '../lib/sample'
+import { load } from '../lib/storage'
 import type { Term } from '../lib/types'
 
 const termId = (id: string) => `term-${id}`
@@ -25,12 +30,20 @@ export function Glossary() {
   const navigate = useNavigate()
   const target = hashTerm(hash)
   const [query, setQuery] = useState('')
+  const [local, setLocal] = useState(false)
+  // the person's place (or the example plan's), fixed for this visit
+  const [localWords] = useState(() => {
+    const saved = load()
+    const profile = saved.profile && !saved.profile.citizenship && saved.answers ? toProfile(saved.answers) : (saved.profile ?? sampleProfile())
+    return wordsFor(regionalWords, profile.cityId, profile.state)
+  })
   const [open, setOpen] = useState<Set<string>>(() => new Set(target ? [target] : []))
   // a new #word in the address (a chip on a task card, or Back/Forward): open it, show the full list
   const [seenHash, setSeenHash] = useState(hash)
   if (hash !== seenHash) {
     setSeenHash(hash)
     if (target) {
+      setLocal(false)
       setQuery('')
       setOpen((o) => new Set(o).add(target))
     }
@@ -42,12 +55,15 @@ export function Glossary() {
 
   /** "See also": opens the word and scrolls to it. Not a #link: the hash belongs to the router. */
   const show = (id: string) => {
+    setLocal(false)
     setQuery('')
     setOpen((o) => new Set(o).add(id))
     setTimeout(() => scrollToTerm(id), 0)
   }
 
   const groups = groupByLetter(searchTerms(glossary, query))
+  const localHits = searchWords(localWords, query)
+  const showLocal = localWords.length > 0 && (local || glossary.length === 0)
   const checked = oldestChecked(glossary)
 
   return (
@@ -61,7 +77,7 @@ export function Glossary() {
       </button>
       <h1 className="mt-3 font-sign text-[32px] leading-none font-bold">{t('glossary.title')}</h1>
 
-      {glossary.length === 0 ? (
+      {glossary.length === 0 && localWords.length === 0 ? (
         <p className="mt-6">{t('glossary.none')}</p>
       ) : (
         <>
@@ -77,7 +93,31 @@ export function Glossary() {
             />
           </label>
 
-          {groups.length === 0 ? (
+          {localWords.length > 0 && glossary.length > 0 && (
+            <div className="mt-4 flex gap-2" role="group">
+              {([false, true] as const).map((v) => (
+                <button
+                  key={String(v)}
+                  type="button"
+                  aria-pressed={local === v}
+                  onClick={() => setLocal(v)}
+                  className={`rounded-md border-2 px-3 py-1.5 text-[15px] font-semibold ${local === v ? 'border-ink bg-ink text-paper' : 'border-ink/20'}`}
+                >
+                  {t(v ? 'glossary.local' : 'glossary.all')}
+                </button>
+              ))}
+            </div>
+          )}
+
+          {showLocal ? (
+            localHits.length === 0 ? (
+              <p className="mt-6 text-muted">{t('glossary.empty', { q: query.trim() })}</p>
+            ) : (
+              <div className="mt-4">
+                <RegionalWordList words={localHits} />
+              </div>
+            )
+          ) : groups.length === 0 ? (
             <p className="mt-6 text-muted">{t('glossary.empty', { q: query.trim() })}</p>
           ) : (
             groups.map((g) => (
@@ -105,7 +145,7 @@ export function Glossary() {
             ))
           )}
 
-          {checked && <p className="mt-6 text-sm text-muted">{t('glossary.checked', { date: fmtChecked(checked) })}</p>}
+          {checked && !showLocal && <p className="mt-6 text-sm text-muted">{t('glossary.checked', { date: fmtChecked(checked) })}</p>}
         </>
       )}
     </section>
