@@ -9,7 +9,7 @@ For a new chat or session. Read `CLAUDE.md` first (rules, commands, conventions)
 4. First message, for example: *"Read CLAUDE.md and docs/HANDOVER.md, check `git log` and open PRs, then continue with <next step>."*
 
 ## State
-- `main` is live on GitHub Pages. 132 tests (13 files), lint and build clean, `npm audit`: 0 vulnerabilities.
+- `main` is live on GitHub Pages. 142 tests (14 files), lint and build clean, `npm audit`: 0 vulnerabilities.
 - **Merged since the first handover (19 Dec):**
   - [#11](https://github.com/kriscanin1-cloud/germany-dayone/pull/11): in-app feedback (rating + text, no ID), `screen_viewed` event, metrics queries 13–16, user-testing kit (`docs/USER_TESTING.md`), docs refresh, Cloudflare-ready build (`DEPLOY_TARGET=cloudflare`).
   - [#12](https://github.com/kriscanin1-cloud/germany-dayone/pull/12): date and time fields no longer push the page wider than an iPhone screen.
@@ -27,7 +27,7 @@ The spec (owner's document) splits the work into five small PRs. Rules from it t
 |---|---|---|
 | 1 | Types, `tasks/` loader, content checks 1–11, `content:stale` | **done** (#13) |
 | 2 | Task card: step where/when/cost, verdicts, price, needs, Partner label, asOf, Watch out, If something goes wrong, After this | **done** (#15) |
-| 3 | Glossary: `glossary.ts`, `/glossary` screen, entries from Discover and Me, "Words to know" chips on the task card | **next** (spec date 23 Dec) |
+| 3 | Glossary: `glossary.ts`, `/glossary` screen, entries from Discover and Me, "Words to know" chips on the task card | **done, PR open** (waits for `glossary.de.json`) |
 | 4 | Content wave 1: owner delivers JSON files by block; load them, run checks, open cards per persona, report errors | after content arrives (24 Dec – 2 Jan) |
 | 5 | Regional words in the city guide and a "Local" filter in the glossary | by 3 Jan |
 
@@ -37,7 +37,7 @@ The spec (owner's document) splits the work into five small PRs. Rules from it t
 - Entries: a card in the Discover tab next to the city guide (keys `glossary.cta`, `glossary.ctaHint`), a link on Me. Add `'glossary'` to `SCREENS` in `src/lib/screen.ts` and a test in `screen.test.ts`.
 - "Words to know" chips on the task card under "Why it matters": German word + `short`, tap opens `/glossary#<id>` (`task.terms` already exists in the schema).
 - Test with a small fixture in code (`taskFixture.ts` style), not in `src/content`. For a manual look, a temporary file may be used and must not be committed.
-- **Open point:** `glossary.de.json` does not exist yet. The loader must tolerate its absence (then no entry card and no chips), or the build breaks. Decide and say so in the PR.
+- **Decided:** `glossary.ts` reads `glossary.de.json` through `import.meta.glob`, so the app builds without the file. With no terms there is no Discover card, no link on Me and no chips; `/glossary` says the glossary is not ready yet. Drafts are hidden like tasks (`SHOW_DRAFTS`). Test fixture: `src/lib/glossaryFixture.ts`.
 
 ### Stage 4 — notes
 - Files: `src/content/tasks/b01-arrival.json`, `b02-mandatory`, `b04-choices`, `b06-housing`, `b07-connectivity`, `b08-transport`, plus `src/content/glossary.de.json`. They come ready from the owner and go in as they are.

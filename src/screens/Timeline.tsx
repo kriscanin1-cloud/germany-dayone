@@ -12,6 +12,7 @@ import type { Portrait } from '../lib/personal'
 import { safeUrl } from '../lib/url'
 import { countdown, humanDays } from '../lib/dates'
 import { daysBetween, parseDate, planMilestones, planTasks, type PlannedTask } from '../lib/engine'
+import { glossary } from '../lib/glossary'
 import { t, type Key } from '../lib/i18n'
 import { shouldAskFeedback } from '../lib/feedback'
 import { toProfile } from '../lib/questionnaire'
@@ -249,6 +250,16 @@ export function Timeline() {
               <span>
                 <span className="block font-semibold">{t('city.cta', { city: cityGuide(profile.cityId)!.name })}</span>
                 <span className="block text-sm text-muted">{t('city.ctaHint')}</span>
+              </span>
+              <span aria-hidden className="text-xl">›</span>
+            </Link>
+          )}
+
+          {glossary.length > 0 && (
+            <Link to="/glossary" className="mt-3 flex items-center justify-between gap-3 rounded-md border-2 border-ink p-3">
+              <span>
+                <span className="block font-semibold">{t('glossary.cta')}</span>
+                <span className="block text-sm text-muted">{t('glossary.ctaHint')}</span>
               </span>
               <span aria-hidden className="text-xl">›</span>
             </Link>

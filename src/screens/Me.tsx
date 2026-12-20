@@ -5,6 +5,7 @@ import { analyticsEnabled, isStandalone, track } from '../lib/analytics'
 import { cities, scenario, states } from '../lib/content'
 import { countdown, humanDays, type Urgency } from '../lib/dates'
 import { daysBetween, parseDate } from '../lib/engine'
+import { glossary } from '../lib/glossary'
 import { t } from '../lib/i18n'
 import { LANGUAGES } from '../lib/people'
 import { INTEREST_LABELS } from '../lib/personal'
@@ -209,6 +210,7 @@ export function Me() {
         <Link to="/about" className="underline">{t('about.nav.about')}</Link>
         <Link to="/about#checking" className="underline">{t('about.nav.checking')}</Link>
         <Link to="/about#privacy" className="underline">{t('about.nav.privacy')}</Link>
+        {glossary.length > 0 && <Link to="/glossary" className="underline">{t('me.glossary')}</Link>}
       </p>
       <p className="mt-4 text-sm text-muted">{t('me.disclaimer')}</p>
       <p className="mt-1 text-xs text-muted">
