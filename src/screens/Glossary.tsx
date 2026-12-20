@@ -73,7 +73,7 @@ export function Glossary() {
       {!fromTab && (
         <button
           type="button"
-          onClick={() => (key === 'default' ? navigate('/timeline?view=discover') : navigate(-1))}
+          onClick={() => (key === 'default' ? navigate('/discover') : navigate(-1))}
           className="text-sm font-semibold underline"
         >
           {t('glossary.back')}

@@ -82,7 +82,7 @@ export function Onboarding() {
     // anonymous situation row below (which has no ID at all).
     track('onboarding_completed', { is_standalone: isStandalone() })
     if (!saved.noStats) void submitSituation(toSituation(answers, consent))
-    navigate('/timeline', { replace: true })
+    navigate('/plan', { replace: true })
   }
 
   const ok = q ? canContinue(q, answers) : true

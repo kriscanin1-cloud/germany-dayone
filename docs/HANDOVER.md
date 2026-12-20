@@ -52,7 +52,8 @@ The spec (owner's document) splits the work into five small PRs. Rules from it t
 
 ### Navigation, search and topics (20 Dec, owner's decisions)
 Plan: `/mnt/project-files/proposals/navigation-search-plan-views.md` (project files, not in the repo). Decided: five menu items Plan · Topics · Discover · Words · Me (People becomes a card in Discover); start screen Plan; 10 topics, proposed by `scripts/suggest-taxonomy.mjs` and checked by the owner; guides stay in Plan as a closed group "Good to know"; search events carry only scope and result count, never the text.
-Done: #23 (lazy supabase-js and screens, Back keeps list position, offline fonts, accessibility), #24 (search, Words tab). Next: taxonomy (check 12, draft tags), then the Topics screen and the new menu, then the "Good to know" group in Plan.
+Done: #23 (lazy supabase-js and screens, Back keeps list position, offline fonts, accessibility), #24 (search, Words tab), #25 (topics and kinds data, check 12), and the new menu: Plan · Topics · Discover · Words · Me, Topics screens, "Good to know" group in Plan, People as a card in Discover, redirects for old addresses (`/timeline`), `metrics.sql` query 14 updated.
+Next: look at the live site on a phone (owner), then the optional items in the plan file (collapse past weeks, onboarding length, `load()` in every render), and a decision on People once there are numbers.
 
 ### Decisions already taken in stages 1–2 (do not redo)
 - Checks are pure functions (`contentChecks.ts`) with tests that feed each one a seeded error.

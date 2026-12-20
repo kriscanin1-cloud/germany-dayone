@@ -40,7 +40,7 @@ Device (localStorage)
   ──► builds the plan, never leaves the phone
 
 Supabase  events      (anonymous usage, random anon_id)            001, 004
-  onboarding_step, onboarding_completed, screen_viewed {screen}, search_used {scope, hits}, task_done, …
+  onboarding_step, onboarding_completed, screen_viewed {screen}, search_used {scope, hits}, topic_opened {topic}, task_done, …
   never situation fields, names, email or free text
   ──► funnel, activation, week-2 return, use per part
 

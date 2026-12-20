@@ -1,5 +1,5 @@
 import { lazy, Suspense, useState } from 'react'
-import { createHashRouter, Navigate, RouterProvider } from 'react-router-dom'
+import { createHashRouter, Navigate, RouterProvider, useSearchParams } from 'react-router-dom'
 import { Layout } from './components/Layout'
 import { shouldOfferInstall } from './lib/install'
 import { load } from './lib/storage'
@@ -17,6 +17,8 @@ const Onboarding = lazy(() => import('./screens/Onboarding').then((m) => ({ defa
 const NewMeetup = lazy(() => import('./screens/NewMeetup').then((m) => ({ default: m.NewMeetup })))
 const People = lazy(() => import('./screens/People').then((m) => ({ default: m.People })))
 const Personalise = lazy(() => import('./screens/Personalise').then((m) => ({ default: m.Personalise })))
+const Topics = lazy(() => import('./screens/Topics').then((m) => ({ default: m.Topics })))
+const TopicPage = lazy(() => import('./screens/Topics').then((m) => ({ default: m.TopicPage })))
 const Entitled = lazy(() => import('./screens/Entitled').then((m) => ({ default: m.Entitled })))
 const Search = lazy(() => import('./screens/Search').then((m) => ({ default: m.Search })))
 const Glossary = lazy(() => import('./screens/Glossary').then((m) => ({ default: m.Glossary })))
@@ -26,12 +28,22 @@ function Start() {
   const saved = load()
   // on a phone browser, the very first screen is “put Day One on your home screen”
   const [askInstall, setAskInstall] = useState(() => !saved.install && shouldOfferInstall())
-  if (saved.profile) return <Navigate to="/timeline" replace />
+  if (saved.profile) return <Navigate to="/plan" replace />
   if (askInstall) return <Install onDone={() => setAskInstall(false)} />
   return <Welcome />
 }
 
-// HashRouter-style URLs (/#/timeline) because GitHub Pages cannot serve SPA routes.
+/** Old links and home-screen shortcuts: /timeline was the plan, /timeline?view=discover was Discover. */
+function LegacyTimeline() {
+  const [params] = useSearchParams()
+  const discover = params.get('view') === 'discover'
+  const keep = new URLSearchParams(params)
+  keep.delete('view')
+  const rest = keep.toString()
+  return <Navigate to={`${discover ? '/discover' : '/plan'}${rest ? `?${rest}` : ''}`} replace />
+}
+
+// HashRouter-style URLs (/#/plan) because GitHub Pages cannot serve SPA routes.
 const router = createHashRouter([
   { path: '/', element: <Start />, errorElement: <ErrorScreen /> },
   { path: '/install', element: <Install />, errorElement: <ErrorScreen /> },
@@ -40,7 +52,11 @@ const router = createHashRouter([
     element: <Layout />,
     errorElement: <ErrorScreen />,
     children: [
-      { path: '/timeline', element: <Timeline /> },
+      { path: '/plan', element: <Timeline view="todo" /> },
+      { path: '/discover', element: <Timeline view="discover" /> },
+      { path: '/timeline', element: <LegacyTimeline /> },
+      { path: '/topics', element: <Topics /> },
+      { path: '/topics/:id', element: <TopicPage /> },
       { path: '/task/:id', element: <TaskDetail /> },
       { path: '/entitled', element: <Entitled /> },
       { path: '/people', element: <People /> },

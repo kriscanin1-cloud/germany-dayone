@@ -27,7 +27,7 @@ export function Welcome() {
         >
           {t('welcome.cta')}
         </Link>
-        <Link to="/timeline" className="mt-3 block rounded-md border-2 border-ink py-3.5 text-center font-semibold">
+        <Link to="/plan" className="mt-3 block rounded-md border-2 border-ink py-3.5 text-center font-semibold">
           {t('welcome.example')}
         </Link>
         <p className="mt-4 text-center text-sm text-muted">

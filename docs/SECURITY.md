@@ -61,3 +61,9 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - **New event `search_used`:** only `scope` (app, plan or discover) and `hits` (`0`, `1-5` or `6+`). The text a person types is never an event property. The text is also in the address (`?q=`), which stays in the browser (the part after `#` is not sent to any server).
 - **"Tell us what you were looking for"** (when a search finds nothing) goes through the existing feedback path: the person sees the text and presses Send, no ID, tagged `Search:`.
 - Results are plain text rendered by React; links are internal routes built from content ids. Entitled opens a card from `?open=<id>` only by looking up that id in the page (`getElementById`), never as HTML.
+
+## Changes 2026-12-21 (menu, topics)
+
+- New event `topic_opened` with the topic id (a fixed id from `topics.json`, no personal data). `screen_viewed` has new route names: `plan`, `discover`, `topics`, `topic` (no topic id in the name).
+- Old addresses keep working: `/timeline` and `/timeline?view=discover` redirect to `/plan` and `/discover` (the query is kept). No new storage fields; "Good to know" is a plain `<details>`.
+- Topic pages and titles come from first-party JSON and are rendered by React (escaped). The topic id from the address is only used to look up a topic in a fixed list.

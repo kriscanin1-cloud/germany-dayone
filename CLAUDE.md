@@ -4,7 +4,7 @@ Technical handover for Claude Code. Read this first, then `docs/HANDOVER.md` (cu
 Business context (positioning, market, funding, application documents) is **not** in this public repository. The owner keeps it privately and shares it in the chat when needed.
 
 ## The product
-A freemium mobile web app (PWA): turns a newcomer's situation into a week-by-week plan for the first months in Germany. Four parts: Next steps (tasks), Entitled (benefits), Discover (local ideas + city guides), People (meetups, still a local-only fake door).
+A freemium mobile web app (PWA): turns a newcomer's situation into a week-by-week plan for the first months in Germany. Menu: Plan (actions by week, guides in a closed "Good to know" group) · Topics (the same cards by subject, benefits inside; `/entitled` is the full benefits list) · Discover (local ideas, city guides, People card; People is still a local-only fake door) · Words (glossary) · Me. A magnifier in the header opens the search.
 Live: https://kriscanin1-cloud.github.io/germany-dayone/ (GitHub Pages, base path `/germany-dayone/`). No accounts; data stays on the device. Supabase (EU) is optional and gets only anonymous data.
 
 ## Working with the owner
@@ -30,7 +30,7 @@ Live: https://kriscanin1-cloud.github.io/germany-dayone/ (GitHub Pages, base pat
 npm ci
 npm run dev            # http://localhost:5173/germany-dayone/
 npm run lint           # oxlint --deny-warnings — warnings fail CI
-npm test               # vitest, 186 tests in 20 files
+npm test               # vitest, 194 tests in 22 files
 npm run build          # tsc -b && vite build → dist/
 npm run content:stale  # cards past their reviewBy date (-- --strict exits 1)
 ```
@@ -45,6 +45,7 @@ Run **lint + test + build** before every push. CI (`ci.yml` on PRs, `deploy.yml`
 - `src/lib/taskView.ts` (+ `taskFixture.ts`, tests only): what the task card shows, as pure functions.
 - `src/lib/storage.ts`: everything in `localStorage`, validated on load by `sanitize()`.
 - `src/lib/analytics.ts`: `track()` (events with random anon id), `submitSituation()` and `sendFeedback()` (no ID at all).
+- Routes: `/plan`, `/discover` (both `Timeline.tsx`, prop `view`), `/topics`, `/topics/:id` (`Topics.tsx`), `/task/:id`, `/entitled`, `/glossary`, `/search`, `/me`, `/people`. `/timeline` redirects. `lib/nav.ts` says which menu item a screen lights; `lib/topicView.ts` splits the plan into actions, guides and topics.
 - `src/screens/`, `src/components/`: UI. All UI strings in `src/content/i18n/en.json` via `t()` (typed keys).
 
 ## Conventions and gotchas

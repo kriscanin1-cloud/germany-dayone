@@ -18,7 +18,7 @@ export function CityGuide() {
 
   return (
     <section>
-      <Link to="/timeline?view=discover" className="text-sm font-semibold underline">
+      <Link to="/discover" className="text-sm font-semibold underline">
         {t('taste.back')}
       </Link>
       {!guide ? (
