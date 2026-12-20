@@ -54,3 +54,10 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - Choice links still go through `safeUrl()` (https only); "After this" links are internal and built only from ids found in the content. Anchor ids for choices are made of `[a-z0-9-]` only.
 - A "Partner" label depends only on a content flag and never changes the order of options.
 - `scripts/content-stale.mjs` only reads JSON files in the repository: no writes, no network.
+
+## Changes 2026-12-21 (search, Words tab)
+
+- **Search runs on the device.** `src/lib/search.ts` looks through text already in the app. No server, no library, nothing is sent.
+- **New event `search_used`:** only `scope` (app, plan or discover) and `hits` (`0`, `1-5` or `6+`). The text a person types is never an event property. The text is also in the address (`?q=`), which stays in the browser (the part after `#` is not sent to any server).
+- **"Tell us what you were looking for"** (when a search finds nothing) goes through the existing feedback path: the person sees the text and presses Send, no ID, tagged `Search:`.
+- Results are plain text rendered by React; links are internal routes built from content ids. Entitled opens a card from `?open=<id>` only by looking up that id in the page (`getElementById`), never as HTML.

@@ -1,6 +1,7 @@
 import { Suspense, useEffect, useRef } from 'react'
 import { Link, NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router-dom'
 import { HAS_DRAFTS, SHOW_DRAFTS } from '../lib/content'
+import { glossary } from '../lib/glossary'
 import { t } from '../lib/i18n'
 import { PhoneBar } from './PhoneBar'
 import { InstallBar } from './InstallBar'
@@ -9,9 +10,11 @@ import { track } from '../lib/analytics'
 import { pageTitle } from '../lib/pageTitle'
 import { screenOf } from '../lib/screen'
 
+// Words has its own tab once there are words to show
 const tabs = [
   { to: '/timeline', label: t('nav.timeline') },
   { to: '/entitled', label: t('nav.entitled') },
+  ...(glossary.length > 0 ? [{ to: '/glossary', label: t('nav.words'), fromTab: true }] : []),
   { to: '/people', label: t('nav.people') },
   { to: '/me', label: t('nav.me') },
 ]
@@ -32,6 +35,8 @@ export function Layout() {
       first.current = false
       return
     }
+    // the search box takes focus by itself
+    if (pathname === '/search') return
     const root = main.current
     if (!root) return
     const focusHeading = () => {
@@ -81,17 +86,29 @@ export function Layout() {
           </Link>
         </div>
       )}
-      <main ref={main} tabIndex={-1} className="flex-1 px-5 pt-6 pb-28 outline-none">
+      {pathname !== '/search' && (
+        <div className="flex items-center justify-between px-5 pt-2">
+          <span className="font-sign text-lg font-bold">Day One</span>
+          <Link to="/search" aria-label={t('search.open')} className="-mr-2 grid h-11 w-11 place-items-center rounded-md">
+            <svg aria-hidden width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round">
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="M15.5 15.5 21 21" />
+            </svg>
+          </Link>
+        </div>
+      )}
+      <main ref={main} tabIndex={-1} className="flex-1 px-5 pt-3 pb-28 outline-none">
         <Suspense fallback={null}>
           <Outlet />
         </Suspense>
       </main>
       <nav aria-label={t('nav.label')} className="safe-bottom fixed inset-x-0 bottom-0 mx-auto max-w-md border-t-2 border-ink bg-paper">
-        <ul className="grid grid-cols-4 gap-1 p-1.5">
+        <ul className={`grid gap-1 p-1.5 ${tabs.length > 4 ? 'grid-cols-5' : 'grid-cols-4'}`}>
           {tabs.map((tab) => (
             <li key={tab.to}>
               <NavLink
                 to={tab.to}
+                state={'fromTab' in tab ? { tab: true } : undefined}
                 className={`block rounded-md py-3 text-center text-[15px] font-semibold ${
                   active(tab.to) ? 'bg-sign text-ink' : 'text-muted'
                 }`}

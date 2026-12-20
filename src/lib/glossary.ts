@@ -1,5 +1,6 @@
 // Glossary: German words the person will meet. Pure helpers for search, grouping and the task card chips.
 import { SHOW_DRAFTS } from './content'
+import { fold, spelledOut } from './text'
 import type { Task, Term } from './types'
 
 /**
@@ -16,15 +17,7 @@ export function visibleTerms(terms: Term[], showDrafts: boolean): Term[] {
   return terms.filter((x) => showDrafts || x.status === 'verified')
 }
 
-/** Lower case, ß → ss, accents dropped: 'Kündigung' → 'kundigung'. */
-export function fold(s: string): string {
-  return s.toLowerCase().replaceAll('ß', 'ss').normalize('NFD').replace(/\p{M}/gu, '')
-}
-
-/** The way German is typed without umlauts: 'Kündigung' → 'kuendigung'. */
-export function spelledOut(s: string): string {
-  return fold(s.toLowerCase().replaceAll('ä', 'ae').replaceAll('ö', 'oe').replaceAll('ü', 'ue'))
-}
+export { fold, spelledOut }
 
 /** Case- and umlaut-insensitive search in term, short and explain. An empty query returns all terms. */
 export function searchTerms(terms: Term[], query: string): Term[] {

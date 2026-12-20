@@ -1,6 +1,6 @@
 // Regional words: greetings, food and everyday words that belong to a city or a state.
 import { SHOW_DRAFTS } from './content'
-import { fold, spelledOut } from './glossary'
+import { fold, spelledOut } from './text'
 import type { RegionalWord, RegionalWordKind, StateCode } from './types'
 
 /**

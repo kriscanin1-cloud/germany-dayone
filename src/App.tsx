@@ -18,6 +18,7 @@ const NewMeetup = lazy(() => import('./screens/NewMeetup').then((m) => ({ defaul
 const People = lazy(() => import('./screens/People').then((m) => ({ default: m.People })))
 const Personalise = lazy(() => import('./screens/Personalise').then((m) => ({ default: m.Personalise })))
 const Entitled = lazy(() => import('./screens/Entitled').then((m) => ({ default: m.Entitled })))
+const Search = lazy(() => import('./screens/Search').then((m) => ({ default: m.Search })))
 const Glossary = lazy(() => import('./screens/Glossary').then((m) => ({ default: m.Glossary })))
 
 /** Decided on every visit, not once at start-up: after onboarding "/" goes to the plan. */
@@ -49,6 +50,7 @@ const router = createHashRouter([
       { path: '/discover/personalise', element: <Personalise /> },
       { path: '/discover/city', element: <CityGuide /> },
       { path: '/glossary', element: <Glossary /> },
+      { path: '/search', element: <Search /> },
     ],
   },
   { path: '*', element: <Navigate to="/" replace /> },

@@ -26,7 +26,9 @@ const hashTerm = (hash: string) => {
 
 /** Glossary: German words, searchable, A–Z. /glossary#anmeldung opens that word. */
 export function Glossary() {
-  const { hash, key } = useLocation()
+  const { hash, key, state } = useLocation()
+  // opened from the menu: nothing to go back to; opened from a card or a link: Back
+  const fromTab = Boolean((state as { tab?: boolean } | null)?.tab)
   const navigate = useNavigate()
   const target = hashTerm(hash)
   const [query, setQuery] = useState('')
@@ -68,14 +70,16 @@ export function Glossary() {
 
   return (
     <section>
-      <button
-        type="button"
-        onClick={() => (key === 'default' ? navigate('/timeline?view=discover') : navigate(-1))}
-        className="text-sm font-semibold underline"
-      >
-        {t('glossary.back')}
-      </button>
-      <h1 className="mt-3 font-sign text-[32px] leading-none font-bold">{t('glossary.title')}</h1>
+      {!fromTab && (
+        <button
+          type="button"
+          onClick={() => (key === 'default' ? navigate('/timeline?view=discover') : navigate(-1))}
+          className="text-sm font-semibold underline"
+        >
+          {t('glossary.back')}
+        </button>
+      )}
+      <h1 className={`${fromTab ? '' : 'mt-3 '}font-sign text-[32px] leading-none font-bold`}>{t('glossary.title')}</h1>
 
       {glossary.length === 0 && localWords.length === 0 ? (
         <p className="mt-6">{t('glossary.none')}</p>
