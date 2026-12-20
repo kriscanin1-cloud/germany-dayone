@@ -112,15 +112,14 @@ export function Timeline() {
             )
           })}
 
-      <div role="tablist" aria-label={t('timeline.title')} className="mt-5 grid grid-cols-2 rounded-md border-2 border-ink p-1">
+      <div role="group" aria-label={t('timeline.title')} className="mt-5 grid grid-cols-2 rounded-md border-2 border-ink p-1">
         {(['todo', 'discover'] as const).map((v) => (
           <button
             key={v}
             type="button"
-            role="tab"
-            aria-selected={view === v}
+            aria-pressed={view === v}
             onClick={() => {
-              setParams(v === 'todo' ? {} : { view: v }, { replace: true })
+              setParams(v === 'todo' ? {} : { view: v }, { replace: true, preventScrollReset: true })
               track('next_steps_view', { view: v })
             }}
             className={`rounded py-2.5 text-[17px] font-semibold ${view === v ? 'bg-ink text-paper' : ''}`}
@@ -288,15 +287,14 @@ export function Timeline() {
             </div>
           )}
 
-          <div role="tablist" aria-label={t('discover.categories')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">
+          <div role="group" aria-label={t('discover.categories')} className="-mx-5 mt-5 flex gap-2 overflow-x-auto px-5 pb-1">
             {CATEGORIES.map((c) => (
               <button
                 key={c}
                 type="button"
-                role="tab"
-                aria-selected={cat === c}
+                aria-pressed={cat === c}
                 onClick={() => {
-                  setParams({ view: 'discover', ...(c === 'food' ? {} : { cat: c }) }, { replace: true })
+                  setParams({ view: 'discover', ...(c === 'food' ? {} : { cat: c }) }, { replace: true, preventScrollReset: true })
                   track('discover_category', { category: c })
                 }}
                 className={`shrink-0 rounded-md border-2 px-3 py-1.5 text-[15px] font-semibold ${
@@ -388,7 +386,7 @@ function TaskRow({
         aria-checked={done}
         aria-label={t('task.markDone', { title: task.title.en })}
         onClick={onToggle}
-        className={`mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-ink text-sm font-bold ${
+        className={`relative mt-0.5 grid h-7 w-7 shrink-0 place-items-center rounded-full border-2 border-ink text-sm font-bold after:absolute after:-inset-2.5 after:content-[''] ${
           done ? 'bg-ink text-sign' : ''
         }`}
       >

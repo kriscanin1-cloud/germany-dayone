@@ -1,22 +1,24 @@
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { createHashRouter, Navigate, RouterProvider } from 'react-router-dom'
 import { Layout } from './components/Layout'
 import { shouldOfferInstall } from './lib/install'
 import { load } from './lib/storage'
-import { Install } from './screens/Install'
-import { Me } from './screens/Me'
-import { CityGuide } from './screens/CityGuide'
-import { About } from './screens/About'
-import { Onboarding } from './screens/Onboarding'
-import { NewMeetup } from './screens/NewMeetup'
-import { People } from './screens/People'
-import { Personalise } from './screens/Personalise'
-import { Entitled } from './screens/Entitled'
 import { ErrorScreen } from './screens/ErrorScreen'
-import { Glossary } from './screens/Glossary'
 import { TaskDetail } from './screens/TaskDetail'
 import { Timeline } from './screens/Timeline'
 import { Welcome } from './screens/Welcome'
+
+// Screens people do not open on every visit load on demand; the plan, a task card and the shell stay in the first download.
+const Install = lazy(() => import('./screens/Install').then((m) => ({ default: m.Install })))
+const Me = lazy(() => import('./screens/Me').then((m) => ({ default: m.Me })))
+const CityGuide = lazy(() => import('./screens/CityGuide').then((m) => ({ default: m.CityGuide })))
+const About = lazy(() => import('./screens/About').then((m) => ({ default: m.About })))
+const Onboarding = lazy(() => import('./screens/Onboarding').then((m) => ({ default: m.Onboarding })))
+const NewMeetup = lazy(() => import('./screens/NewMeetup').then((m) => ({ default: m.NewMeetup })))
+const People = lazy(() => import('./screens/People').then((m) => ({ default: m.People })))
+const Personalise = lazy(() => import('./screens/Personalise').then((m) => ({ default: m.Personalise })))
+const Entitled = lazy(() => import('./screens/Entitled').then((m) => ({ default: m.Entitled })))
+const Glossary = lazy(() => import('./screens/Glossary').then((m) => ({ default: m.Glossary })))
 
 /** Decided on every visit, not once at start-up: after onboarding "/" goes to the plan. */
 function Start() {
@@ -53,5 +55,9 @@ const router = createHashRouter([
 ])
 
 export default function App() {
-  return <RouterProvider router={router} />
+  return (
+    <Suspense fallback={null}>
+      <RouterProvider router={router} />
+    </Suspense>
+  )
 }

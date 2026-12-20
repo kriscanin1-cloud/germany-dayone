@@ -87,7 +87,8 @@ export default defineConfig({
       },
       workbox: {
         // HashRouter: every route is index.html, so the app shell works offline.
-        globPatterns: ['**/*.{js,css,html,png,svg,json}'],
+        // Fonts: only the latin and latin-ext woff2 files (German and most European names); other scripts load when online.
+        globPatterns: ['**/*.{js,css,html,png,svg,json}', 'assets/*-latin-*.woff2'],
         navigateFallback: `${BASE}index.html`,
       },
     }),
