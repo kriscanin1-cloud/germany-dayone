@@ -1185,6 +1185,817 @@
         "https://www.berliner-mieterverein.de/recht/infoblaetter/info-45-rauchwarnmelderpflicht-fuer-berlin-20-fragen-und-antworten/"
       ],
       "status": "verified"
+    },
+    {
+      "id": "broker-fee",
+      "category": "money",
+      "title": {
+        "en": "Know when you must pay a broker"
+      },
+      "summary": {
+        "en": "Since June 2015 a broker can charge you only if you ordered them yourself, in writing, fax or email. The fee is at most two months’ net cold rent plus VAT, and only if a lease is signed."
+      },
+      "why": {
+        "en": "Many listings come through brokers. Knowing the rule stops you paying fees that are not allowed."
+      },
+      "steps": [
+        {
+          "en": "Before you ask a broker to search for you, know that your written order is what makes you liable. If the landlord hired the broker, you pay nothing.",
+          "when": {
+            "en": "Before you sign any order"
+          }
+        },
+        {
+          "en": "If you must pay, check that the fee is no more than two months’ net cold rent plus VAT. Service costs billed separately do not count."
+        },
+        {
+          "en": "Pay only after the lease is signed because of the broker’s work."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "This is general information, not legal advice. A tenants’ association can check your case."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "You do not pay if the landlord hired the broker, if the broker is linked to the landlord, if the flat is social or subsidised housing, or if the lease only continues or is renewed."
+        },
+        {
+          "en": "Advance payments, writing fees and expense charges are not allowed, apart from expenses above one month’s rent."
+        },
+        {
+          "en": "Any agreement that makes you pay the landlord’s broker fee is void."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If you paid something you did not owe, you can ask for it back in writing. Demanding too much is an offence that can be fined up to €25,000."
+        }
+      ],
+      "next": [
+        "rent-terms",
+        "tenants-association"
+      ],
+      "terms": [
+        "maklerprovision",
+        "kaltmiete"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berlin.de/sen/wohnen/wissen-fuer-mieter/berliner-mietratgeber/maklerprovision/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "cosmetic-repairs",
+      "category": "money",
+      "title": {
+        "en": "Know what you must repaint when you move out"
+      },
+      "summary": {
+        "en": "If you got an unrenovated flat without compensation, you never have to renovate, neither during the lease nor at move-out. Many renovation clauses in leases are invalid."
+      },
+      "why": {
+        "en": "Renovation at move-out can cost hundreds of euros. Many clauses that demand it are not valid."
+      },
+      "steps": [
+        {
+          "en": "Read the renovation clause in your lease.",
+          "when": {
+            "en": "Before you sign, or soon after"
+          }
+        },
+        {
+          "en": "At move-in, write down the flat’s condition in a joint handover protocol and take photos. Keep any renovation receipts.",
+          "when": {
+            "en": "On the day you get the keys"
+          }
+        },
+        {
+          "en": "Before you paint, ask your landlord or a tenants’ association what the clause means for you."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "If you got the flat unrenovated and you were compensated for that, rent-free living should cover the cost of the repairs."
+        },
+        {
+          "en": "You may do the work yourself. The landlord can only ask for a standard of medium quality."
+        },
+        {
+          "en": "After a 2020 Federal Court ruling, a tenant of a flat that was unrenovated at move-in can ask for renovation but pays a fair share, usually half."
+        },
+        {
+          "en": "The tenants’ association page is dated September 2020. Rules can change, so check with an advice centre."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Quota clauses are always invalid."
+        },
+        {
+          "en": "Fixed intervals without “in general” or “as a rule” wording are invalid."
+        },
+        {
+          "en": "A clause that demands renovation at move-out whatever the time you lived there is invalid. So are clauses that fix the colour, demand removing wallpaper, or demand “white” paint."
+        },
+        {
+          "en": "Returning the flat with bold colours or coloured walls can make you pay damages. The landlord must set a reasonable deadline and give details of the work needed."
+        }
+      ],
+      "next": [
+        "move-in-handover",
+        "deposit-return"
+      ],
+      "terms": [
+        "schoenheitsreparaturen",
+        "uebergabeprotokoll"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 60,
+        "from": "moveIn",
+        "fallbackOffsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-11-schoenheitsreparaturen-und-renovierung-der-wohnung.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "deposit-return",
+      "category": "money",
+      "title": {
+        "en": "Get your rent deposit back"
+      },
+      "summary": {
+        "en": "Courts usually give a landlord up to six months after you move out to settle the deposit. The landlord can keep only the part needed for a claim that can be named."
+      },
+      "why": {
+        "en": "Many tenants wait for their deposit without knowing their rights."
+      },
+      "steps": [
+        {
+          "en": "Move out and hand over the flat. Keep the handover protocol and photos."
+        },
+        {
+          "en": "Ask the landlord in writing for the settlement and the payout.",
+          "when": {
+            "en": "After the handover"
+          }
+        },
+        {
+          "en": "The landlord must name the amount of any claim they keep money for. For an expected utility back-payment, a reasonable part may be held until the landlord’s statement is due."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The deposit must earn interest, at least at the usual rate for three-month savings. The interest adds to the deposit."
+        },
+        {
+          "en": "The landlord must have kept the cash deposit at a bank, apart from their own money."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "As a rule you may not hold back your last rent and point to the deposit."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If the landlord does not pay after a reasonable time, ask a tenants’ association or an advice centre for help."
+        }
+      ],
+      "next": [
+        "tenants-association"
+      ],
+      "terms": [
+        "kaution"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 330,
+        "from": "moveIn",
+        "fallbackOffsetDays": 330,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-7-mietkaution-und-die-rechte-des-mieters.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pets-in-flat",
+      "category": "everyday",
+      "title": {
+        "en": "Ask before you get a dog or cat in a rented flat"
+      },
+      "summary": {
+        "en": "Small animals such as hamsters, turtles, fish and birds are always allowed. For dogs and cats, a clause that bans them in general is invalid, and the question is weighed case by case."
+      },
+      "why": {
+        "en": "A pet can bring a dispute with the landlord. Knowing the rule saves a conflict."
+      },
+      "steps": [
+        {
+          "en": "Read your lease. If it says nothing, there is no law that decides, so the weighing of interests applies."
+        },
+        {
+          "en": "Ask the landlord before you bring in a dog or cat. The weighing looks at the animal’s type, size, behaviour and number, the flat’s size and your situation."
+        },
+        {
+          "en": "A house cat is generally part of normal use unless the landlord has concrete, specific objections."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A clause requiring consent for every animal is invalid. Consent can be withdrawn only for good reason, such as serious disturbance to neighbours. Occasional barking is not enough."
+        },
+        {
+          "en": "The tenants’ association page is from November 2016. Ask an advice centre if your case is unclear."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A blanket ban on all pets is invalid. A clause “no dogs and cats” is invalid too (Federal Court, 20 March 2013)."
+        },
+        {
+          "en": "A ban that was individually negotiated is binding, and you may have to give up the animal."
+        },
+        {
+          "en": "Landlords can generally ban listed fighting dogs."
+        },
+        {
+          "en": "More than one dog in a 2.5-room flat usually goes beyond normal use."
+        }
+      ],
+      "next": [
+        "tenants-association"
+      ],
+      "terms": [
+        "mietvertrag"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 7,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-64-tierhaltung-in-der-mietwohnung.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "index-rent",
+      "category": "money",
+      "title": {
+        "en": "Understand an index-linked rent"
+      },
+      "summary": {
+        "en": "With an index rent (Indexmiete) your rent follows the consumer price index. It can rise at most once a year, in writing, and other rent increases are mostly excluded."
+      },
+      "why": {
+        "en": "When prices rise, an index rent rises with them. You should know the rules before you sign."
+      },
+      "steps": [
+        {
+          "en": "Look in your lease for the words “Indexmiete” or “Preisindex”."
+        },
+        {
+          "en": "An increase must be claimed in writing (Textform) and must state the change in the index and the new rent or the increase in euros."
+        },
+        {
+          "en": "The new rent is due from the start of the second month after you receive the notice."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The tenants’ association page is dated May 2022. Check the current rules with an advice centre."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The rent must stay unchanged for at least a year between increases."
+        },
+        {
+          "en": "Increases based on the local rent table (Mietspiegel) and modernisation increases for work the landlord chose are excluded. Only operating costs and a few measures the landlord is not responsible for can still be added."
+        },
+        {
+          "en": "The rent brake applies to the starting rent of an index lease, not to later index increases."
+        }
+      ],
+      "next": [
+        "rent-increase-rules",
+        "tenants-association"
+      ],
+      "terms": [
+        "indexmiete",
+        "mietpreisbremse"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 180,
+        "from": "moveIn",
+        "fallbackOffsetDays": 180,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/fl055.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "heating-cost-split",
+      "category": "money",
+      "title": {
+        "en": "Know how your heating bill is split"
+      },
+      "summary": {
+        "en": "With central heating, 50 to 70 percent of the cost is billed by what you used, and the rest by floor area. Remote-readable meters must give you a monthly consumption note."
+      },
+      "why": {
+        "en": "Your own use sets most of your bill, and the monthly note lets you see it in time."
+      },
+      "steps": [
+        {
+          "en": "Look at the heat meters or cost allocators in your flat and ask the landlord how they are read.",
+          "where": {
+            "en": "Radiators or the heat meter"
+          }
+        },
+        {
+          "en": "Check your bill: at least 50 and at most 70 percent must follow your recorded use. The rest follows living area or built volume."
+        },
+        {
+          "en": "If your meter can be read remotely, look for the monthly consumption information."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The monthly note shows last month’s use in kWh, a comparison with the month before and with the same month last year if known, and a comparison with an average user."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The monthly duty applies from 1 January 2022 where remote-readable meters are installed."
+        }
+      ],
+      "next": [
+        "utility-statement"
+      ],
+      "terms": [
+        "heizkostenverordnung",
+        "nebenkosten"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 120,
+        "from": "moveIn",
+        "fallbackOffsetDays": 120,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/heizkostenv/__7.html",
+        "https://www.gesetze-im-internet.de/heizkostenv/__6a.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "balcony-solar",
+      "category": "money",
+      "title": {
+        "en": "Put a plug-in solar set on your balcony"
+      },
+      "summary": {
+        "en": "Since October 2024 tenants have a right to ask for a plug-in solar set. The landlord may refuse only if it is unreasonable for them, not for looks alone."
+      },
+      "why": {
+        "en": "A small set can lower your power bill, and the rules are now simple."
+      },
+      "steps": [
+        {
+          "en": "Ask your landlord, or the owners’ meeting in a shared building, for permission before you install.",
+          "when": {
+            "en": "Before you buy"
+          }
+        },
+        {
+          "en": "Check the limits: at most 800 W at the inverter and at most 2,000 Wp of modules."
+        },
+        {
+          "en": "Register the set in the Marktstammdatenregister. You give module and inverter power, location, start date and meter number. You no longer register with the grid operator.",
+          "where": {
+            "en": "Marktstammdatenregister (online)"
+          }
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "This is general information, not legal advice."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A set with a battery still needs a notice to the grid operator, although some operators do not ask for it."
+        },
+        {
+          "en": "The normal household plug (Schuko) can be used since 1 December 2025 with technical changes or a suitable fuse in the inverter, for sets without a battery and up to 960 W of modules. Above that you need a special feed-in socket installed by an electrician."
+        }
+      ],
+      "next": [
+        "energy-supply-switch"
+      ],
+      "terms": [
+        "marktstammdatenregister"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 60,
+        "from": "moveIn",
+        "fallbackOffsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/energie/erneuerbare-energien/steckersolar-solarstrom-vom-balkon-direkt-in-die-steckdose-8189"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "wbs-berlin",
+      "category": "money",
+      "title": {
+        "en": "Apply for a housing permit (WBS) in Berlin"
+      },
+      "summary": {
+        "en": "A Wohnberechtigungsschein (WBS) lets you rent a subsidised social flat in Berlin. It is free, valid for about a year, and depends on your income."
+      },
+      "why": {
+        "en": "Subsidised flats are cheaper. Without a WBS you cannot rent one."
+      },
+      "steps": [
+        {
+          "en": "Check the conditions: you are at least 18, and you hold German or EU citizenship, or a residence permit valid for at least a year. You also need to stay in Berlin for at least 11 months and be able to make Berlin your main home.",
+          "where": {
+            "en": "service.berlin.de"
+          }
+        },
+        {
+          "en": "Fill in the application and an income declaration for each person. Get the income certificate completed by your employer."
+        },
+        {
+          "en": "Apply online or at the housing office (Wohnungsamt). Upload PDF or JPG files, 30 MB in total and 5 MB per file.",
+          "where": {
+            "en": "Wohnungsamt or online"
+          },
+          "cost": {
+            "en": "Free"
+          }
+        },
+        {
+          "en": "Give the WBS to the landlord when you move in."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Application form"
+        },
+        {
+          "en": "Income declaration for each person"
+        },
+        {
+          "en": "Income certificate from the employer"
+        },
+        {
+          "en": "Copies of ID for everyone named"
+        },
+        {
+          "en": "Residence permit for non-EU applicants"
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A WBS does not give you a flat. It only lets you apply for subsidised ones."
+        },
+        {
+          "en": "The page does not state the processing time or the income limits. Look at the Berlin income limits page."
+        }
+      ],
+      "next": [
+        "rental-scams"
+      ],
+      "terms": [
+        "wohnberechtigungsschein"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 60,
+        "from": "moveIn",
+        "fallbackOffsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "cities": [
+          "berlin"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/120671/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "second-home-tax-berlin",
+      "category": "money",
+      "title": {
+        "en": "Know when Berlin charges a second-home tax"
+      },
+      "summary": {
+        "en": "Berlin charges a second-home tax on a flat that is your secondary residence. It is 20 percent of the net cold rent from 2025. Students who keep their main registration elsewhere also pay it."
+      },
+      "why": {
+        "en": "The tax can add up to a large sum a year. The deadline to declare it is fixed."
+      },
+      "steps": [
+        {
+          "en": "Check where you are registered: only a secondary residence (Nebenwohnung) in Berlin is taxed."
+        },
+        {
+          "en": "If you must pay, declare by 31 May of each year and pay by 15 July.",
+          "when": {
+            "en": "31 May and 15 July each year"
+          }
+        },
+        {
+          "en": "Check the seven exemptions in the law. One covers a married person who keeps a Berlin flat for work while the shared main home is outside Berlin."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The Berlin tenants’ association information sheet is dated August 2025."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Students from other states who stay registered at their parents’ home must pay in Berlin."
+        },
+        {
+          "en": "Your income does not matter."
+        },
+        {
+          "en": "There are no exemptions beyond the seven listed in the law."
+        },
+        {
+          "en": "The rate has changed over time: 5 percent before 2019, 15 percent from 2019, 20 percent from 2025. Check the current rate before you plan."
+        }
+      ],
+      "next": [
+        "anmeldung"
+      ],
+      "terms": [
+        "zweitwohnungsteuer"
+      ],
+      "block": "B06",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 90,
+        "from": "moveIn",
+        "fallbackOffsetDays": 90,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "cities": [
+          "berlin"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.berliner-mieterverein.de/recht/infoblaetter/info-167-23-fragen-und-antworten-zur-berliner-zweitwohnungsteuer.htm"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "tenants-association",
+      "category": "people",
+      "title": {
+        "en": "Join a tenants’ association for advice"
+      },
+      "summary": {
+        "en": "Local tenants’ associations give legal advice on rent to members. Fees are set locally and average €50 to €90 a year. Many include a tenancy legal insurance."
+      },
+      "why": {
+        "en": "A problem with rent, a deposit or a lease is cheaper to solve with advice than with a lawyer."
+      },
+      "steps": [
+        {
+          "en": "Find an association near you through the German Tenants’ Association (Deutscher Mieterbund).",
+          "where": {
+            "en": "mieterbund.de, “Mieterverein vor Ort finden”"
+          }
+        },
+        {
+          "en": "Ask about the yearly fee, whether it includes legal insurance, and when advice starts.",
+          "cost": {
+            "en": "About €50 to €90 a year on average"
+          }
+        },
+        {
+          "en": "Join, then use the advice for your problem."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Advice is free for members of an association that belongs to the Tenants’ Association."
+        },
+        {
+          "en": "Example Berlin: €132 a year per household, €78 for low-income members and students, and a €7.50 joining fee."
+        },
+        {
+          "en": "In Berlin, advice can be used straight after joining. The legal insurance covers only cases that arise after a three-month waiting period."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "Legal insurance in an association may not cover a problem that already exists. Ask before you join."
+        }
+      ],
+      "next": [
+        "rent-defects"
+      ],
+      "terms": [
+        "mieterverein"
+      ],
+      "block": "B06",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "moveIn",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.mieterbund.de/beratung/persoenliche-beratung-vor-ort",
+        "https://www.berliner-mieterverein.de/faq/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "moving-company",
+      "category": "money",
+      "title": {
+        "en": "Hire a moving company without being cheated"
+      },
+      "summary": {
+        "en": "Get several written offers from movers before the move. A fixed price is usually safer than an hourly rate. A mover is liable only up to €620 per cubic metre unless you agree more."
+      },
+      "why": {
+        "en": "Moving scams and surprise bills are common, and damage claims have short deadlines."
+      },
+      "steps": [
+        {
+          "en": "Ask several movers for an offer, in good time before the move.",
+          "when": {
+            "en": "Weeks before the move"
+          }
+        },
+        {
+          "en": "Let them visit to see the flat and the goods. Agree on every part of the service in writing."
+        },
+        {
+          "en": "Prefer a fixed price. Hourly quotes that go 15 to 20 percent over the estimate are still acceptable, but hourly billing risks overruns."
+        },
+        {
+          "en": "Ask about extra insurance. The mover’s cover usually pays only the present value of goods, not the cost to replace them."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The liability limit is €620 per cubic metre under § 451e of the commercial code. As a consumer you cannot agree a lower limit, but you can agree a higher one."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The final bill may be presented before your things are unloaded."
+        },
+        {
+          "en": "Costs can rise far above the estimate."
+        },
+        {
+          "en": "You carry the burden of proving that damage came from the transport."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "Visible damage must be reported by the day after the move. Hidden damage can be claimed within 14 days."
+        }
+      ],
+      "next": [
+        "arrival-book-registration"
+      ],
+      "block": "B06",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "moveIn",
+        "fallbackOffsetDays": 7,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/umzugsunternehmen-so-fallen-sie-nicht-auf-umzugsabzocker-rein-10470"
+      ],
+      "status": "verified"
     }
   ]
 }

@@ -602,6 +602,893 @@
         "https://www.gesetze-im-internet.de/pflvg/__1.html"
       ],
       "status": "verified"
+    },
+    {
+      "id": "deutschlandticket-job",
+      "category": "money",
+      "title": {
+        "en": "Ask your employer for a Deutschlandticket as a job ticket"
+      },
+      "summary": {
+        "en": "Some employers pay part of a Deutschlandticket. If your employer pays at least 25 percent, the transport companies add a 5 percent discount on top."
+      },
+      "why": {
+        "en": "The ticket costs €66.80 a month from January 2027. A job ticket can bring that down."
+      },
+      "steps": [
+        {
+          "en": "Ask HR or your manager whether your company offers a Jobticket or a Deutschlandticket subsidy."
+        },
+        {
+          "en": "If it does, ask how to order. A job ticket is usually issued as a mobile ticket on your phone."
+        },
+        {
+          "en": "Compare the price with the normal Deutschlandticket before you switch."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "The 5 percent discount applies when the employer pays at least 25 percent of the price."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "The price and the subsidy rules can change each year. Check them again each January."
+        }
+      ],
+      "next": [
+        "sparpreis-vs-flexpreis"
+      ],
+      "terms": [
+        "deutschlandticket",
+        "jobticket"
+      ],
+      "block": "B08",
+      "volatility": "high",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "arrival",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [
+        "deutschlandticket-basics"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "work"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/bahnbusiness/faq/dt-jobticket-konditionen",
+        "https://hessen.de/presse/ab-2027-kostet-das-deutschlandticket-6680-euro"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "fernbus-rights",
+      "category": "everyday",
+      "title": {
+        "en": "Know your rights on long-distance buses"
+      },
+      "summary": {
+        "en": "On a bus trip of at least 250 km or three hours, a departure delay of more than two hours lets you choose between a refund and a replacement route."
+      },
+      "why": {
+        "en": "Long-distance buses are cheap, but delays happen. The rules are different from trains."
+      },
+      "steps": [
+        {
+          "en": "If your bus is more than two hours late leaving, you can choose between a full refund (with a free return to the start) or rerouting to your destination."
+        },
+        {
+          "en": "From 90 minutes of delay on a long trip, the operator must give you snacks."
+        },
+        {
+          "en": "If an overnight stay is needed, the operator pays for a hotel for up to two nights, up to €80 a night."
+        },
+        {
+          "en": "Send your complaint to the operator in writing within three months."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "If the operator does not answer within two months, the complaint counts as accepted."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "If the bus is only late on arrival and left on time, you have no claim under these rules."
+        }
+      ],
+      "next": [
+        "train-delay-compensation"
+      ],
+      "terms": [
+        "fahrgastrechte"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "arrival",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.evz.de/themen/verkehr/bus/fahrgastrechte-bus/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bike-on-train",
+      "category": "everyday",
+      "title": {
+        "en": "Take your bike on a long-distance train"
+      },
+      "summary": {
+        "en": "On ICE, IC and EC trains a bike needs a bike ticket and a reservation. A folded bike travels free as hand luggage."
+      },
+      "why": {
+        "en": "Long-distance trains need a separate bike ticket and a reservation, so plan it when you book."
+      },
+      "steps": [
+        {
+          "en": "Book a bike ticket (Fahrradkarte) and a bike space together with your own ticket.",
+          "where": {
+            "en": "bahn.de or the DB Navigator app"
+          },
+          "cost": {
+            "en": "Domestic: €7.99 to €14.99"
+          }
+        },
+        {
+          "en": "A folded bike counts as hand luggage and travels free."
+        },
+        {
+          "en": "On regional trains (RE, RB, S-Bahn) a long-distance ticket already includes the ride, but not on U-Bahn, trams or buses."
+        },
+        {
+          "en": "For local transport check your city’s own rules, as they differ."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "A bike ticket without a reservation is not enough on ICE, IC and EC trains."
+        }
+      ],
+      "next": [
+        "bike-rules"
+      ],
+      "terms": [
+        "fahrradkarte"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "arrival",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bahn.de/faq/pk/service/individuelle-reise/fahrrad/fahrrad-fv"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "pedelec-rules",
+      "category": "everyday",
+      "title": {
+        "en": "Know what counts as an e-bike"
+      },
+      "summary": {
+        "en": "A normal e-bike (Pedelec) helps up to 25 km/h with at most 250 W. It counts as a bike. Faster ones, S-Pedelecs, count as motor vehicles."
+      },
+      "why": {
+        "en": "A Pedelec needs no licence and no plate. An S-Pedelec needs both a licence and insurance."
+      },
+      "steps": [
+        {
+          "en": "Check the maker’s data: assistance to 25 km/h and 250 W means a normal Pedelec."
+        },
+        {
+          "en": "Ride it like a bike: use bike paths where marked. A helmet is recommended."
+        },
+        {
+          "en": "An S-Pedelec helps up to 45 km/h. You need a licence of at least class AM, an insurance plate and a helmet. You may ride only on the road, with exceptions in some states."
+        }
+      ],
+      "documents": [],
+      "next": [
+        "bike-theft"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "arrival",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/vorschriften-verhalten/pedelec-ebike"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "bike-theft",
+      "category": "everyday",
+      "title": {
+        "en": "Lock your bike and know what to do if it is stolen"
+      },
+      "summary": {
+        "en": "Lock the frame and a wheel to something fixed with a strong U-lock. If it is stolen, report it to the police within 48 hours."
+      },
+      "why": {
+        "en": "A weak lock or a missing receipt can make a claim much harder."
+      },
+      "steps": [
+        {
+          "en": "Lock the frame to a fixed object, not only the wheel. A frame lock alone is weak."
+        },
+        {
+          "en": "Keep the receipt and take photos of the bike. Note the frame number."
+        },
+        {
+          "en": "If it is stolen, report it to the police in person or online within 48 hours."
+        },
+        {
+          "en": "Keep the broken lock. Your insurer may ask for it."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A Fahrradpass is not proof of ownership."
+        },
+        {
+          "en": "Coding your bike makes it harder to resell."
+        }
+      ],
+      "pitfalls": [
+        {
+          "en": "A home contents insurance may not cover a stolen bike, or only for a few hours a day. Insurers often require a U-lock."
+        }
+      ],
+      "ifItGoesWrong": [
+        {
+          "en": "If you cannot find proof of ownership, report the theft anyway and give whatever you have, such as photos."
+        }
+      ],
+      "next": [
+        "choose-used-bike"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 20,
+        "from": "arrival",
+        "fallbackOffsetDays": 20,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/zweirad/fahrrad-ebike-pedelec/vorschriften-verhalten/fahrraddiebstahl/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "phone-while-driving",
+      "category": "everyday",
+      "title": {
+        "en": "Do not hold your phone while driving"
+      },
+      "summary": {
+        "en": "Holding a phone while driving is forbidden. A hands-free set or a holder is fine. The fine is €100 and one point, and cyclists pay €55."
+      },
+      "why": {
+        "en": "The fine goes up if you endanger others or cause damage."
+      },
+      "steps": [
+        {
+          "en": "Use a holder or hands-free system. Look at the screen only briefly."
+        },
+        {
+          "en": "Do not touch your phone at a red light unless the engine is fully switched off. Start-stop is not enough."
+        },
+        {
+          "en": "On a bike the rule applies too. The fine for cyclists is €55."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "If you endanger someone, the fine is €150, two points and a one-month ban. If you cause damage, €200, two points and a one-month ban."
+        }
+      ],
+      "next": [
+        "points-check"
+      ],
+      "terms": [
+        "fahreignungsregister"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "arrival",
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/handyverstoss/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "points-check",
+      "category": "everyday",
+      "title": {
+        "en": "Check your points in the driving register"
+      },
+      "summary": {
+        "en": "You can ask the Kraftfahrt-Bundesamt (KBA) for a free extract of your points, online with your ID card’s online function and PIN."
+      },
+      "why": {
+        "en": "The extract shows what is entered about you in the register."
+      },
+      "steps": [
+        {
+          "en": "Request the extract on the KBA website. You need an ID card with the online function, its PIN and the AusweisApp.",
+          "where": {
+            "en": "kba.de"
+          },
+          "cost": {
+            "en": "Free"
+          }
+        },
+        {
+          "en": "You get the extract as a PDF."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "The government page we used is from 2021, so check the KBA site for today’s steps."
+        }
+      ],
+      "next": [
+        "hu-inspection"
+      ],
+      "terms": [
+        "fahreignungsregister"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 60,
+        "from": "arrival",
+        "fallbackOffsetDays": 60,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.bundesregierung.de/breg-de/aktuelles/online-registerauskunft-1915418"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "hu-inspection",
+      "category": "everyday",
+      "title": {
+        "en": "Know when your car needs the technical inspection"
+      },
+      "summary": {
+        "en": "A new car needs its first inspection (HU) after three years, then every two years. The sticker on the number plate shows when it is due."
+      },
+      "why": {
+        "en": "Being late costs money, and after eight months also a point."
+      },
+      "steps": [
+        {
+          "en": "Look at the sticker on your rear number plate. It shows the month and year of the next inspection. The date is also in the vehicle registration document."
+        },
+        {
+          "en": "Book your inspection before that date."
+        },
+        {
+          "en": "If the car fails, you have one month for the re-inspection."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "More than two months late: €15. Four to eight months: €25. More than eight months: €60 and one point. After more than two months the test can be extended and cost about 20 percent more."
+        }
+      ],
+      "next": [
+        "accident-steps"
+      ],
+      "terms": [
+        "hauptuntersuchung"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 90,
+        "from": "arrival",
+        "fallbackOffsetDays": 90,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/hu-und-au/hu-ueberzogen-oder-durchgefallen/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "accident-steps",
+      "category": "everyday",
+      "title": {
+        "en": "What to do after a car accident"
+      },
+      "summary": {
+        "en": "Switch on the hazard lights, put out the warning triangle, give first aid and call 112 if someone is hurt. Take photos, collect witnesses and do not leave."
+      },
+      "why": {
+        "en": "Leaving the scene after an accident can be a crime, even if only a parked car is hit."
+      },
+      "steps": [
+        {
+          "en": "Switch on the hazard lights, put on the warning vest and put the triangle 50 to 100 m behind the car."
+        },
+        {
+          "en": "Help anyone who is hurt and call 112."
+        },
+        {
+          "en": "Take photos, write down the plates and get the names of witnesses."
+        },
+        {
+          "en": "Call the police if someone is hurt, if you disagree about the cause, if the other person drives off, in rental or company cars and for major damage."
+        },
+        {
+          "en": "Fill in the accident report form with the other driver. Give only your personal and vehicle details, and do not admit fault."
+        },
+        {
+          "en": "Tell your own liability insurer if you may be partly at fault."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "If you hit a parked car, leaving only a note is hit-and-run, which is a crime. The police do not decide who is liable."
+        }
+      ],
+      "next": [
+        "car-liability-insurance"
+      ],
+      "terms": [],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "arrival",
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/unfall-schaden-panne/unfall/was-tun-nach-unfall/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "thc-driving",
+      "category": "everyday",
+      "title": {
+        "en": "Cannabis and driving: the THC limit"
+      },
+      "summary": {
+        "en": "Driving with 3.5 ng/ml THC or more in the blood costs €500, a one-month ban and two points."
+      },
+      "why": {
+        "en": "The limit is strict and the fine is high."
+      },
+      "steps": [
+        {
+          "en": "Do not drive after using cannabis."
+        },
+        {
+          "en": "With alcohol on top, the fine is about €1,000."
+        },
+        {
+          "en": "Under 21 or as a novice driver, no THC at all is allowed. The fine is €250."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "The rule has been in force since 22 August 2024."
+        }
+      ],
+      "next": [
+        "drink-driving-car"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "arrival",
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/news/cannabis-am-steuer/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "parking-disc",
+      "category": "everyday",
+      "title": {
+        "en": "Use a parking disc correctly"
+      },
+      "summary": {
+        "en": "Where a sign asks for a parking disc, set it to the next half hour after you arrive and put it behind the windscreen. Arrive at 16:05, set 16:30."
+      },
+      "why": {
+        "en": "A wrong or missing disc costs €20 to €40."
+      },
+      "steps": [
+        {
+          "en": "Use an official blue-and-white disc of 11 by 15 cm. Electronic discs are allowed if they follow the rules."
+        },
+        {
+          "en": "Set the arrival time to the next half hour, so 16:05 becomes 16:30."
+        },
+        {
+          "en": "Put it where it can be read from outside, on the dashboard or behind the windscreen."
+        },
+        {
+          "en": "Leave before the time on the sign has passed. Do not turn the dial after you have parked."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Staying too long: up to 30 minutes over costs €20, up to one hour €25, up to two hours €30, more than three hours €40."
+        }
+      ],
+      "next": [],
+      "terms": [
+        "parkscheibe"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "arrival",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.adac.de/verkehr/recht/verkehrsvorschriften-deutschland/parkscheibe-einstellen/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "resident-parking-berlin",
+      "category": "everyday",
+      "title": {
+        "en": "Get a resident parking permit in Berlin"
+      },
+      "summary": {
+        "en": "In a Berlin parking zone you can get a resident permit if you are registered and live in that zone. It costs €20.40 for up to two years and you can apply online."
+      },
+      "why": {
+        "en": "Without a permit you pay at the machine in paid zones."
+      },
+      "steps": [
+        {
+          "en": "Apply online and pay by card. You must be registered at an address in the zone.",
+          "where": {
+            "en": "service.berlin.de"
+          },
+          "cost": {
+            "en": "€20.40 for up to 2 years"
+          }
+        },
+        {
+          "en": "You must be the owner of the car or prove that you use it permanently. A rental car works with a confirmation."
+        },
+        {
+          "en": "Processing takes up to four weeks."
+        }
+      ],
+      "documents": [],
+      "next": [
+        "parking-disc"
+      ],
+      "terms": [
+        "bewohnerparkausweis"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "moveIn",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all",
+        "cities": [
+          "berlin"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://service.berlin.de/dienstleistung/121721/"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "low-emission-zones",
+      "category": "everyday",
+      "title": {
+        "en": "Check low-emission zones before you drive into a city"
+      },
+      "summary": {
+        "en": "There are 35 low-emission zones in Germany. You need a green sticker on the windscreen. The fine is €100."
+      },
+      "why": {
+        "en": "A green sticker is valid in every zone. Without it, you pay."
+      },
+      "steps": [
+        {
+          "en": "Check whether the city you are driving to has a zone and whether you need the sticker."
+        },
+        {
+          "en": "A green sticker is valid in every zone. Put it on the windscreen before you drive in."
+        },
+        {
+          "en": "Ask the local authority about exemptions if you need one."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Many zones have been lifted over time, so a list from a few years ago is out of date."
+        }
+      ],
+      "next": [],
+      "terms": [
+        "umweltplakette"
+      ],
+      "block": "B08",
+      "volatility": "medium",
+      "reviewBy": "2027-06-20",
+      "deadline": {
+        "offsetDays": 30,
+        "from": "arrival",
+        "fallbackOffsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.umweltbundesamt.de/themen/luft/regelungen-strategien/umweltzonen-in-deutschland"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "child-car-seat",
+      "category": "people",
+      "title": {
+        "en": "Use a child seat in the car"
+      },
+      "summary": {
+        "en": "Children under 12 and under 150 cm must travel in an approved child seat on seats with belts."
+      },
+      "why": {
+        "en": "It is the law, and a seat is much safer than a belt alone."
+      },
+      "steps": [
+        {
+          "en": "Use a child restraint that fits your child’s size and weight."
+        },
+        {
+          "en": "In cars without belts, children under three cannot be carried. From three, children under 150 cm sit in the back."
+        }
+      ],
+      "documents": [],
+      "next": [],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 14,
+        "from": "arrival",
+        "fallbackOffsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "family",
+          "work",
+          "other"
+        ]
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/stvo_2013/__21.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "speed-limits",
+      "category": "everyday",
+      "title": {
+        "en": "Know the basic speed limits"
+      },
+      "summary": {
+        "en": "In towns the limit is 50 km/h. Outside towns it is 100 km/h for cars, except on motorways and dual carriageways. In fog under 50 m, the limit is 50."
+      },
+      "why": {
+        "en": "The limit depends on where you are, and signs override the general rule."
+      },
+      "steps": [
+        {
+          "en": "Assume 50 km/h in a town unless a sign says something else."
+        },
+        {
+          "en": "Outside towns, assume 100 km/h for cars up to 3.5 tonnes, unless it is a motorway or a dual carriageway."
+        },
+        {
+          "en": "In thick fog where you can see less than 50 m, drive no faster than 50."
+        }
+      ],
+      "documents": [],
+      "pitfalls": [
+        {
+          "en": "Signs always override the general rule."
+        }
+      ],
+      "next": [
+        "right-before-left"
+      ],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "arrival",
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/stvo_2013/__3.html"
+      ],
+      "status": "verified"
+    },
+    {
+      "id": "right-before-left",
+      "category": "everyday",
+      "title": {
+        "en": "Right before left at junctions"
+      },
+      "summary": {
+        "en": "At a junction without signs or lights, the vehicle coming from the right goes first."
+      },
+      "why": {
+        "en": "It is the default rule where no sign says otherwise."
+      },
+      "steps": [
+        {
+          "en": "At a junction with no signs, let traffic from the right go first."
+        },
+        {
+          "en": "Priority signs and traffic lights override this rule."
+        },
+        {
+          "en": "It does not apply to vehicles leaving a field or forest track."
+        }
+      ],
+      "documents": [],
+      "next": [],
+      "block": "B08",
+      "volatility": "low",
+      "deadline": {
+        "offsetDays": 0,
+        "from": "arrival",
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": "all"
+      },
+      "links": [],
+      "lastVerified": "2026-12-20",
+      "sources": [
+        "https://www.gesetze-im-internet.de/stvo_2013/__8.html"
+      ],
+      "status": "verified"
     }
   ]
 }
