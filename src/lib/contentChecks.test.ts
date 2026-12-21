@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
-  freshnessProblems, invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
+  essentialProblems, freshnessProblems, invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
   type ContentSet, type Located,
 } from './contentChecks'
 import { parseDate } from './engine'
@@ -44,6 +44,7 @@ describe('a clean set passes every check', () => {
     expect(invisibleCards(c, today)).toEqual([])
     expect(blockCoverage(c, today)).toEqual([])
     expect(freshnessProblems(c, '2026-12-20')).toEqual([])
+    expect(essentialProblems(c)).toEqual([])
   })
 })
 
@@ -300,6 +301,31 @@ describe('13. freshness', () => {
       `${OLD} · bad: reviewBy is not YYYY-MM-DD ("soon")`,
       `g.json · anmeldung: updatedOn 2026-12-09 is after lastVerified 2026-12-01 (a change must be checked the same day)`,
       `r.json · moin: changeNote without updatedOn`,
+    ])
+  })
+})
+
+describe('14. essential cards', () => {
+  it('accepts a verified card whose rule has only legal facts', () => {
+    const c = set({ tasks: at(NEW, task({ essential: true, appliesTo: { purposes: ['study'], euCitizen: false, anyOf: [{ purposes: 'all', statuses: ['national_visa'] }] } })) })
+    expect(essentialProblems(c)).toEqual([])
+  })
+
+  it('catches a draft, an answer-based rule (also inside anyOf) and a card that is not marked at all', () => {
+    const c = set({
+      tasks: at(
+        NEW,
+        task({ id: 'draft', essential: true, status: 'draft' }),
+        task({ id: 'match', essential: true, appliesTo: { purposes: 'all', match: { household: ['children'] } } }),
+        task({ id: 'nested', essential: true, appliesTo: { purposes: 'all', anyOf: [{ purposes: 'all', match: { drives: ['yes'] } }] } }),
+        task({ id: 'plain', appliesTo: { purposes: 'all', match: { household: ['children'] } } }),
+        task({ id: 'off', essential: false, appliesTo: { purposes: 'all', match: { household: ['children'] } } }),
+      ),
+    })
+    expect(essentialProblems(c)).toEqual([
+      `${NEW} · draft: essential, but not verified (a draft is never a must-see)`,
+      `${NEW} · match: essential, but appliesTo uses match: an answer about household, housing, driving or German level could hide it`,
+      `${NEW} · nested: essential, but appliesTo uses match: an answer about household, housing, driving or German level could hide it`,
     ])
   })
 })
