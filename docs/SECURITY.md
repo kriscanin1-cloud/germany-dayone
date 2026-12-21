@@ -79,3 +79,8 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - New usage event `idea_tried` with `category` (one of five fixed ids) and `on` (true/false). Never the idea id, title or any text. It shows whether people use "I tried it" at all. Same anonymous-id rules as every other event; no schema change, no migration.
 - Progress per category is computed on the device from `saved.tried`; nothing new is stored or sent. No new dependencies, workflows, CSP or network changes.
 
+## Changes 2026-12-21 (`essential` guard)
+
+- New optional card field `essential`, content check 14 and a test over every combination of questionnaire answers (`essential.test.ts`). No card is marked yet: the owner approves the list first. No runtime change for people, no new dependencies, storage, network or analytics.
+- A04 (insecure design): protects against a future personalisation layer hiding a legally important step.
+
