@@ -22,3 +22,8 @@ export function fmtChecked(iso: string): string {
   if (!m) return iso
   return new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(+m[1], +m[2] - 1, +m[3]))
 }
+
+/** A local calendar day as YYYY-MM-DD (never UTC, so late evenings keep their day). */
+export function fmtDateIso(d: Date): string {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+}

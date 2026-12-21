@@ -30,7 +30,7 @@ Live: https://kriscanin1-cloud.github.io/germany-dayone/ (GitHub Pages, base pat
 npm ci
 npm run dev            # http://localhost:5173/germany-dayone/
 npm run lint           # oxlint --deny-warnings — warnings fail CI
-npm test               # vitest, 220 tests in 24 files
+npm test               # vitest, 246 tests in 26 files
 npm run build          # tsc -b && vite build → dist/
 npm run content:stale  # content due for review (reviewBy or window by volatility); -- --ahead=14, -- --strict exits 1
 ```
@@ -44,6 +44,7 @@ Run **lint + test + build** before every push. CI (`ci.yml` on PRs, `deploy.yml`
 - `src/lib/search.ts` (pure: index, AND search, weights, umlauts) + `searchIndex.ts` (what the app-wide search covers) + `text.ts` (`fold`). Screen `/search`; filters in Plan and Discover use the same engine. Never put the query in `track()` props.
 - `essential: true` on a card (set only by the owner) = only legal facts (purpose, citizenship, status, state, city) may hide it, never `match` answers (household, housing, driving, German level). Check 14 enforces it; `src/lib/essential.ts` + `essential.test.ts` prove it over every combination of answers. Any future "hide what is not for me" layer must skip essential cards.
 - `src/lib/taskView.ts` (+ `taskFixture.ts`, tests only): what the task card shows, as pure functions.
+- `src/lib/ics.ts` (pure iCalendar writer: escaping, folding, alarms) + `calendar.ts` (which steps and dates become events) + `download.ts` (share sheet or file download) + `components/CalendarButton.tsx`. The file is built on the device; nothing is sent. Not yet tested on a real iPhone installed to the Home Screen.
 - `src/lib/storage.ts`: everything in `localStorage`, validated on load by `sanitize()`.
 - `src/lib/analytics.ts`: `track()` (events with random anon id), `submitSituation()` and `sendFeedback()` (no ID at all).
 - Routes: `/plan`, `/discover` (both `Timeline.tsx`, prop `view`), `/topics`, `/topics/:id` (`Topics.tsx`), `/task/:id`, `/entitled`, `/glossary`, `/search`, `/me`, `/people`. `/timeline` redirects. `lib/nav.ts` says which menu item a screen lights; `lib/topicView.ts` splits the plan into actions, guides and topics.

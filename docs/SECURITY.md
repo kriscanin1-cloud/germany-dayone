@@ -84,3 +84,10 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - New optional card field `essential`, content check 14 and a test over every combination of questionnaire answers (`essential.test.ts`). No card is marked yet: the owner approves the list first. No runtime change for people, no new dependencies, storage, network or analytics.
 - A04 (insecure design): protects against a future personalisation layer hiding a legally important step.
 
+## Changes 2026-12-21 (calendar export, .ics)
+
+- The calendar file is built on the device from the saved plan and dates. Nothing is uploaded; no server, no new dependency, no storage field, no CSP change, no migration.
+- Injection (A03): all text goes through `escapeText`; control characters are dropped; lines are folded at 75 octets; UIDs are reduced to `[A-Za-z0-9._@-]`; the link in an event is kept only if it is https (`safeUrl` rule). Tests in `src/lib/ics.test.ts`.
+- New usage event `calendar_export` with `scope` (`all`, `legal` or `task`). No dates, ids or titles.
+- Privacy note: the file contains personal dates (visa end, passport end) and stays on the device or goes only where the person shares it.
+- Open: behaviour of the file on iPhone from the installed app is untested; the button falls back to a download and says what to do if nothing opens.

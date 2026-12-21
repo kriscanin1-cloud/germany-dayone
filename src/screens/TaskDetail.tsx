@@ -1,6 +1,8 @@
 import { useEffect, useState, type MouseEvent } from 'react'
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom'
+import { taskEventAt } from '../lib/calendar'
 import { fmtChecked } from '../lib/dates'
+import { appBaseUrl } from '../lib/download'
 import { track } from '../lib/analytics'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { dueDate, daysBetween, parseDate } from '../lib/engine'
@@ -13,6 +15,7 @@ import { sampleProfile } from '../lib/sample'
 import { choiceRows, hasPartner, nextCards, stepExtras, verdictCards } from '../lib/taskView'
 import { useDone } from '../lib/useDone'
 import type { ChoiceItem } from '../lib/types'
+import { CalendarButton } from '../components/CalendarButton'
 import { CheckedLine } from '../components/CheckedLine'
 import { DoneDialog } from '../components/TaskRow'
 
@@ -24,6 +27,7 @@ export function TaskDetail() {
   const { saved, isDone, ask, asking, confirm, close } = useDone()
   // the example plan's profile, fixed for this visit (it counts days from "today")
   const [example] = useState(() => sampleProfile())
+  const [today] = useState(() => new Date())
 
   useEffect(() => {
     if (task) track('task_opened', { task: task.id })
@@ -222,6 +226,16 @@ export function TaskDetail() {
         <CheckedLine item={task} lastVerified={task.lastVerified} verified={task.status === 'verified'} />{' '}
         {t('me.disclaimer')}
       </p>
+
+      {saved.profile && profile && !done && (
+        <CalendarButton
+          label={t('calendar.task')}
+          filename={`day-one-${task.id}.ics`}
+          scope="task"
+          secondary
+          events={() => [taskEventAt(task, dueDate(task, profile), today, appBaseUrl())]}
+        />
+      )}
 
       {saved.profile ? (
         <button

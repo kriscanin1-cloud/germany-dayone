@@ -1,16 +1,20 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import { CalendarButton } from '../components/CalendarButton'
 import { FeedbackCard } from '../components/FeedbackCard'
 import { analyticsEnabled, isStandalone, track } from '../lib/analytics'
-import { cities, scenario, states } from '../lib/content'
+import { calendarEvents } from '../lib/calendar'
+import { cities, scenario, SHOW_DRAFTS, states } from '../lib/content'
 import { countdown, humanDays, type Urgency } from '../lib/dates'
-import { daysBetween, parseDate } from '../lib/engine'
+import { appBaseUrl } from '../lib/download'
+import { daysBetween, parseDate, planTasks } from '../lib/engine'
 import { glossary } from '../lib/glossary'
 import { t } from '../lib/i18n'
 import { LANGUAGES } from '../lib/people'
 import { INTEREST_LABELS } from '../lib/personal'
 import { questionnaire, toProfile } from '../lib/questionnaire'
 import { load, update, wipe, type MeInfo, type Saved } from '../lib/storage'
+import { taxonomy } from '../lib/taxonomy'
 
 const INTERESTS = INTEREST_LABELS
 
@@ -136,6 +140,42 @@ export function Me() {
             value={me.passportEnd}
             advice={t('me.passportAdvice')}
             onChange={(v) => setMe({ passportEnd: v || undefined })}
+          />
+        </Block>
+      )}
+
+      {/* calendar: made on the device, nothing is sent */}
+      {profile && (
+        <Block title={t('calendar.title')} note={t('calendar.note')}>
+          <CalendarButton
+            label={t('calendar.all')}
+            filename="day-one-deadlines.ics"
+            scope="all"
+            events={() =>
+              calendarEvents({
+                plan: planTasks(scenario.tasks, profile, saved.done, { today, showDrafts: SHOW_DRAFTS }),
+                tax: taxonomy,
+                today,
+                appUrl: appBaseUrl(),
+                visaEnd: profile.visaEnd,
+                passportEnd: me.passportEnd,
+              })
+            }
+          />
+          <CalendarButton
+            label={t('calendar.legal')}
+            filename="day-one-legal-deadlines.ics"
+            scope="legal"
+            secondary
+            events={() =>
+              calendarEvents({
+                plan: planTasks(scenario.tasks, profile, saved.done, { today, showDrafts: SHOW_DRAFTS }),
+                tax: taxonomy,
+                today,
+                appUrl: appBaseUrl(),
+                only: 'hard',
+              })
+            }
           />
         </Block>
       )}
