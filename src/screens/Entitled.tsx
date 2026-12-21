@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { sampleProfile } from '../lib/sample'
-import { fmtChecked } from '../lib/dates'
+import { CheckedLine } from '../components/CheckedLine'
 import { track } from '../lib/analytics'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
 import { applies } from '../lib/engine'
@@ -125,7 +125,7 @@ function Card({ e, open }: { e: Entitlement; open?: boolean }) {
             </ul>
           )}
           <p className="mt-3 text-xs text-muted">
-            {e.status === 'verified' ? t('task.checked', { date: fmtChecked(e.lastVerified) }) : t('task.draftNote')}
+            <CheckedLine item={e} lastVerified={e.lastVerified} verified={e.status === 'verified'} />
           </p>
         </div>
       </details>

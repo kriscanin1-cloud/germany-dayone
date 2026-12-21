@@ -62,6 +62,9 @@ Next: look at the live site on a phone (owner), then the optional items in the p
 - "After this" sits after "Official information" and before the "Checked on…" note; it hides cards that do not apply or are drafts hidden from the plan. The commission line goes under the choices list, then the note, then "Prices checked on <date>".
 - A verdict tap scrolls by function (the hash belongs to the router).
 
+### Content dates and the two-weekly review (21 Dec, stage 1 of the value plan)
+New optional `updatedOn` and `changeNote` on every kind of content, shown under task cards and benefits ("Checked … Updated …"); `content:stale` covers all content by windows; check 13; process and log in `docs/CONTENT_LOG.md`. The plan for the paid features (project file, not in the repo): Day One value plan. Next in that plan: progress only in Discover (remove the "N of M" bar from the plan), `essential` flag with check 14 and an answer-combination test, calendar export (.ics), then plan v2.
+
 ## Other open work (owner's priority list)
 1. **Domain + Cloudflare Pages.** Must happen before real testers start: `localStorage` does not move between addresses. Code is ready (`DEPLOY_TARGET=cloudflare`, steps in README). Needs the domain and a Cloudflare account. Also update the old `github.io` link in `first30days.de.json` (task with the People link).
 2. **Impressum and privacy policy pages.** Required before a public launch. Needs the owner's name, postal address, contact email, and the country the owner operates from. The current privacy text in About says a full policy follows.

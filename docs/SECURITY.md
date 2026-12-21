@@ -67,3 +67,10 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - New event `topic_opened` with the topic id (a fixed id from `topics.json`, no personal data). `screen_viewed` has new route names: `plan`, `discover`, `topics`, `topic` (no topic id in the name).
 - Old addresses keep working: `/timeline` and `/timeline?view=discover` redirect to `/plan` and `/discover` (the query is kept). No new storage fields; "Good to know" is a plain `<details>`.
 - Topic pages and titles come from first-party JSON and are rendered by React (escaped). The topic id from the address is only used to look up a topic in a fixed list.
+
+## Changes 2026-12-21 (content dates, stage 1 of the value plan)
+
+- New optional content fields `updatedOn`, `changeNote` (and `volatility`, `reviewBy` on benefits, milestones, terms, words). Plain strings in first-party JSON, read at build time; shown by React (escaped). No new dependencies, workflows, CSP changes, storage fields, network calls or analytics events.
+- Content check 13 validates the dates; seeded-error tests prove it catches bad values (A08).
+- `scripts/content-stale.mjs` still only reads JSON files in the repository: no writes, no network.
+

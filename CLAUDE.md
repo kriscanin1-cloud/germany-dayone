@@ -30,16 +30,16 @@ Live: https://kriscanin1-cloud.github.io/germany-dayone/ (GitHub Pages, base pat
 npm ci
 npm run dev            # http://localhost:5173/germany-dayone/
 npm run lint           # oxlint --deny-warnings — warnings fail CI
-npm test               # vitest, 194 tests in 22 files
+npm test               # vitest, 203 tests in 23 files
 npm run build          # tsc -b && vite build → dist/
-npm run content:stale  # cards past their reviewBy date (-- --strict exits 1)
+npm run content:stale  # content due for review (reviewBy or window by volatility); -- --ahead=14, -- --strict exits 1
 ```
 Run **lint + test + build** before every push. CI (`ci.yml` on PRs, `deploy.yml` on `main`) runs audit, lint, test, build.
 
 ## Code map
 - `src/lib/engine.ts` filters tasks by profile, computes dates and order. `types.ts` is the schema.
 - `src/lib/content.ts` assembles `scenario`: `first30days.de.json` + every `src/content/tasks/*.json` (`{ "tasks": [...] }`, read in file-name order).
-- `src/lib/contentChecks.ts` + `content.test.ts`: 12 integrity checks over all content; every problem names file and id. `contentChecks.test.ts` proves each check catches a seeded error.
+- `src/lib/contentChecks.ts` + `content.test.ts`: 13 integrity checks over all content; every problem names file and id. `contentChecks.test.ts` proves each check catches a seeded error.
 - `src/content/topics.json` (10 topics) + `src/content/taxonomy.json` (topic and kind per card id, topic per benefit id) + `src/lib/taxonomy.ts`. `scripts/suggest-taxonomy.mjs` proposes them (rules inside; `--write` rewrites taxonomy.json). A new card or benefit needs an entry or check 12 fails. Kind `guide` = rules and tips, `action` = something to do.
 - `src/lib/search.ts` (pure: index, AND search, weights, umlauts) + `searchIndex.ts` (what the app-wide search covers) + `text.ts` (`fold`). Screen `/search`; filters in Plan and Discover use the same engine. Never put the query in `track()` props.
 - `src/lib/taskView.ts` (+ `taskFixture.ts`, tests only): what the task card shows, as pure functions.
@@ -59,7 +59,7 @@ Run **lint + test + build** before every push. CI (`ci.yml` on PRs, `deploy.yml`
 - Every external link goes through `safeUrl()` (https only). No `innerHTML`, no `eval`.
 - Events: names match `^[a-z][a-z0-9_]{0,63}$`. Never put email, free text, nationality, residence status or the "women only" flag in props.
 - Situation statistics and feedback are stored **without any ID** so a row cannot be linked to a person. Keep it that way.
-- Content: `status: "verified"` only after checking official sources; set `lastVerified` and `sources` (https). Re-verify about every 6 months. Product copy always says "guidance, not legal advice". Paid paperwork help must respect RDG; insurance only as tip-giver (§ 34d GewO); no per-referral fees to lawyers (§ 49b BRAO).
+- Content: `status: "verified"` only after checking official sources; set `lastVerified` and `sources` (https). Re-verify about every 6 months, and every two weeks what `content:stale` lists (process in `docs/CONTENT_LOG.md`). `lastVerified` = sources opened and compared; `updatedOn` = the text changed (optional, never later than `lastVerified`); `changeNote` = one line, shown for 60 days. Product copy always says "guidance, not legal advice". Paid paperwork help must respect RDG; insurance only as tip-giver (§ 34d GewO); no per-referral fees to lawyers (§ 49b BRAO).
 - Halal: the app only filters pork and alcohol; it never claims meat is halal.
 - Migrations are tested on a local Postgres 16 with stub roles `anon` and `authenticated`: anon can insert, cannot select, cannot set server columns, bad values are rejected, running twice is safe.
 

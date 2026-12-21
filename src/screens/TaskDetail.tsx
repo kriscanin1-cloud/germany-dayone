@@ -13,6 +13,7 @@ import { sampleProfile } from '../lib/sample'
 import { choiceRows, hasPartner, nextCards, stepExtras, verdictCards } from '../lib/taskView'
 import { useDone } from '../lib/useDone'
 import type { ChoiceItem } from '../lib/types'
+import { CheckedLine } from '../components/CheckedLine'
 import { DoneDialog } from '../components/TaskRow'
 
 export function TaskDetail() {
@@ -218,7 +219,7 @@ export function TaskDetail() {
       )}
 
       <p className="mt-6 text-sm text-muted">
-        {task.status === 'verified' ? t('task.checked', { date: fmtChecked(task.lastVerified) }) : t('task.draftNote')}{' '}
+        <CheckedLine item={task} lastVerified={task.lastVerified} verified={task.status === 'verified'} />{' '}
         {t('me.disclaimer')}
       </p>
 
