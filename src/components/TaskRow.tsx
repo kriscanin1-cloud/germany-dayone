@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ConfirmDialog } from './ConfirmDialog'
+import { KeyMark } from './KeyMark'
 import type { PlannedTask } from '../lib/engine'
 import { t } from '../lib/i18n'
 
@@ -72,7 +73,7 @@ export function TaskRow({
           state={from ? { from } : undefined}
           className={`block text-[17px] leading-snug font-semibold ${done && !plain ? 'text-muted line-through' : ''}`}
         >
-          {task.title.en} <span aria-hidden className="text-muted no-underline">›</span>
+          {task.essential && <KeyMark />}{task.title.en} <span aria-hidden className="text-muted no-underline">›</span>
         </Link>
         {(plain || !done) && (
           <p className="mt-1 text-sm text-muted">

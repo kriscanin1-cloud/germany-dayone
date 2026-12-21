@@ -91,3 +91,8 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - New usage event `calendar_export` with `scope` (`all`, `legal` or `task`). No dates, ids or titles.
 - Privacy note: the file contains personal dates (visa end, passport end) and stays on the device or goes only where the person shares it.
 - Open: behaviour of the file on iPhone from the installed app is untested; the button falls back to a download and says what to do if nothing opens.
+
+## Changes 2026-12-21 (key-step marker, calendar download)
+
+- `essential` now also shows a red "!" before the title (React text, no `innerHTML`). Five cards marked (flag only; no text, date or link changed). Check 14 still applies: marked cards must be verified and cannot depend on `match` answers.
+- Calendar: the Web Share path is removed; the file is a plain download built on the device. Less code, no new API, no network, no new dependency, CSP or storage.

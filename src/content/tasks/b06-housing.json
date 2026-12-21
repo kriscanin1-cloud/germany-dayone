@@ -2,6 +2,7 @@
   "tasks": [
     {
       "id": "landlord-confirmation",
+      "essential": true,
       "category": "status",
       "title": {
         "en": "Get the landlord confirmation"

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { isStandalone, track } from '../lib/analytics'
+import { track } from '../lib/analytics'
 import { saveCalendarFile } from '../lib/download'
 import { buildIcs, type IcsEvent } from '../lib/ics'
 import { t } from '../lib/i18n'
@@ -20,11 +20,11 @@ export function CalendarButton({
   secondary?: boolean
 }) {
   const [note, setNote] = useState<'none' | 'empty' | 'sent'>('none')
-  const click = async () => {
+  const click = () => {
     const list = events()
     if (list.length === 0) return setNote('empty')
     track('calendar_export', { scope })
-    await saveCalendarFile(filename, buildIcs(list, new Date()), isStandalone())
+    saveCalendarFile(filename, buildIcs(list, new Date()))
     setNote('sent')
   }
   return (
