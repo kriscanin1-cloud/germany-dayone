@@ -208,6 +208,24 @@ export function freshnessProblems(c: ContentSet, today: string): string[] {
   return out
 }
 
+function usesMatch(rule: AppliesTo): boolean {
+  return Boolean(rule.match) || (rule.anyOf ?? []).some(usesMatch)
+}
+
+/** 14. an essential card is verified and is never hidden by an answer (`match`), only by legal facts */
+export function essentialProblems(c: ContentSet): string[] {
+  const out: string[] = []
+  for (const l of c.tasks) {
+    const { essential, status, appliesTo } = l.item
+    if (essential === undefined) continue
+    if (typeof essential !== 'boolean') out.push(`${where(l)}: essential must be true or false`)
+    if (essential !== true) continue
+    if (status !== 'verified') out.push(`${where(l)}: essential, but not verified (a draft is never a must-see)`)
+    if (usesMatch(appliesTo)) out.push(`${where(l)}: essential, but appliesTo uses match: an answer about household, housing, driving or German level could hide it`)
+  }
+  return out
+}
+
 const planIds = (c: ContentSet, p: Profile, today: Date) =>
   planTasks(c.tasks.map((l) => l.item), p, [], { today, showDrafts: true })
 
