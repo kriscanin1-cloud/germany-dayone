@@ -107,7 +107,18 @@ export interface Choices {
 /** How fast a card goes out of date. Not shown to people; used for review dates. */
 export type Volatility = 'high' | 'medium' | 'low' | 'event'
 
-export interface Task {
+/** Review dates, shared by every kind of content. `lastVerified` (on each type) = the day the sources were last opened and compared. */
+export interface ContentDates {
+  /** ISO date the text last changed in substance. Empty = not changed since first published. Not later than lastVerified. */
+  updatedOn?: string
+  /** one line on what changed, shown for a while after updatedOn; needs updatedOn */
+  changeNote?: T
+  volatility?: Volatility
+  /** ISO date to check this again */
+  reviewBy?: string
+}
+
+export interface Task extends ContentDates {
   id: string
   category: Category
   title: T
@@ -129,9 +140,6 @@ export interface Task {
   terms?: string[]
   /** content block 'B01' … 'B08', for grouping and checks */
   block?: string
-  volatility?: Volatility
-  /** ISO date to check this card again */
-  reviewBy?: string
   deadline: { offsetDays: number; from?: DeadlineFrom; fallbackOffsetDays?: number; hard: boolean; note?: T }
   dependsOn: string[]
   appliesTo: AppliesTo
@@ -144,7 +152,7 @@ export interface Task {
 
 export type EntitlementCategory = 'money' | 'discount' | 'learning' | 'help'
 
-export interface Entitlement {
+export interface Entitlement extends ContentDates {
   id: string
   category: EntitlementCategory
   title: T
@@ -165,7 +173,7 @@ export interface Entitlement {
 }
 
 /** Long-term steps beyond the first weeks (permanent residence, citizenship…). */
-export interface Milestone {
+export interface Milestone extends ContentDates {
   id: string
   title: T
   when: T
@@ -179,7 +187,7 @@ export interface Milestone {
 }
 
 /** A German word the person will meet, with a plain explanation. */
-export interface Term {
+export interface Term extends ContentDates {
   /** kebab-case, e.g. 'anmeldung' */
   id: string
   /** the German word as written, e.g. 'Anmeldung' */
@@ -202,7 +210,7 @@ export interface Term {
 export type RegionalWordKind = 'greeting' | 'food' | 'transport' | 'everyday'
 
 /** A word or phrase that is local to a city or a state. */
-export interface RegionalWord {
+export interface RegionalWord extends ContentDates {
   id: string
   /** e.g. 'Moin', 'Schrippe' */
   word: string

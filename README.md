@@ -14,7 +14,7 @@ npm ci
 npm run dev      # http://localhost:5173/germany-dayone/
 npm run lint     # oxlint, warnings fail CI
 npm test         # vitest: engine, content checks, storage, questionnaire, people, url, dates, activities, feedback
-npm run content:stale   # cards past their reviewBy date
+npm run content:stale   # content due for review
 npm run build    # tsc -b && vite build → dist/
 npm run preview  # serve the build (service worker active)
 ```
@@ -77,8 +77,9 @@ CLAUDE.md           rules and conventions for Claude Code sessions
 - The first 25 tasks, the entitlements and the milestones live in `src/content/first30days.de.json`.
 - More cards go in `src/content/tasks/*.json`, one file per batch: `{ "tasks": [ … ] }`. They are read in file-name order and added after the first 25. An empty or missing folder changes nothing.
 - Set `"status": "verified"` and `"lastVerified": "YYYY-MM-DD"` only after checking official or provider sources, and list the sources (https only).
-- `npm test` runs 11 checks over all content files (`src/lib/content.test.ts`, logic in `src/lib/contentChecks.ts`): unique ids; `dependsOn`, `next` and `terms` point to existing ids; no cycles; a dependency is never due later than the card that needs it, for six personas (P1–P6); known cities and states; verified items have a real date and https sources; every card has title, summary, why and a step; verdicts match their items; high-volatility cards have `reviewBy`; every new card is visible to some persona; every persona sees a card from each block that has cards. A failure names the file and the id.
-- `npm run content:stale` lists cards whose `reviewBy` date has passed. With `-- --strict` it exits with code 1 if there are any.
+- `npm test` runs 13 checks over all content files (`src/lib/content.test.ts`, logic in `src/lib/contentChecks.ts`): unique ids; `dependsOn`, `next` and `terms` point to existing ids; no cycles; a dependency is never due later than the card that needs it, for six personas (P1–P6); known cities and states; verified items have a real date and https sources; every card has title, summary, why and a step; verdicts match their items; high-volatility cards have `reviewBy`; every new card is visible to some persona; every persona sees a card from each block that has cards. A failure names the file and the id.
+- `npm run content:stale` lists everything due for review: `reviewBy` passed, or the window since `lastVerified` passed (high volatility 14 days, medium 90, low 180). `-- --ahead=14` adds what falls due in the next two weeks; `-- --strict` exits with code 1 if anything is due now. The two-weekly review is described in `docs/CONTENT_LOG.md`.
+- `lastVerified` is the day the sources were compared; `updatedOn` (optional) is the day the text changed; `changeNote` (optional) is one line shown under the card for 60 days. Check 13 keeps these dates consistent.
 
 ## Privacy
 

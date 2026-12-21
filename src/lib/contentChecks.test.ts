@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
-  invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
+  freshnessProblems, invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
   type ContentSet, type Located,
 } from './contentChecks'
 import { parseDate } from './engine'
@@ -43,6 +43,7 @@ describe('a clean set passes every check', () => {
     expect(reviewProblems(c)).toEqual([])
     expect(invisibleCards(c, today)).toEqual([])
     expect(blockCoverage(c, today)).toEqual([])
+    expect(freshnessProblems(c, '2026-12-20')).toEqual([])
   })
 })
 
@@ -260,5 +261,45 @@ describe('12. topics and kinds', () => {
   it('finds a topic with too few items and a duplicate topic id', () => {
     expect(taxonomyProblems(c, ['a', 'b'], good)).toContain('src/content/topics.json · b: only 0 cards and benefits (at least 3)')
     expect(taxonomyProblems(c, ['a', 'a'], good)).toContain('src/content/topics.json: duplicate topic id')
+  })
+})
+
+describe('13. freshness', () => {
+  const ent = (over: Partial<Entitlement> = {}): Entitlement => ({
+    id: 'kg', category: 'money', title: { en: 'k' }, valueHint: { en: 'v' }, who: { en: 'w' }, conditions: [], howTo: { en: 'h' },
+    appliesTo: { purposes: 'all' }, links: [], lastVerified: '2026-12-01', sources: ['https://example.org/k'], status: 'verified', ...over,
+  })
+
+  it('accepts a change that was checked the same day or later', () => {
+    const c = set({ tasks: at(NEW, task({ updatedOn: '2026-12-01', changeNote: { en: 'New amount.' } })), entitlements: at(OLD, ent({ updatedOn: '2026-11-30' })) })
+    expect(freshnessProblems(c, '2026-12-20')).toEqual([])
+  })
+
+  it('catches a bad date, a future date, an update after the check, and a note without a date', () => {
+    const c = set({
+      tasks: at(NEW, task({ id: 'bad', updatedOn: 'Dec 2026' }), task({ id: 'future', updatedOn: '2027-01-01', lastVerified: '2027-01-02' }), task({ id: 'late', updatedOn: '2026-12-10' }), task({ id: 'note', changeNote: { en: 'x' } }), task({ id: 'blank', updatedOn: '2026-12-01', changeNote: { en: ' ' } })),
+    })
+    expect(freshnessProblems(c, '2026-12-20')).toEqual([
+      `${NEW} · bad: updatedOn is not YYYY-MM-DD ("Dec 2026")`,
+      `${NEW} · future: updatedOn 2027-01-01 is in the future`,
+      `${NEW} · late: updatedOn 2026-12-10 is after lastVerified 2026-12-01 (a change must be checked the same day)`,
+      `${NEW} · note: changeNote without updatedOn`,
+      `${NEW} · blank: changeNote is empty`,
+    ])
+  })
+
+  it('checks terms, words and benefits too, including reviewBy', () => {
+    const c = set({
+      entitlements: at(OLD, ent({ updatedOn: '2026-12-09' }), ent({ id: 'hi', volatility: 'high' }), ent({ id: 'bad', reviewBy: 'soon' })),
+      terms: at('g.json', term({ updatedOn: '2026-12-09' })),
+      words: at('r.json', word({ changeNote: { en: 'x' } })),
+    })
+    expect(freshnessProblems(c, '2026-12-20')).toEqual([
+      `${OLD} · kg: updatedOn 2026-12-09 is after lastVerified 2026-12-01 (a change must be checked the same day)`,
+      `${OLD} · hi: volatility is high but reviewBy is missing`,
+      `${OLD} · bad: reviewBy is not YYYY-MM-DD ("soon")`,
+      `g.json · anmeldung: updatedOn 2026-12-09 is after lastVerified 2026-12-01 (a change must be checked the same day)`,
+      `r.json · moin: changeNote without updatedOn`,
+    ])
   })
 })

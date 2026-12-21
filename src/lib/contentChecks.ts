@@ -3,7 +3,7 @@
 // Used by content.test.ts (real content) and contentChecks.test.ts (seeded errors, to prove the checks catch them).
 import { dueDate, orderTasks, planTasks } from './engine'
 import { KINDS, type Taxonomy } from './taxonomy'
-import type { AppliesTo, Entitlement, Milestone, Profile, RegionalWord, Task, Term } from './types'
+import type { AppliesTo, ContentDates, Entitlement, Milestone, Profile, RegionalWord, Task, Term } from './types'
 
 export interface Located<T> {
   /** path shown in messages, e.g. 'src/content/tasks/b01-arrival.json' */
@@ -179,6 +179,31 @@ export function reviewProblems(c: ContentSet): string[] {
     if (reviewBy && !ISO_DATE.test(reviewBy)) out.push(`${where(l)}: reviewBy is not YYYY-MM-DD ("${reviewBy}")`)
     const asOf = l.item.choices?.asOf
     if (asOf && !ISO_DATE.test(asOf)) out.push(`${where(l)}: choices.asOf is not YYYY-MM-DD ("${asOf}")`)
+  }
+  return out
+}
+
+/** 13. updatedOn is a date, not in the future and not after lastVerified; changeNote needs updatedOn; on benefits, milestones, terms and words reviewBy and volatility are valid too (cards: check 9) */
+export function freshnessProblems(c: ContentSet, today: string): string[] {
+  const out: string[] = []
+  const all: Located<{ id: string; lastVerified: string } & ContentDates>[] = [
+    ...c.tasks, ...c.entitlements, ...c.milestones, ...c.terms, ...c.words,
+  ]
+  for (const l of all) {
+    const { updatedOn, changeNote, reviewBy, volatility, lastVerified } = l.item
+    if (updatedOn !== undefined) {
+      if (!ISO_DATE.test(updatedOn)) out.push(`${where(l)}: updatedOn is not YYYY-MM-DD ("${updatedOn}")`)
+      else {
+        if (updatedOn > today) out.push(`${where(l)}: updatedOn ${updatedOn} is in the future`)
+        if (ISO_DATE.test(lastVerified ?? '') && updatedOn > lastVerified) out.push(`${where(l)}: updatedOn ${updatedOn} is after lastVerified ${lastVerified} (a change must be checked the same day)`)
+      }
+    }
+    if (changeNote && updatedOn === undefined) out.push(`${where(l)}: changeNote without updatedOn`)
+    if (changeNote !== undefined && !changeNote.en?.trim()) out.push(`${where(l)}: changeNote is empty`)
+    // cards get these two checks in check 9
+    if (c.tasks.includes(l as Located<Task>)) continue
+    if (volatility === 'high' && !reviewBy) out.push(`${where(l)}: volatility is high but reviewBy is missing`)
+    if (reviewBy && !ISO_DATE.test(reviewBy)) out.push(`${where(l)}: reviewBy is not YYYY-MM-DD ("${reviewBy}")`)
   }
   return out
 }

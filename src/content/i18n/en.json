@@ -81,6 +81,7 @@
   "task.pros": "Good",
   "task.cons": "Watch out",
   "task.checked": "Checked against official sources on {date}.",
+  "task.updated": "Updated {date}.",
   "task.notFound": "This task doesn't exist any more.",
   "task.draftNote": "In review: we are still checking this against official sources.",
   "entitled.intro": "Money, discounts, courses and free help — picked for your status. Tap a card for details.",

@@ -6,7 +6,7 @@ import places from '../content/places.de.json'
 import { extraTaskFiles, extraTasks, scenario } from './content'
 import {
   blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
-  invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
+  freshnessProblems, invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
   type ContentSet, type Located,
 } from './contentChecks'
 import { taxonomy, topics } from './taxonomy'
@@ -65,6 +65,8 @@ describe('content checks (all files)', () => {
   it('11. every persona sees a card from each block that has cards', () => expect(blockCoverage(content, today)).toEqual([]))
   it('12. every card and benefit has a topic (cards also a kind)', () =>
     expect(taxonomyProblems(content, topics.map((x) => x.id), taxonomy)).toEqual([]))
+  it('13. updatedOn is a real date, not after lastVerified, and changeNote has an updatedOn', () =>
+    expect(freshnessProblems(content, todayIso)).toEqual([]))
 })
 
 describe('older content integrity', () => {
