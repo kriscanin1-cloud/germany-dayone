@@ -30,7 +30,7 @@ Live: https://kriscanin1-cloud.github.io/germany-dayone/ (GitHub Pages, base pat
 npm ci
 npm run dev            # http://localhost:5173/germany-dayone/
 npm run lint           # oxlint --deny-warnings — warnings fail CI
-npm test               # vitest, 203 tests in 23 files
+npm test               # vitest, 209 tests in 23 files
 npm run build          # tsc -b && vite build → dist/
 npm run content:stale  # content due for review (reviewBy or window by volatility); -- --ahead=14, -- --strict exits 1
 ```

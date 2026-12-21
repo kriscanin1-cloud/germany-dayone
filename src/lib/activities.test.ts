@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import places from '../content/places.de.json'
-import { activities, CATEGORIES, easterSunday, holidayDate, holidays, MAX_PER_CATEGORY, suggestions, upcomingHolidays } from './activities'
+import { activities, CATEGORIES, discoverProgress, easterSunday, holidayDate, holidays, MAX_PER_CATEGORY, suggestions, triedMilestone, upcomingHolidays } from './activities'
 import type { Profile } from './types'
 
 const berlin: Profile = { purpose: 'study', eu: false, arrival: '2026-11-25', state: 'DE-BE', cityId: 'berlin' }
@@ -91,5 +91,54 @@ describe('suggestions by category', () => {
     const after = suggestions(berlin, 's', [before[0].activity.id], nov25).food
     expect(after.map((x) => x.activity.id)).not.toContain(before[0].activity.id)
     expect(after).toHaveLength(before.length)
+  })
+})
+
+describe('discover progress', () => {
+  const total = (p: ReturnType<typeof discoverProgress>) => CATEGORIES.reduce((n, c) => n + p[c].total, 0)
+  const everywhere = (category: string) => activities.find((a) => !a.where && a.category === category)!
+
+  it('counts the ideas for the place, per category, with nothing tried at the start', () => {
+    const p = discoverProgress(berlin)
+    for (const c of CATEGORIES) expect(p[c].tried, c).toBe(0)
+    expect(total(p)).toBeGreaterThan(0)
+  })
+
+  it('counts a tried idea in its own category only', () => {
+    const idea = everywhere('routines')
+    const p = discoverProgress(berlin, [idea.id])
+    expect(p.routines.tried).toBe(1)
+    expect(CATEGORIES.filter((c) => p[c].tried > 0)).toEqual(['routines'])
+  })
+
+  it('ignores ids that are not ideas', () => {
+    const p = discoverProgress(berlin, ['no-such-idea'])
+    expect(CATEGORIES.every((c) => p[c].tried === 0)).toBe(true)
+  })
+
+  it('does not count what the taste rules out', () => {
+    expect(total(discoverProgress(berlin, [], [], { diet: 'halal' }))).toBeLessThan(total(discoverProgress(berlin)))
+  })
+
+  it('a removed idea leaves the goal, unless it was tried', () => {
+    const idea = everywhere('food')
+    const before = discoverProgress(berlin)
+    expect(discoverProgress(berlin, [], [idea.id]).food.total).toBe(before.food.total - 1)
+    const tried = discoverProgress(berlin, [idea.id], [idea.id])
+    expect(tried.food.total).toBe(before.food.total)
+    expect(tried.food.tried).toBe(1)
+  })
+})
+
+describe('tried milestones', () => {
+  it('stays quiet below 5 and names the highest step reached', () => {
+    expect(triedMilestone(0)).toBeUndefined()
+    expect(triedMilestone(4)).toBeUndefined()
+    expect(triedMilestone(5)).toBe(5)
+    expect(triedMilestone(9)).toBe(5)
+    expect(triedMilestone(10)).toBe(10)
+    expect(triedMilestone(24)).toBe(10)
+    expect(triedMilestone(25)).toBe(25)
+    expect(triedMilestone(400)).toBe(25)
   })
 })

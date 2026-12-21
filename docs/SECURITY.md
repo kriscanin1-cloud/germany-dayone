@@ -74,3 +74,8 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - Content check 13 validates the dates; seeded-error tests prove it catches bad values (A08).
 - `scripts/content-stale.mjs` still only reads JSON files in the repository: no writes, no network.
 
+## Changes 2026-12-21 (progress only in Discover)
+
+- New usage event `idea_tried` with `category` (one of five fixed ids) and `on` (true/false). Never the idea id, title or any text. It shows whether people use "I tried it" at all. Same anonymous-id rules as every other event; no schema change, no migration.
+- Progress per category is computed on the device from `saved.tried`; nothing new is stored or sent. No new dependencies, workflows, CSP or network changes.
+
