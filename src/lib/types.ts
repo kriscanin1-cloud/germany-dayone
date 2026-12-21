@@ -141,7 +141,7 @@ export interface Task extends ContentDates {
   /** content block 'B01' … 'B08', for grouping and checks */
   block?: string
   /**
-   * Must never be hidden by what a person said about their way of life (household, housing, driving, German level).
+   * Key step: shown with a "!" and never hidden by what a person said about their way of life (household, housing, driving, German level).
    * Only legal facts may hide it: purpose, citizenship, status, state, city. Set by the owner; content check 14 enforces it.
    */
   essential?: boolean

@@ -17,6 +17,7 @@ import { useDone } from '../lib/useDone'
 import type { ChoiceItem } from '../lib/types'
 import { CalendarButton } from '../components/CalendarButton'
 import { CheckedLine } from '../components/CheckedLine'
+import { KeyMark } from '../components/KeyMark'
 import { DoneDialog } from '../components/TaskRow'
 
 export function TaskDetail() {
@@ -71,7 +72,7 @@ export function TaskDetail() {
         {task.deadline.hard && <span className="text-alert">{t('task.legal')}</span>}
       </div>
       <h1 className={`mt-2 font-sign text-[30px] leading-tight font-bold ${done ? 'text-muted line-through' : ''}`}>
-        {task.title.en}
+        {task.essential && <KeyMark />}{task.title.en}
       </h1>
       <p className="mt-3 text-[17px]">{task.summary.en}</p>
       {task.deadline.note && <p className="mt-3 border-l-4 border-alert pl-3 text-sm">{task.deadline.note.en}</p>}

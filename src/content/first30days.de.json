@@ -11,6 +11,7 @@
   "tasks": [
     {
       "id": "health-insurance",
+      "essential": true,
       "category": "status",
       "title": {
         "en": "Make sure you have health insurance"
@@ -238,6 +239,7 @@
     },
     {
       "id": "anmeldung",
+      "essential": true,
       "category": "status",
       "title": {
         "en": "Register your address (Anmeldung)"
@@ -306,6 +308,7 @@
     },
     {
       "id": "residence-permit",
+      "essential": true,
       "category": "status",
       "title": {
         "en": "Apply for your residence permit before your visa ends"
@@ -921,6 +924,7 @@
     },
     {
       "id": "residence-permit-visa-free",
+      "essential": true,
       "category": "status",
       "title": {
         "en": "Apply for your residence permit within 90 days"
