@@ -146,6 +146,40 @@ export function eligibleActivities(
   return activities.filter((a) => !gone.has(a.id) && inPlace(a.where, p) && (!a.months || a.months.includes(month)) && allowed(a, taste))
 }
 
+export interface CategoryProgress {
+  tried: number
+  total: number
+}
+
+/**
+ * How much of Discover the person has tried, per category: ideas for their place that their taste allows.
+ * Season is ignored, so the goal does not move with the calendar. An idea they removed is not counted, unless they had tried it.
+ */
+export function discoverProgress(
+  p: Pick<Profile, 'state' | 'cityId'>,
+  tried: Iterable<string> = [],
+  removed: Iterable<string> = [],
+  taste: Portrait['taste'] = {},
+): Record<Category, CategoryProgress> {
+  const did = new Set(tried)
+  const gone = new Set(removed)
+  const out = Object.fromEntries(CATEGORIES.map((c) => [c, { tried: 0, total: 0 }])) as Record<Category, CategoryProgress>
+  for (const a of activities) {
+    if (!inPlace(a.where, p) || !allowed(a, taste) || (gone.has(a.id) && !did.has(a.id))) continue
+    out[a.category].total++
+    if (did.has(a.id)) out[a.category].tried++
+  }
+  return out
+}
+
+/** Steps at which Discover says a few kind words. */
+export const TRIED_MILESTONES = [5, 10, 25] as const
+
+/** The highest milestone reached, or nothing below the first one. */
+export function triedMilestone(n: number): (typeof TRIED_MILESTONES)[number] | undefined {
+  return [...TRIED_MILESTONES].reverse().find((m) => n >= m)
+}
+
 export interface Suggestion {
   activity: Activity
   reasons: Reason[]

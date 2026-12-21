@@ -4,7 +4,7 @@ import { GuideGroup } from '../components/GuideGroup'
 import { DoneDialog, TaskRow } from '../components/TaskRow'
 import { FeedbackCard } from '../components/FeedbackCard'
 import { SearchField } from '../components/SearchField'
-import { CATEGORIES, eligibleActivities, suggestions, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
+import { activities, CATEGORIES, discoverProgress, eligibleActivities, suggestions, triedMilestone, upcomingHolidays, type Category, type DatedHoliday, type Suggestion } from '../lib/activities'
 import { sampleProfile } from '../lib/sample'
 import { track } from '../lib/analytics'
 import { cities, scenario, SHOW_DRAFTS } from '../lib/content'
@@ -83,8 +83,12 @@ export function Timeline({ view }: { view: 'todo' | 'discover' }) {
 
   // the plan counts what the person has to do; guides (rules, rights, tips) are good to know, not a task
   const { actions, guides } = useMemo(() => splitByKind(plan, taxonomy), [plan])
-  const doneCount = actions.filter((p) => p.done).length
   const tried = new Set(saved.tried ?? [])
+  const progress = useMemo(
+    () => (view === 'discover' ? discoverProgress(profile, saved.tried, saved.removed, saved.taste) : null),
+    [view, profile, saved.tried, saved.removed, saved.taste],
+  )
+  const milestone = triedMilestone(tried.size)
 
   // ?cat= (Discover category) and ?q= (the filter box) live in the address, so Back returns to the same place
   const [params, setParams] = useSearchParams()
@@ -120,11 +124,15 @@ export function Timeline({ view }: { view: 'todo' | 'discover' }) {
   const cat: Category = CATEGORIES.find((c) => c === params.get('cat')) ?? 'food'
 
   const persist = (change: (s: Saved) => Saved) => setSaved(update(change))
-  const toggleTried = (id: string) =>
+  const toggleTried = (id: string) => {
+    // category and on/off only, never the idea itself: tells us whether people use "I tried it" at all
+    const category = activities.find((a) => a.id === id)?.category
+    if (category) track('idea_tried', { category, on: !tried.has(id) })
     persist((s) => {
       const cur = s.tried ?? []
       return { ...s, tried: cur.includes(id) ? cur.filter((x) => x !== id) : [...cur, id] }
     })
+  }
   const remove = (id: string) => persist((s) => ({ ...s, removed: [...new Set([...(s.removed ?? []), id])] }))
 
   return (
@@ -170,13 +178,6 @@ export function Timeline({ view }: { view: 'todo' | 'discover' }) {
           </p>
         )}
       </div>
-      <div className="mt-5">
-        <p className="text-sm text-muted">{t('timeline.progress', { done: String(doneCount), total: String(actions.length) })}</p>
-        <div className="mt-1.5 h-2 bg-concrete">
-          <div className="h-2 bg-ink" style={{ width: `${actions.length ? (doneCount / actions.length) * 100 : 0}%` }} />
-        </div>
-      </div>
-
       {weeks.map((week) => {
         const tasks = shownActions.filter((p) => p.week === week)
         const guideRows = shownGuides.filter((p) => p.week === week)
@@ -270,6 +271,7 @@ export function Timeline({ view }: { view: 'todo' | 'discover' }) {
           <p className="mt-4 text-muted">
             {t('discover.intro')} <span className="font-semibold text-ink">{t('discover.tried', { n: String(tried.size) })}</span>
           </p>
+          {milestone && <p className="mt-1 text-sm font-semibold">{t(`discover.m${milestone}`)}</p>}
           <div className="mt-4">
             <SearchField value={q} onChange={setQ} label={t('search.ideasPh')} placeholder={t('search.ideasPh')} />
           </div>
@@ -391,6 +393,16 @@ export function Timeline({ view }: { view: 'todo' | 'discover' }) {
               ))}
             </div>
             <p className="mt-3 text-sm text-muted">{t(`cat.${cat}.intro`)}</p>
+            {progress && progress[cat].total > 0 && (
+              <div className="mt-2">
+                <p className="text-sm font-semibold">
+                  {t('discover.catProgress', { tried: String(progress[cat].tried), total: String(progress[cat].total) })}
+                </p>
+                <div className="mt-1 h-2 bg-concrete">
+                  <div className="h-2 bg-ink" style={{ width: `${(progress[cat].tried / progress[cat].total) * 100}%` }} />
+                </div>
+              </div>
+            )}
             <ul className="mt-3 space-y-2">
               {fun[cat].map((sug) => (
                 <ActivityCard
