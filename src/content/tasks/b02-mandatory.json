@@ -1063,6 +1063,12 @@
     },
     {
       "id": "kita-application",
+      "parkUnless": {
+        "childAges": [
+          "baby",
+          "kita"
+        ]
+      },
       "category": "people",
       "title": {
         "en": "Apply for a Kita place"
@@ -1129,6 +1135,12 @@
     },
     {
       "id": "school-enrolment",
+      "parkUnless": {
+        "childAges": [
+          "kita",
+          "school"
+        ]
+      },
       "category": "people",
       "title": {
         "en": "Enrol your child in school"
@@ -1750,6 +1762,172 @@
         "https://www.service.bremen.de/dienstleistungen/zulassung-zum-integrationskurs-beantragen-182985"
       ],
       "status": "verified"
+    },
+    {
+      "id": "family-insurance",
+      "category": "money",
+      "title": {
+        "en": "Check if your family can use your health insurance for free"
+      },
+      "summary": {
+        "en": "In the statutory health insurance, a spouse and children can be insured at no extra cost (Familienversicherung) if they have no or only a low income and are not insured another way."
+      },
+      "why": {
+        "en": "It can save a second monthly premium. There is no fee and no deadline, so ask early."
+      },
+      "steps": [
+        {
+          "en": "Check that the insured person is in the statutory insurance and that your family lives in Germany."
+        },
+        {
+          "en": "Ask for the family insurance form, or apply online or in person.",
+          "where": {
+            "en": "The statutory health insurer (Krankenkasse) of the insured person"
+          }
+        },
+        {
+          "en": "Send proof of income if your partner is not insured in the statutory system, for example a recent pay slip or tax assessment."
+        }
+      ],
+      "documents": [
+        {
+          "en": "Insurance details of the insured person"
+        },
+        {
+          "en": "Pay slip or tax assessment of your partner, if asked"
+        },
+        {
+          "en": "For children aged 23 or older: proof of school or study"
+        }
+      ],
+      "tips": [
+        {
+          "en": "Children are usually covered up to 18, up to 23 if they are not working, and up to 25 while in school or study."
+        },
+        {
+          "en": "The income limit is set by law each year. Ask your insurer for the current figure."
+        },
+        {
+          "en": "A partner who is privately insured or in full-time self-employment usually cannot be covered this way."
+        }
+      ],
+      "next": [],
+      "terms": [],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [
+        "health-insurance"
+      ],
+      "appliesTo": {
+        "purposes": "all",
+        "anyOf": [
+          {
+            "purposes": "all",
+            "match": {
+              "household": [
+                "partner",
+                "children"
+              ]
+            }
+          },
+          {
+            "purposes": [
+              "family"
+            ]
+          }
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Family insurance: official service description"
+          },
+          "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99134042017000",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99134042017000"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "family-work-rights",
+      "category": "status",
+      "title": {
+        "en": "Check whether you may work as a family member"
+      },
+      "summary": {
+        "en": "If you join an EU citizen or a skilled worker with a residence permit, you may take any job as soon as your own residence permit is issued."
+      },
+      "why": {
+        "en": "You need no separate work permit, so you can start looking for a job as soon as you have the permit."
+      },
+      "steps": [
+        {
+          "en": "Apply for your residence permit before your visa ends, and book the appointment early: waiting lists are long.",
+          "where": {
+            "en": "Local foreigners authority (Ausländerbehörde)"
+          }
+        },
+        {
+          "en": "Once the permit is issued, you may work in Germany without restrictions."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Other family situations can differ, for example when the person you join has a different kind of permit. Ask the foreigners authority if you are unsure."
+        }
+      ],
+      "next": [],
+      "terms": [],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 30,
+        "hard": false
+      },
+      "dependsOn": [
+        "residence-permit"
+      ],
+      "appliesTo": {
+        "purposes": [
+          "family"
+        ]
+      },
+      "parkWhen": {
+        "familyWho": [
+          "parent"
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Make it in Germany: spouses joining non-EU citizens"
+          },
+          "url": "https://www.make-it-in-germany.com/en/visa-recognition/family-reunification/spouses-joining-non-eu-citizens",
+          "official": true
+        },
+        {
+          "label": {
+            "en": "Make it in Germany: spouses of EU citizens"
+          },
+          "url": "https://www.make-it-in-germany.com/en/living-in-germany/family-reunification/spouses-eu-citizens/",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://www.make-it-in-germany.com/en/visa-recognition/family-reunification/spouses-joining-non-eu-citizens",
+        "https://www.make-it-in-germany.com/en/living-in-germany/family-reunification/spouses-eu-citizens/"
+      ],
+      "status": "draft"
     }
   ]
 }

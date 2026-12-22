@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-v4",
-  "note": "Question ids and option ids are stable keys in the database. Never reuse an id for a different meaning: add a new id and bump the version. v3 replaced `eu` (yes/no) with `citizenship` (eu/best_friend/other); old answers are migrated in questionnaire.ts. v4 dropped `german_level` (no card used it) and added four device-only questions: `contract`, `degree` (work, Opportunity Card), `study_stage`, `admission` (study). They only decide which cards are parked (`parkWhen`), never which are essential.",
+  "version": "2026-12-v5",
+  "note": "Question ids and option ids are stable keys in the database. Never reuse an id for a different meaning: add a new id and bump the version. v3 replaced `eu` (yes/no) with `citizenship` (eu/best_friend/other); old answers are migrated in questionnaire.ts. v4 dropped `german_level` (no card used it) and added four device-only questions: `contract`, `degree` (work, Opportunity Card), `study_stage`, `admission` (study). They only decide which cards are parked (`parkWhen`), never which are essential. v5 added `family_who` (family) and `children_ages` (anyone moving with children), device only, to park the cards that do not fit.",
   "parts": [
     {
       "id": "plan",
@@ -276,6 +276,38 @@
       }
     },
     {
+      "id": "children_ages",
+      "part": "plan",
+      "type": "multi",
+      "required": true,
+      "showIf": {
+        "question": "household",
+        "in": [
+          "children"
+        ]
+      },
+      "text": "How old are your children?",
+      "help": "Pick every age group that fits.",
+      "options": [
+        {
+          "id": "baby",
+          "label": "Under 3"
+        },
+        {
+          "id": "kita",
+          "label": "3 to 5"
+        },
+        {
+          "id": "school",
+          "label": "6 to 17"
+        }
+      ],
+      "storage": {
+        "device": "exact",
+        "server": "none"
+      }
+    },
+    {
       "id": "drives",
       "part": "plan",
       "type": "single",
@@ -438,6 +470,41 @@
         {
           "id": "no",
           "label": "Not yet"
+        }
+      ],
+      "storage": {
+        "device": "exact",
+        "server": "none"
+      }
+    },
+    {
+      "id": "family_who",
+      "part": "plan",
+      "type": "single",
+      "required": true,
+      "showIf": {
+        "question": "purpose",
+        "in": [
+          "family"
+        ]
+      },
+      "text": "Who are you joining?",
+      "options": [
+        {
+          "id": "partner_de",
+          "label": "My partner, a German or EU citizen"
+        },
+        {
+          "id": "partner_permit",
+          "label": "My partner, who lives here on a residence permit"
+        },
+        {
+          "id": "parent",
+          "label": "My parent or parents"
+        },
+        {
+          "id": "other",
+          "label": "Someone else"
         }
       ],
       "storage": {

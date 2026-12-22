@@ -135,13 +135,28 @@ describe('questionnaire logic', () => {
     expect([w.contract, w.degree]).toEqual(['signed', 'in_progress'])
   })
 
-  it('no path asks more than 10 questions with answer options, and no more than 13 screens', () => {
+  it('asks the family question on the family branch, and the children question only when children come along', () => {
+    const ids = (a: Answers) => visibleQuestions(a).map((x) => x.id)
+    expect(ids({ purpose: 'family' })).toContain('family_who')
+    expect(ids({ purpose: 'work' })).not.toContain('family_who')
+    expect(ids({ household: 'children' })).toContain('children_ages')
+    expect(ids({ household: 'alone' })).not.toContain('children_ages')
+    const p = toProfile({ ...base, purpose: 'family', family_who: 'parent', household: 'children', children_ages: ['baby', 'school'] })
+    expect([p.familyWho, p.childAges]).toEqual(['parent', ['baby', 'school']])
+    // answers of a branch that is not shown do not leak into the profile
+    const q2 = toProfile({ ...base, purpose: 'work', family_who: 'parent', household: 'alone', children_ages: ['baby'] })
+    expect([q2.familyWho, q2.childAges]).toEqual([undefined, undefined])
+  })
+
+  it('no path asks more than 10 questions with answer options, and no more than 14 screens', () => {
     for (const purpose of ['work', 'study', 'chancenkarte', 'family', 'other'])
-      for (const citizenship of ['eu', 'other']) {
-        const shown = visibleQuestions({ purpose, citizenship, status: 'national_visa', housing: 'moved_in' })
-        expect(shown.filter((x) => x.type === 'single').length, `${purpose}/${citizenship}`).toBeLessThanOrEqual(10)
-        expect(shown.length, `${purpose}/${citizenship}`).toBeLessThanOrEqual(13)
-      }
+      for (const citizenship of ['eu', 'other'])
+        for (const household of ['alone', 'children']) {
+          const shown = visibleQuestions({ purpose, citizenship, status: 'national_visa', housing: 'moved_in', household })
+          const where = `${purpose}/${citizenship}/${household}`
+          expect(shown.filter((x) => x.type === 'single' || x.type === 'multi').length, where).toBeLessThanOrEqual(10)
+          expect(shown.length, where).toBeLessThanOrEqual(14)
+        }
   })
 
   it('does not ask for German level any more', () => {
