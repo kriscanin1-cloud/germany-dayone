@@ -93,4 +93,4 @@ The consent text, the privacy note and the legal basis for anonymous usage event
 ## v5 (22 Dec 2026): family branch
 - `family_who` for purpose = family, `children_ages` for everyone who moves with children (both device only). The A1 question was dropped: A1 is a visa-stage rule with many exceptions (for example no proof for family of skilled workers), so the "not in Germany yet" status is enough.
 - `parkUnless` on `kita-application` (shown to under 6) and `school-enrolment` (shown to 3 and up). Both stay searchable.
-- Two new cards, **draft** until the owner publishes them: `family-insurance` (Familienversicherung, source: Bundesverwaltung service description) and `family-work-rights` (source: Make it in Germany). Sources were opened and compared on 22 Dec.
+- Two new cards, published on 22 Dec after the owner read them: `family-insurance` (Familienversicherung, source: Bundesverwaltung service description) and `family-work-rights` (source: Make it in Germany). Sources were opened and compared on 22 Dec.

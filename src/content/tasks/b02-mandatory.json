@@ -1854,7 +1854,7 @@
       "sources": [
         "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99134042017000"
       ],
-      "status": "draft"
+      "status": "verified"
     },
     {
       "id": "family-work-rights",
@@ -1927,7 +1927,7 @@
         "https://www.make-it-in-germany.com/en/visa-recognition/family-reunification/spouses-joining-non-eu-citizens",
         "https://www.make-it-in-germany.com/en/living-in-germany/family-reunification/spouses-eu-citizens/"
       ],
-      "status": "draft"
+      "status": "verified"
     }
   ]
 }
