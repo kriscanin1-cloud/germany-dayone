@@ -126,6 +126,7 @@ export function toProfile(input: Answers): Profile {
     studyStage: get('study_stage'),
     admission: get('admission'),
     familyWho: get('family_who'),
+    trainingKind: get('training_kind'),
     childAges: shown.has('children_ages') && Array.isArray(answers.children_ages) ? answers.children_ages.filter((x) => typeof x === 'string') : undefined,
   }
 }

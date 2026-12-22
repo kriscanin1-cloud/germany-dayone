@@ -13,7 +13,7 @@ const card = (over: Partial<Task> = {}): Task => ({
 describe('the answer grid', () => {
   const grid = profileGrid()
   it('covers every purpose, citizenship group and status, and profiles with answers missing', () => {
-    expect(new Set(grid.map((p) => p.purpose)).size).toBe(5)
+    expect(new Set(grid.map((p) => p.purpose)).size).toBe(6)
     expect(new Set(grid.map((p) => p.citizenship))).toEqual(new Set(['eu', 'best_friend', 'other']))
     expect(new Set(grid.map((p) => p.status).filter(Boolean)).size).toBe(11)
     expect(grid.some((p) => p.household === undefined && p.housing === undefined && p.drives === undefined)).toBe(true)

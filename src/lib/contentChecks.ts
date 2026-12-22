@@ -31,7 +31,7 @@ export interface Persona {
 }
 
 const arrival = '2026-10-01'
-/** P1–P6. P7–P9 are postponed by the owner. All arrive on the same day so due dates compare. */
+/** P1–P7. P8–P9 are postponed by the owner. All arrive on the same day so due dates compare. */
 export const PERSONAS: Persona[] = [
   { name: 'P1 non-EU student', profile: { purpose: 'study', eu: false, citizenship: 'other', status: 'national_visa', state: 'DE-BE', cityId: 'berlin', arrival } },
   { name: 'P2 EU student', profile: { purpose: 'study', eu: true, citizenship: 'eu', state: 'DE-BY', cityId: 'muenchen', arrival } },
@@ -39,6 +39,7 @@ export const PERSONAS: Persona[] = [
   { name: 'P4 Opportunity Card', profile: { purpose: 'chancenkarte', eu: false, citizenship: 'other', status: 'chancenkarte', state: 'DE-SN', cityId: 'leipzig', arrival } },
   { name: 'P5 EU worker', profile: { purpose: 'work', eu: true, citizenship: 'eu', state: 'DE-NW', cityId: 'duesseldorf', arrival } },
   { name: 'P6 family', profile: { purpose: 'family', eu: false, citizenship: 'other', status: 'national_visa', household: 'children', state: 'DE-BY', cityId: 'muenchen', arrival } },
+  { name: 'P7 training or exchange', profile: { purpose: 'training', eu: false, citizenship: 'other', status: 'national_visa', state: 'DE-SN', cityId: 'leipzig', arrival } },
 ]
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
@@ -230,7 +231,7 @@ export function essentialProblems(c: ContentSet): string[] {
 /** question id for each answer that may park a card */
 const PARK_QUESTIONS: Record<string, string> = {
   household: 'household', housing: 'housing', drives: 'drives', contract: 'contract', degree: 'degree', studyStage: 'study_stage', admission: 'admission',
-  familyWho: 'family_who', childAges: 'children_ages',
+  familyWho: 'family_who', childAges: 'children_ages', trainingKind: 'training_kind',
 }
 
 /** 15. parkWhen / parkUnless name real answers and real options, and never sit on an essential card */

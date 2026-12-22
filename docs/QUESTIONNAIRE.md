@@ -1,6 +1,6 @@
 # Questionnaire and data flow
 
-Source of truth: `src/content/questionnaire.json` (version `2026-12-v5`).
+Source of truth: `src/content/questionnaire.json` (version `2026-12-v6`).
 Database: `supabase/migrations/` (run in order; see README).
 Research behind v3: the "Steps by status" table (20 steps × 8 statuses, with sources).
 
@@ -10,7 +10,7 @@ Only the **Your plan** part is enabled (~1–2 minutes). Answers are picked, the
 
 | # | Question | Shown to | Notes |
 |---|---|---|---|
-| 1 | Why are you moving to Germany? | everyone | study · job · job search (Opportunity Card) · family · something else (free text) |
+| 1 | Why are you moving to Germany? | everyone | study · job · job search (Opportunity Card) · family · train or exchange · something else (free text) |
 | 2 | Which passport do you hold? | everyone | `eu` EU/EEA/Swiss · `best_friend` § 41 AufenthV countries (AU, CA, IL, JP, NZ, KR, UK, US) · `other`. Replaces v2 `eu: yes/no` (old answers migrated) |
 | 3 | Current residence status | non-EU | as in v2 |
 | 4 | When does your visa or permit end? | status = D visa, Opportunity Card, residence permit, Blue Card | optional; **device only**; permit deadline = end − 42 days |
@@ -26,7 +26,8 @@ Only the **Your plan** part is enabled (~1–2 minutes). Answers are picked, the
 | 14 | Do you have your place at the university? | purpose = study | yes · applied · not yet. **Device only**; parks enrolment, semester fee and insurance proof while "not yet" |
 | 15 | Who are you joining? | purpose = family | partner German/EU · partner with a residence permit · parent · someone else. **Device only**; parks the "may I work" card for children joining a parent |
 | 16 | How old are your children? | household = children (any purpose) | under 3 · 3 to 5 · 6 to 17 (several). **Device only**; shows the Kita card to under 6, the school card to 3 and up |
-| 17 | Already done | everyone | pre-ticks tasks |
+| 17 | What will you do? | purpose = train or exchange | Ausbildung · au pair · volunteer service · language course. **Device only**; shows the card of that kind and parks the others |
+| 18 | Already done | everyone | pre-ticks tasks |
 
 `showIf` takes a list (`{question, in: [...]}`) and chains: a follow-up of a hidden question is hidden too.
 
@@ -94,3 +95,9 @@ The consent text, the privacy note and the legal basis for anonymous usage event
 - `family_who` for purpose = family, `children_ages` for everyone who moves with children (both device only). The A1 question was dropped: A1 is a visa-stage rule with many exceptions (for example no proof for family of skilled workers), so the "not in Germany yet" status is enough.
 - `parkUnless` on `kita-application` (shown to under 6) and `school-enrolment` (shown to 3 and up). Both stay searchable.
 - Two new cards, published on 22 Dec after the owner read them: `family-insurance` (Familienversicherung, source: Bundesverwaltung service description) and `family-work-rights` (source: Make it in Germany). Sources were opened and compared on 22 Dec.
+
+## v6 (22 Dec 2026): training and exchange branch
+- New purpose `training` (Ausbildung, au pair, volunteer service, language course) and the device-only question `training_kind`. The server stores `purpose` as free text up to 32 characters, so there is no migration; `situations` rows simply get the new value.
+- Four **draft** cards, each parked (`parkUnless`) for the other three kinds: `trainee-permit-rules`, `au-pair-rules`, `language-course-rules`, `volunteer-insurance`. Sources were opened and compared on 22 Dec. The au pair card has high volatility (pocket money and hours) and a review date of 5 Jan 2027.
+- Cards that list their purposes explicitly (for example the employment cards for `work`) do not include `training` yet; cards for `all` purposes do. Adding `training` to more lists is a content decision for each card.
+- Persona P7 (training, non-EU) added to the content checks.

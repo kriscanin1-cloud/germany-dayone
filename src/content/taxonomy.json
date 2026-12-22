@@ -6,6 +6,22 @@
       "topic": "money-health",
       "kind": "action"
     },
+    "trainee-permit-rules": {
+      "topic": "papers",
+      "kind": "guide"
+    },
+    "au-pair-rules": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
+    "language-course-rules": {
+      "topic": "papers",
+      "kind": "guide"
+    },
+    "volunteer-insurance": {
+      "topic": "money-health",
+      "kind": "guide"
+    },
     "family-insurance": {
       "topic": "money-health",
       "kind": "action"

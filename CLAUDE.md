@@ -30,7 +30,7 @@ Live: https://kriscanin1-cloud.github.io/germany-dayone/ (GitHub Pages, base pat
 npm ci
 npm run dev            # http://localhost:5173/germany-dayone/
 npm run lint           # oxlint --deny-warnings — warnings fail CI
-npm test               # vitest, 259 tests in 26 files
+npm test               # vitest, 264 tests in 27 files
 npm run build          # tsc -b && vite build → dist/
 npm run content:stale  # content due for review (reviewBy or window by volatility); -- --ahead=14, -- --strict exits 1
 ```
@@ -43,7 +43,7 @@ Run **lint + test + build** before every push. CI (`ci.yml` on PRs, `deploy.yml`
 - `src/content/topics.json` (10 topics) + `src/content/taxonomy.json` (topic and kind per card id, topic per benefit id) + `src/lib/taxonomy.ts`. `scripts/suggest-taxonomy.mjs` proposes them (rules inside; `--write` rewrites taxonomy.json). A new card or benefit needs an entry or check 12 fails. Kind `guide` = rules and tips, `action` = something to do.
 - `src/lib/search.ts` (pure: index, AND search, weights, umlauts) + `searchIndex.ts` (what the app-wide search covers) + `text.ts` (`fold`). Screen `/search`; filters in Plan and Discover use the same engine. Never put the query in `track()` props.
 - `essential: true` on a card (set only by the owner) = a key step: shown with a red "!" (`components/KeyMark.tsx`), and only legal facts (purpose, citizenship, status, state, city) may hide it, never `match` answers (household, housing, driving). Check 14 enforces it; `src/lib/essential.ts` + `essential.test.ts` prove it over every combination of answers. Any future "hide what is not for me" layer must skip essential cards.
-- `parkWhen` on a card (e.g. `{ "contract": ["looking"] }`) = parked when an answer says so: the card moves to the closed group "Not for you right now (N)" on the plan; it stays searchable and openable, is not counted, not in the calendar, blocks nothing. `parkUnless` is the other way round (parked when the question is answered and none of the listed options is among the answers; used for children's ages). Never on an essential card (check 15). `isParked()` and `planTasks(..., { parked: true })` in `engine.ts`; branch answers (`contract`, `degree`, `study_stage`, `admission`, `family_who`, `children_ages`) are device-only.
+- `parkWhen` on a card (e.g. `{ "contract": ["looking"] }`) = parked when an answer says so: the card moves to the closed group "Not for you right now (N)" on the plan; it stays searchable and openable, is not counted, not in the calendar, blocks nothing. `parkUnless` is the other way round (parked when the question is answered and none of the listed options is among the answers; used for children's ages). Never on an essential card (check 15). `isParked()` and `planTasks(..., { parked: true })` in `engine.ts`; branch answers (`contract`, `degree`, `study_stage`, `admission`, `family_who`, `children_ages`, `training_kind`) are device-only.
 - `src/lib/taskView.ts` (+ `taskFixture.ts`, tests only): what the task card shows, as pure functions.
 - `src/lib/ics.ts` (pure iCalendar writer: escaping, folding, alarms) + `calendar.ts` (which steps and dates become events) + `download.ts` (plain file download; the share sheet was dropped: on iPhone it offers WhatsApp and Files, not Calendar) + `components/CalendarButton.tsx`. The file is built on the device; nothing is sent. Download on iPhone from the installed app still to be confirmed by the owner.
 - `src/lib/storage.ts`: everything in `localStorage`, validated on load by `sanitize()`.

@@ -226,7 +226,7 @@ describe('11. block coverage', () => {
   it('finds personas that see nothing from a block, and skips blocks with no cards', () => {
     const c = set({ tasks: at(NEW, task({ id: 'eu-only', block: 'B02', appliesTo: { purposes: 'all', euCitizen: true } })) })
     const out = blockCoverage(c, today)
-    expect(out).toHaveLength(4)
+    expect(out).toHaveLength(5)
     expect(out.every((m) => m.startsWith(`${NEW} · block B02: P`))).toBe(true)
     expect(out.join('\n')).toContain('P1 non-EU student')
     expect(out.join('\n')).not.toContain('P2 EU student')
