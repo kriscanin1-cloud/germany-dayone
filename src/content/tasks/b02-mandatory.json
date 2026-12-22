@@ -70,6 +70,7 @@
     },
     {
       "id": "student-insurance-proof",
+      "parkWhen": {"admission": ["no"]},
       "category": "status",
       "title": {
         "en": "Send your health insurance proof to the university"
@@ -148,6 +149,7 @@
     },
     {
       "id": "semester-fee",
+      "parkWhen": {"admission": ["no"]},
       "category": "money",
       "title": {
         "en": "Pay the semester fee on time"
@@ -212,6 +214,7 @@
     },
     {
       "id": "tax-class-check",
+      "parkWhen": {"contract": ["looking"]},
       "category": "money",
       "title": {
         "en": "Check your tax class on your payslip"
@@ -413,6 +416,7 @@
     },
     {
       "id": "employment-contract-check",
+      "parkWhen": {"contract": ["looking"]},
       "category": "status",
       "title": {
         "en": "Check your written employment terms"
@@ -485,6 +489,7 @@
     },
     {
       "id": "probation-notice",
+      "parkWhen": {"contract": ["looking"]},
       "category": "status",
       "title": {
         "en": "Know your probation period"
@@ -650,6 +655,7 @@
     },
     {
       "id": "payslip-check",
+      "parkWhen": {"contract": ["looking"]},
       "category": "money",
       "title": {
         "en": "Read your first payslip"
@@ -989,6 +995,7 @@
     },
     {
       "id": "recognition-of-qualifications",
+      "parkWhen": {"degree": ["done", "not_needed"]},
       "category": "status",
       "title": {
         "en": "Get your qualification recognised"
@@ -1183,6 +1190,7 @@
     },
     {
       "id": "studienkolleg-check",
+      "parkWhen": {"studyStage": ["phd", "exchange"]},
       "category": "status",
       "title": {
         "en": "Check if you need a Studienkolleg"

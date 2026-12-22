@@ -97,7 +97,6 @@ describe('questionnaire logic', () => {
     drives: 'maybe',
     place: { state: 'DE-SN', cityId: 'leipzig' },
     household: 'alone',
-    german_level: 'basic',
     done_already: ['sim-card'],
   }
 
@@ -119,6 +118,34 @@ describe('questionnaire logic', () => {
   it('asks the move-in date only if there is a home', () => {
     expect(visibleQuestions({ housing: 'soon' }).map((x) => x.id)).toContain('move_in')
     expect(visibleQuestions({ housing: 'searching' }).map((x) => x.id)).not.toContain('move_in')
+  })
+
+  it('asks the work and study follow-ups only on their branch, and keeps them out of other profiles', () => {
+    const ids = (a: Answers) => visibleQuestions(a).map((x) => x.id)
+    expect(ids({ purpose: 'work' })).toEqual(expect.arrayContaining(['contract', 'degree']))
+    expect(ids({ purpose: 'work' })).not.toEqual(expect.arrayContaining(['study_stage']))
+    expect(ids({ purpose: 'chancenkarte' })).toContain('degree')
+    expect(ids({ purpose: 'chancenkarte' })).not.toContain('contract')
+    expect(ids({ purpose: 'study' })).toEqual(expect.arrayContaining(['study_stage', 'admission']))
+    expect(ids({ purpose: 'family' })).not.toEqual(expect.arrayContaining(['contract']))
+    // an answer from another branch does not leak into the profile
+    const p = toProfile({ ...base, purpose: 'family', contract: 'looking', study_stage: 'phd' })
+    expect([p.contract, p.studyStage, p.degree, p.admission]).toEqual([undefined, undefined, undefined, undefined])
+    const w = toProfile({ ...base, purpose: 'work', contract: 'signed', degree: 'in_progress' })
+    expect([w.contract, w.degree]).toEqual(['signed', 'in_progress'])
+  })
+
+  it('no path asks more than 10 questions with answer options, and no more than 13 screens', () => {
+    for (const purpose of ['work', 'study', 'chancenkarte', 'family', 'other'])
+      for (const citizenship of ['eu', 'other']) {
+        const shown = visibleQuestions({ purpose, citizenship, status: 'national_visa', housing: 'moved_in' })
+        expect(shown.filter((x) => x.type === 'single').length, `${purpose}/${citizenship}`).toBeLessThanOrEqual(10)
+        expect(shown.length, `${purpose}/${citizenship}`).toBeLessThanOrEqual(13)
+      }
+  })
+
+  it('does not ask for German level any more', () => {
+    expect(q.questions.some((x) => x.id === 'german_level')).toBe(false)
   })
 
   it('migrates v2 answers', () => {

@@ -605,6 +605,7 @@
     },
     {
       "id": "deutschlandticket-job",
+      "parkWhen": {"contract": ["looking"]},
       "category": "money",
       "title": {
         "en": "Ask your employer for a Deutschlandticket as a job ticket"

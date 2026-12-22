@@ -92,21 +92,34 @@ export function orderTasks(tasks: Task[], sortKey: (t: Task) => number = (t) => 
   return out
 }
 
+/** True if an answer parks this card (see `Task.parkWhen`). Never true for an essential card. */
+export function isParked(task: Task, p: Profile): boolean {
+  if (task.essential || !task.parkWhen) return false
+  return Object.entries(task.parkWhen).some(([field, values]) => {
+    const v = p[field as keyof Profile]
+    return typeof v === 'string' && (values ?? []).includes(v)
+  })
+}
+
 export interface PlanOptions {
   today?: Date
   showDrafts?: boolean
+  /** true = only the parked cards ("Not for you right now"); default = the plan without them */
+  parked?: boolean
 }
 
 export function planTasks(
   tasks: Task[],
   profile: Profile,
   doneIds: Iterable<string>,
-  { today = new Date(), showDrafts = false }: PlanOptions = {},
+  { today = new Date(), showDrafts = false, parked = false }: PlanOptions = {},
 ): PlannedTask[] {
   const done = new Set(doneIds)
   const arrival = parseDate(profile.arrival)
-  const visible = tasks.filter((t) => (showDrafts || t.status === 'verified') && applies(t.appliesTo, profile))
-  const visibleIds = new Set(visible.map((t) => t.id))
+  const matching = tasks.filter((t) => (showDrafts || t.status === 'verified') && applies(t.appliesTo, profile))
+  const visible = matching.filter((t) => isParked(t, profile) === parked)
+  // a parked card never blocks another one
+  const visibleIds = new Set(matching.filter((t) => !isParked(t, profile)).map((t) => t.id))
   const dues = new Map(visible.map((t) => [t.id, dueDate(t, profile)]))
   return orderTasks(visible, (t) => dues.get(t.id)!.getTime()).map((task) => {
     const due = dues.get(task.id)!

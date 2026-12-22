@@ -117,11 +117,14 @@ export function toProfile(input: Answers): Profile {
     state: place.state,
     cityId: place.cityId,
     household: get('household'),
-    germanLevel: get('german_level'),
     housing: get('housing'),
     moveIn: get('move_in'),
     visaEnd: get('visa_end'),
     drives: get('drives'),
+    contract: get('contract'),
+    degree: get('degree'),
+    studyStage: get('study_stage'),
+    admission: get('admission'),
   }
 }
 
@@ -147,7 +150,6 @@ export function toSituation(answers: Answers, withResearch = false) {
     arrival_month: p.arrival.slice(0, 7),
     household: p.household ?? null,
     housing: p.housing ?? null,
-    german_level: p.germanLevel ?? null,
     drives: p.drives ?? null,
     done_already: doneFromAnswers(answers),
     research: withResearch

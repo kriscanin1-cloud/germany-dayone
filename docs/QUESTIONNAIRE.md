@@ -1,6 +1,6 @@
 # Questionnaire and data flow
 
-Source of truth: `src/content/questionnaire.json` (version `2026-11-v3`).
+Source of truth: `src/content/questionnaire.json` (version `2026-12-v4`).
 Database: `supabase/migrations/` (run in order; see README).
 Research behind v3: the "Steps by status" table (20 steps × 8 statuses, with sources).
 
@@ -20,8 +20,11 @@ Only the **Your plan** part is enabled (~1–2 minutes). Answers are picked, the
 | 8 | City (or state) | everyone | |
 | 9 | Who is moving with you? | everyone | children → Kindergeld |
 | 10 | Will you drive in Germany? | non-EU | yes/maybe → licence swap task (6-month limit) |
-| 11 | German level | everyone | |
-| 12 | Already done | everyone | pre-ticks tasks |
+| 11 | Do you already have a job contract? | purpose = job | signed · offer · looking. **Device only**; parks employer and payslip cards while "looking" |
+| 12 | Is your degree recognised in Germany? | purpose = job or Opportunity Card | done · applied · not yet · not needed · not sure. **Device only**; parks the recognition card when done or not needed |
+| 13 | Where are you in your studies? | purpose = study | language course or Studienkolleg · bachelor/master · PhD · exchange. **Device only**; parks the Studienkolleg check for PhD and exchange |
+| 14 | Do you have your place at the university? | purpose = study | yes · applied · not yet. **Device only**; parks enrolment, semester fee and insurance proof while "not yet" |
+| 15 | Already done | everyone | pre-ticks tasks |
 
 `showIf` takes a list (`{question, in: [...]}`) and chains: a follow-up of a hidden question is hidden too.
 
@@ -46,7 +49,7 @@ Supabase  events      (anonymous usage, random anon_id)            001, 004
 
 Supabase  situations  (anonymous statistics, NO id, day only)       005
   purpose, citizenship group, status, state, listed city, arrival month,
-  household, housing, German level, drives, already done
+  household, housing, drives, already done
   ──► who our newcomers are; publish only groups with ≥ 10 rows
   switch off: Me → anonymous statistics
 
@@ -65,7 +68,7 @@ Rules:
 
 Covered by `research_v1`:
 - improving the app (which tasks, statuses, cities and languages to cover);
-- segmentation: who struggles with what (students vs workers, by status, state, German level);
+- segmentation: who struggles with what (students vs workers, by status, state);
 - **combined statistics that cannot identify anyone**, e.g. a report for universities or employers.
 
 Not covered (needs a new consent): sharing individual rows, contacting people with offers, linking to other datasets.
@@ -78,3 +81,9 @@ Not covered (needs a new consent): sharing individual rows, contacting people wi
 ## Before going public
 
 The consent text, the privacy note and the legal basis for anonymous usage events need a check by someone qualified in GDPR. This document describes the technical design, not legal advice.
+
+## v4 (22 Dec 2026): branches by purpose
+- German level is no longer asked (no card used it). The `situations.german_level` column stays and receives null.
+- Work and study have two follow-up questions each (rows 11-14 above). They only decide which cards are *parked* (`parkWhen`); they never hide a key step (`essential`). Parked cards sit in a closed group on the plan and can still be searched and opened.
+- Per path: at most 10 questions with answer options (the test `no path asks more than 10 questions…`); dates and the city screen come on top.
+- Next branches (family, training and exchange, job search) follow with their own cards.

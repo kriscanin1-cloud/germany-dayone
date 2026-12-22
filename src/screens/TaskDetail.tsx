@@ -5,7 +5,7 @@ import { fmtChecked } from '../lib/dates'
 import { appBaseUrl } from '../lib/download'
 import { track } from '../lib/analytics'
 import { scenario, SHOW_DRAFTS } from '../lib/content'
-import { dueDate, daysBetween, parseDate } from '../lib/engine'
+import { dueDate, daysBetween, isParked, parseDate } from '../lib/engine'
 import { glossary, termsFor } from '../lib/glossary'
 import { t } from '../lib/i18n'
 import { withApp } from '../lib/pageTitle'
@@ -76,6 +76,9 @@ export function TaskDetail() {
       </h1>
       <p className="mt-3 text-[17px]">{task.summary.en}</p>
       {task.deadline.note && <p className="mt-3 border-l-4 border-alert pl-3 text-sm">{task.deadline.note.en}</p>}
+      {saved.profile && profile && isParked(task, profile) && (
+        <p role="status" className="mt-3 border-l-4 border-sign pl-3 text-sm">{t('task.parked')}</p>
+      )}
       {deps.length > 0 && (
         <p className="mt-3 text-sm text-muted">{t('task.first', { list: deps.map((d) => titles.get(d) ?? d).join('; ') })}</p>
       )}
