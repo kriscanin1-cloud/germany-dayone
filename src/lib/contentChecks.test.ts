@@ -2,7 +2,7 @@
 import { describe, expect, it } from 'vitest'
 import {
   blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
-  essentialProblems, freshnessProblems, invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
+  essentialProblems, freshnessProblems, invisibleCards, lateDependencies, parkProblems, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
   type ContentSet, type Located,
 } from './contentChecks'
 import { parseDate } from './engine'
@@ -324,8 +324,33 @@ describe('14. essential cards', () => {
     })
     expect(essentialProblems(c)).toEqual([
       `${NEW} · draft: essential, but not verified (a draft is never a must-see)`,
-      `${NEW} · match: essential, but appliesTo uses match: an answer about household, housing, driving or German level could hide it`,
-      `${NEW} · nested: essential, but appliesTo uses match: an answer about household, housing, driving or German level could hide it`,
+      `${NEW} · match: essential, but appliesTo uses match: an answer about household, housing or driving could hide it`,
+      `${NEW} · nested: essential, but appliesTo uses match: an answer about household, housing or driving could hide it`,
+    ])
+  })
+})
+
+describe('15. parkWhen', () => {
+  it('accepts real answers on an ordinary card', () => {
+    const c = set({ tasks: at(NEW, task({ parkWhen: { contract: ['looking'], degree: ['done', 'not_needed'] } })) })
+    expect(parkProblems(c)).toEqual([])
+  })
+
+  it('catches an essential card, an unknown field, an unknown option and an empty list', () => {
+    const c = set({
+      tasks: at(
+        NEW,
+        task({ id: 'key', essential: true, parkWhen: { contract: ['looking'] } }),
+        task({ id: 'field', parkWhen: { nationality: ['x'] } as never }),
+        task({ id: 'option', parkWhen: { admission: ['maybe'] } }),
+        task({ id: 'empty', parkWhen: { degree: [] } }),
+      ),
+    })
+    expect(parkProblems(c)).toEqual([
+      `${NEW} · key: parkWhen on an essential card (a key step is never parked)`,
+      `${NEW} · field: parkWhen field "nationality" is not an answer we ask`,
+      `${NEW} · option: parkWhen.admission has "maybe", which is not an option of admission`,
+      `${NEW} · empty: parkWhen.degree needs at least one option`,
     ])
   })
 })

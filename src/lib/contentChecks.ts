@@ -1,6 +1,7 @@
 // Integrity checks for content files. Pure functions: each returns a list of problems, empty = fine.
 // Every problem names the file and the id, so it can go back to the author of the content.
 // Used by content.test.ts (real content) and contentChecks.test.ts (seeded errors, to prove the checks catch them).
+import questionnaire from '../content/questionnaire.json'
 import { dueDate, orderTasks, planTasks } from './engine'
 import { KINDS, type Taxonomy } from './taxonomy'
 import type { AppliesTo, ContentDates, Entitlement, Milestone, Profile, RegionalWord, Task, Term } from './types'
@@ -221,7 +222,35 @@ export function essentialProblems(c: ContentSet): string[] {
     if (typeof essential !== 'boolean') out.push(`${where(l)}: essential must be true or false`)
     if (essential !== true) continue
     if (status !== 'verified') out.push(`${where(l)}: essential, but not verified (a draft is never a must-see)`)
-    if (usesMatch(appliesTo)) out.push(`${where(l)}: essential, but appliesTo uses match: an answer about household, housing, driving or German level could hide it`)
+    if (usesMatch(appliesTo)) out.push(`${where(l)}: essential, but appliesTo uses match: an answer about household, housing or driving could hide it`)
+  }
+  return out
+}
+
+/** question id for each answer that may park a card */
+const PARK_QUESTIONS: Record<string, string> = {
+  household: 'household', housing: 'housing', drives: 'drives', contract: 'contract', degree: 'degree', studyStage: 'study_stage', admission: 'admission',
+}
+
+/** 15. parkWhen names real answers and real options, and never sits on an essential card */
+export function parkProblems(c: ContentSet): string[] {
+  const out: string[] = []
+  for (const l of c.tasks) {
+    const { parkWhen, essential } = l.item
+    if (parkWhen === undefined) continue
+    if (essential === true) out.push(`${where(l)}: parkWhen on an essential card (a key step is never parked)`)
+    for (const [field, values] of Object.entries(parkWhen)) {
+      const qid = PARK_QUESTIONS[field]
+      const q = questionnaire.questions.find((x) => x.id === qid)
+      if (!q) {
+        out.push(`${where(l)}: parkWhen field "${field}" is not an answer we ask`)
+        continue
+      }
+      if (!Array.isArray(values) || values.length === 0) out.push(`${where(l)}: parkWhen.${field} needs at least one option`)
+      for (const v of Array.isArray(values) ? values : []) {
+        if (!(q as { options?: { id: string }[] }).options?.some((o) => o.id === v)) out.push(`${where(l)}: parkWhen.${field} has "${v}", which is not an option of ${qid}`)
+      }
+    }
   }
   return out
 }

@@ -1,6 +1,6 @@
 // Cards marked `essential` are the ones a person must not miss. Personalisation may hide what is not for them,
 // but only legal facts (purpose, citizenship, status, state, city) may hide an essential card, never an answer about
-// household, housing, driving or German level. These helpers prove it over every combination of answers.
+// household, housing or driving. These helpers prove it over every combination of answers.
 import questionnaire from '../content/questionnaire.json'
 import places from '../content/places.de.json'
 import { applies } from './engine'
@@ -37,11 +37,10 @@ export function profileGrid(): Profile[] {
         for (const drives of eu ? [undefined] : opt(options('drives')))
           for (const housing of opt(options('housing')))
             for (const household of opt(options('household')))
-              for (const germanLevel of opt(options('german_level')))
-                for (const place of PLACES) {
-                  if (place.cityId && !cities.has(place.cityId)) throw new Error(`unknown city ${place.cityId}`)
-                  out.push({ purpose, eu, citizenship, status, arrival: '2026-10-01', ...place, housing, household, germanLevel, drives })
-                }
+              for (const place of PLACES) {
+                if (place.cityId && !cities.has(place.cityId)) throw new Error(`unknown city ${place.cityId}`)
+                out.push({ purpose, eu, citizenship, status, arrival: '2026-10-01', ...place, housing, household, drives })
+              }
     }
   return out
 }

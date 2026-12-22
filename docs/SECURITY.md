@@ -96,3 +96,10 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 
 - `essential` now also shows a red "!" before the title (React text, no `innerHTML`). Five cards marked (flag only; no text, date or link changed). Check 14 still applies: marked cards must be verified and cannot depend on `match` answers.
 - Calendar: the Web Share path is removed; the file is a plain download built on the device. Less code, no new API, no network, no new dependency, CSP or storage.
+
+## Changes 2026-12-22 (questionnaire v4, parked cards)
+
+- Four new questions (`contract`, `degree`, `study_stage`, `admission`) are stored on the device only (`server: none`); they are not part of `situations`, events or feedback. The profile object is already stored whole and read through `sanitize()`; new fields are plain strings read only by `isParked()`.
+- `situations.german_level` receives null from now on (column unchanged, no migration).
+- `parkWhen` only moves a card into a closed group; it cannot remove content. Check 15 requires real answer ids and forbids it on essential cards. Content change: flags on 11 cards, no text, date or link changed.
+- No new dependency, origin, CSP or storage key.

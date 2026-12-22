@@ -41,7 +41,10 @@ export interface AppliesTo {
   anyOf?: AppliesTo[]
 }
 
-export type MatchField = 'household' | 'housing' | 'drives' | 'germanLevel'
+export type MatchField = 'household' | 'housing' | 'drives'
+
+/** Answers that can park a card (`parkWhen`). Option ids from questionnaire.json. */
+export type ParkField = MatchField | 'contract' | 'degree' | 'studyStage' | 'admission'
 
 /** Which date a deadline counts from. If that date is unknown, it counts from arrival with fallbackOffsetDays. */
 export type DeadlineFrom = 'arrival' | 'moveIn' | 'visaEnd'
@@ -141,10 +144,15 @@ export interface Task extends ContentDates {
   /** content block 'B01' … 'B08', for grouping and checks */
   block?: string
   /**
-   * Key step: shown with a "!" and never hidden by what a person said about their way of life (household, housing, driving, German level).
+   * Key step: shown with a "!" and never hidden by what a person said about their way of life (household, housing, driving) and never parked.
    * Only legal facts may hide it: purpose, citizenship, status, state, city. Set by the owner; content check 14 enforces it.
    */
   essential?: boolean
+  /**
+   * Parked = moved to "Not for you right now" when an answer says so (any one field matches). Still searchable and
+   * readable, not counted, not in the calendar. Never on an essential card; content check 15.
+   */
+  parkWhen?: Partial<Record<ParkField, string[]>>
   deadline: { offsetDays: number; from?: DeadlineFrom; fallbackOffsetDays?: number; hard: boolean; note?: T }
   dependsOn: string[]
   appliesTo: AppliesTo
@@ -257,7 +265,6 @@ export interface Profile {
   status?: ResidenceStatus
   /** option ids from questionnaire.json */
   household?: string
-  germanLevel?: string
   /** option ids: moved_in | soon | searching */
   housing?: string
   /** ISO date of moving into the flat (device only) */
@@ -266,6 +273,14 @@ export interface Profile {
   visaEnd?: string
   /** yes | maybe | no */
   drives?: string
+  /** work: signed | offer | looking (device only) */
+  contract?: string
+  /** work, Opportunity Card: done | in_progress | not_yet | not_needed | unsure (device only) */
+  degree?: string
+  /** study: prep | degree | phd | exchange (device only) */
+  studyStage?: string
+  /** study: yes | applied | no (device only) */
+  admission?: string
 }
 
 export interface State {

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import scenario from '../content/first30days.de.json'
-import { applies, bucketFor, dueDate, parseDate, planEntitlements, planMilestones, planTasks } from './engine'
-import type { Profile, Scenario } from './types'
+import { applies, bucketFor, dueDate, isParked, parseDate, planEntitlements, planMilestones, planTasks } from './engine'
+import type { Profile, Scenario, Task } from './types'
 
 const s = scenario as unknown as Scenario
 const today = parseDate('2026-10-05')
@@ -199,5 +199,35 @@ describe('entitlements by status', () => {
       expect(ids(p)).toContain('crisis-line')
       expect(ids(p)).toContain('deutschlandticket')
     }
+  })
+})
+
+describe('parked cards (parkWhen)', () => {
+  const card = (id: string, over: Partial<Task> = {}): Task =>
+    ({ ...s.tasks.find((x) => x.id === 'sim-card')!, id, dependsOn: [], ...over }) as Task
+  const tasks = [
+    card('a', { parkWhen: { contract: ['looking'] } }),
+    card('b'),
+    card('c', { parkWhen: { contract: ['looking'] }, essential: true }),
+    card('d', { dependsOn: ['a'] }),
+  ]
+  const looking: Profile = { ...euWorker, contract: 'looking' }
+  const signed: Profile = { ...euWorker, contract: 'signed' }
+
+  it('parks a card when any listed answer matches, never an essential card', () => {
+    expect(isParked(tasks[0], looking)).toBe(true)
+    expect(isParked(tasks[0], signed)).toBe(false)
+    expect(isParked(tasks[0], euWorker)).toBe(false) // no answer: nothing is parked
+    expect(isParked(tasks[2], looking)).toBe(false)
+  })
+
+  it('the plan leaves parked cards out, the parked list holds exactly those, and a parked card blocks nothing', () => {
+    const ids = (parked: boolean, p: Profile) => planTasks(tasks, p, [], { today, parked }).map((x) => x.task.id)
+    expect(ids(false, looking)).toEqual(expect.arrayContaining(['b', 'c', 'd']))
+    expect(ids(false, looking)).not.toContain('a')
+    expect(ids(true, looking)).toEqual(['a'])
+    expect(planTasks(tasks, looking, [], { today }).find((x) => x.task.id === 'd')!.blockedBy).toEqual([])
+    expect(ids(true, signed)).toEqual([])
+    expect(ids(false, signed)).toContain('a')
   })
 })

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { GuideGroup } from '../components/GuideGroup'
+import { ParkedGroup } from '../components/ParkedGroup'
 import { DoneDialog, TaskRow } from '../components/TaskRow'
 import { FeedbackCard } from '../components/FeedbackCard'
 import { SearchField } from '../components/SearchField'
@@ -49,6 +50,10 @@ export function Timeline({ view }: { view: 'todo' | 'discover' }) {
 
   const plan = useMemo(
     () => planTasks(scenario.tasks, profile, saved.done, { showDrafts: SHOW_DRAFTS }),
+    [profile, saved.done],
+  )
+  const parkedPlan = useMemo(
+    () => planTasks(scenario.tasks, profile, saved.done, { showDrafts: SHOW_DRAFTS, parked: true }),
     [profile, saved.done],
   )
   const milestones = useMemo(
@@ -228,6 +233,14 @@ export function Timeline({ view }: { view: 'todo' | 'discover' }) {
           </ol>
           <GuideGroup guides={lateGuides} titles={titles} open={searching} label={(p) => t('month.n', { n: String(Math.ceil(p.day / 30)) })} />
         </div>
+      )}
+
+      {view === 'todo' && (
+        <ParkedGroup
+          parked={found ? parkedPlan.filter((p) => found.has(p.task.id)) : parkedPlan}
+          titles={titles}
+          open={searching}
+        />
       )}
 
       {plan.length === 0 && (

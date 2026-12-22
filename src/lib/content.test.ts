@@ -6,7 +6,7 @@ import places from '../content/places.de.json'
 import { extraTaskFiles, extraTasks, scenario } from './content'
 import {
   blockCoverage, brokenReferences, cardProblems, choiceProblems, dependencyCycles, duplicateIds,
-  essentialProblems, freshnessProblems, invisibleCards, lateDependencies, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
+  essentialProblems, freshnessProblems, invisibleCards, lateDependencies, parkProblems, reviewProblems, taxonomyProblems, unknownPlaces, verifiedProblems,
   type ContentSet, type Located,
 } from './contentChecks'
 import { taxonomy, topics } from './taxonomy'
@@ -68,6 +68,7 @@ describe('content checks (all files)', () => {
   it('13. updatedOn is a real date, not after lastVerified, and changeNote has an updatedOn', () =>
     expect(freshnessProblems(content, todayIso)).toEqual([]))
   it('14. essential cards are verified and not hidden by answers', () => expect(essentialProblems(content)).toEqual([]))
+  it('15. parkWhen names real answers and never sits on an essential card', () => expect(parkProblems(content)).toEqual([]))
 })
 
 describe('older content integrity', () => {

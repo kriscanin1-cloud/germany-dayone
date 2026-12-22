@@ -621,6 +621,7 @@
     },
     {
       "id": "university-enrolment",
+      "parkWhen": {"admission": ["no"]},
       "category": "status",
       "title": {
         "en": "Complete university enrolment"
@@ -678,6 +679,7 @@
     },
     {
       "id": "employer-documents",
+      "parkWhen": {"contract": ["looking"]},
       "category": "status",
       "title": {
         "en": "Hand in your onboarding documents to your employer"

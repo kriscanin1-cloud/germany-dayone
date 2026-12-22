@@ -110,7 +110,6 @@ export function Me() {
             <Row k={t('me.s.place')} v={place} />
             <Row k={t('me.s.arrival')} v={fmtDate(profile.arrival)} />
             <Row k={t('me.s.household')} v={label('household', profile.household)} />
-            <Row k={t('me.s.german')} v={label('german_level', profile.germanLevel)} />
           </dl>
           <Link to="/onboarding" className="mt-4 block rounded-md border-2 border-ink py-3 text-center font-semibold">
             {t('me.edit')}

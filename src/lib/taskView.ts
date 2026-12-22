@@ -1,5 +1,5 @@
 // What the task card shows, decided in pure functions (no React) so it can be unit-tested.
-import { applies } from './engine'
+import { applies, isParked } from './engine'
 import type { ChoiceCriterion, ChoiceItem, ChoiceVerdict, Choices, Profile, Step, Task } from './types'
 
 /** The optional extras under a step, in the order they are shown. Empty fields are left out. */
@@ -59,7 +59,7 @@ export function nextCards(task: Task, all: Task[], profile: Profile, showDrafts:
     const t = byId.get(id)
     if (!t || seen.has(id)) continue
     seen.add(id)
-    if ((showDrafts || t.status === 'verified') && applies(t.appliesTo, profile)) out.push(t)
+    if ((showDrafts || t.status === 'verified') && applies(t.appliesTo, profile) && !isParked(t, profile)) out.push(t)
   }
   return out
 }
