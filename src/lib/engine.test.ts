@@ -4,6 +4,7 @@ import { applies, bucketFor, dueDate, isParked, parseDate, planEntitlements, pla
 import type { Profile, Scenario, Task } from './types'
 
 const s = scenario as unknown as Scenario
+const s_tasks = s.tasks
 const today = parseDate('2026-10-05')
 
 const student: Profile = { purpose: 'study', eu: false, arrival: '2026-10-01', state: 'DE-BE', cityId: 'berlin' }
@@ -229,5 +230,36 @@ describe('parked cards (parkWhen)', () => {
     expect(planTasks(tasks, looking, [], { today }).find((x) => x.task.id === 'd')!.blockedBy).toEqual([])
     expect(ids(true, signed)).toEqual([])
     expect(ids(false, signed)).toContain('a')
+  })
+})
+
+describe('parkUnless and list answers', () => {
+  const card = (id: string, over: Partial<Task> = {}): Task =>
+    ({ ...s_tasks.find((x) => x.id === 'sim-card')!, id, dependsOn: [], ...over }) as Task
+  const kita = card('kita', { parkUnless: { childAges: ['baby', 'kita'] } })
+  const school = card('school', { parkUnless: { childAges: ['kita', 'school'] } })
+  const family: Profile = { ...euWorker, household: 'children' }
+
+  it('shows a card to the people it is for and parks it for the others', () => {
+    expect(isParked(kita, { ...family, childAges: ['baby'] })).toBe(false)
+    expect(isParked(kita, { ...family, childAges: ['baby', 'school'] })).toBe(false)
+    expect(isParked(kita, { ...family, childAges: ['school'] })).toBe(true)
+    expect(isParked(school, { ...family, childAges: ['baby'] })).toBe(true)
+    expect(isParked(school, { ...family, childAges: ['kita'] })).toBe(false)
+  })
+
+  it('no answer, or an empty one, parks nothing', () => {
+    expect(isParked(kita, family)).toBe(false)
+    expect(isParked(kita, { ...family, childAges: [] })).toBe(false)
+  })
+
+  it('never parks an essential card', () => {
+    expect(isParked({ ...kita, essential: true }, { ...family, childAges: ['school'] })).toBe(false)
+  })
+
+  it('parkWhen also reads a list answer', () => {
+    const c = card('c', { parkWhen: { childAges: ['school'] } })
+    expect(isParked(c, { ...family, childAges: ['baby', 'school'] })).toBe(true)
+    expect(isParked(c, { ...family, childAges: ['baby'] })).toBe(false)
   })
 })

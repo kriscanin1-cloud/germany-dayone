@@ -6,6 +6,14 @@
       "topic": "money-health",
       "kind": "action"
     },
+    "family-insurance": {
+      "topic": "money-health",
+      "kind": "action"
+    },
+    "family-work-rights": {
+      "topic": "work-tax",
+      "kind": "guide"
+    },
     "sim-card": {
       "topic": "phone-online",
       "kind": "action"

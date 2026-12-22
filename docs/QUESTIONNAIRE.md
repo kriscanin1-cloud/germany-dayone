@@ -1,6 +1,6 @@
 # Questionnaire and data flow
 
-Source of truth: `src/content/questionnaire.json` (version `2026-12-v4`).
+Source of truth: `src/content/questionnaire.json` (version `2026-12-v5`).
 Database: `supabase/migrations/` (run in order; see README).
 Research behind v3: the "Steps by status" table (20 steps × 8 statuses, with sources).
 
@@ -24,7 +24,9 @@ Only the **Your plan** part is enabled (~1–2 minutes). Answers are picked, the
 | 12 | Is your degree recognised in Germany? | purpose = job or Opportunity Card | done · applied · not yet · not needed · not sure. **Device only**; parks the recognition card when done or not needed |
 | 13 | Where are you in your studies? | purpose = study | language course or Studienkolleg · bachelor/master · PhD · exchange. **Device only**; parks the Studienkolleg check for PhD and exchange |
 | 14 | Do you have your place at the university? | purpose = study | yes · applied · not yet. **Device only**; parks enrolment, semester fee and insurance proof while "not yet" |
-| 15 | Already done | everyone | pre-ticks tasks |
+| 15 | Who are you joining? | purpose = family | partner German/EU · partner with a residence permit · parent · someone else. **Device only**; parks the "may I work" card for children joining a parent |
+| 16 | How old are your children? | household = children (any purpose) | under 3 · 3 to 5 · 6 to 17 (several). **Device only**; shows the Kita card to under 6, the school card to 3 and up |
+| 17 | Already done | everyone | pre-ticks tasks |
 
 `showIf` takes a list (`{question, in: [...]}`) and chains: a follow-up of a hidden question is hidden too.
 
@@ -87,3 +89,8 @@ The consent text, the privacy note and the legal basis for anonymous usage event
 - Work and study have two follow-up questions each (rows 11-14 above). They only decide which cards are *parked* (`parkWhen`); they never hide a key step (`essential`). Parked cards sit in a closed group on the plan and can still be searched and opened.
 - Per path: at most 10 questions with answer options (the test `no path asks more than 10 questions…`); dates and the city screen come on top.
 - Next branches (family, training and exchange, job search) follow with their own cards.
+
+## v5 (22 Dec 2026): family branch
+- `family_who` for purpose = family, `children_ages` for everyone who moves with children (both device only). The A1 question was dropped: A1 is a visa-stage rule with many exceptions (for example no proof for family of skilled workers), so the "not in Germany yet" status is enough.
+- `parkUnless` on `kita-application` (shown to under 6) and `school-enrolment` (shown to 3 and up). Both stay searchable.
+- Two new cards, **draft** until the owner publishes them: `family-insurance` (Familienversicherung, source: Bundesverwaltung service description) and `family-work-rights` (source: Make it in Germany). Sources were opened and compared on 22 Dec.

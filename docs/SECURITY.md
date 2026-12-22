@@ -103,3 +103,10 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - `situations.german_level` receives null from now on (column unchanged, no migration).
 - `parkWhen` only moves a card into a closed group; it cannot remove content. Check 15 requires real answer ids and forbids it on essential cards. Content change: flags on 11 cards, no text, date or link changed.
 - No new dependency, origin, CSP or storage key.
+
+## Changes 2026-12-22 (family branch)
+
+- Two new device-only answers (`family_who`, `children_ages`); `children_ages` is a list of fixed option ids and is read by `isParked()` only. They are not in `situations`, events or feedback. No new storage key, no migration.
+- `parkUnless` moves a card to the closed group; it cannot remove content. Check 15 covers both rules.
+- Two new cards are **draft**, so they are not visible in production. Their facts come from official pages opened on 22 Dec (verwaltung.bund.de, make-it-in-germany.com); both links are https.
+- No new dependency, origin, CSP or storage change.

@@ -44,7 +44,7 @@ export interface AppliesTo {
 export type MatchField = 'household' | 'housing' | 'drives'
 
 /** Answers that can park a card (`parkWhen`). Option ids from questionnaire.json. */
-export type ParkField = MatchField | 'contract' | 'degree' | 'studyStage' | 'admission'
+export type ParkField = MatchField | 'contract' | 'degree' | 'studyStage' | 'admission' | 'familyWho' | 'childAges'
 
 /** Which date a deadline counts from. If that date is unknown, it counts from arrival with fallbackOffsetDays. */
 export type DeadlineFrom = 'arrival' | 'moveIn' | 'visaEnd'
@@ -153,6 +153,11 @@ export interface Task extends ContentDates {
    * readable, not counted, not in the calendar. Never on an essential card; content check 15.
    */
   parkWhen?: Partial<Record<ParkField, string[]>>
+  /**
+   * The other way round: parked when the person answered the question and none of the listed options is among the
+   * answers ("show only to people with a school-age child"). No answer = not parked. Same rules as `parkWhen`.
+   */
+  parkUnless?: Partial<Record<ParkField, string[]>>
   deadline: { offsetDays: number; from?: DeadlineFrom; fallbackOffsetDays?: number; hard: boolean; note?: T }
   dependsOn: string[]
   appliesTo: AppliesTo
@@ -281,6 +286,10 @@ export interface Profile {
   studyStage?: string
   /** study: yes | applied | no (device only) */
   admission?: string
+  /** family: partner_de | partner_permit | parent | other (device only) */
+  familyWho?: string
+  /** children's age groups, any of: baby | kita | school (device only) */
+  childAges?: string[]
 }
 
 export interface State {

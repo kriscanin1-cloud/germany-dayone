@@ -344,6 +344,7 @@ describe('15. parkWhen', () => {
         task({ id: 'field', parkWhen: { nationality: ['x'] } as never }),
         task({ id: 'option', parkWhen: { admission: ['maybe'] } }),
         task({ id: 'empty', parkWhen: { degree: [] } }),
+        task({ id: 'unless', parkUnless: { childAges: ['teen'] } }),
       ),
     })
     expect(parkProblems(c)).toEqual([
@@ -351,6 +352,7 @@ describe('15. parkWhen', () => {
       `${NEW} · field: parkWhen field "nationality" is not an answer we ask`,
       `${NEW} · option: parkWhen.admission has "maybe", which is not an option of admission`,
       `${NEW} · empty: parkWhen.degree needs at least one option`,
+      `${NEW} · unless: parkUnless.childAges has "teen", which is not an option of children_ages`,
     ])
   })
 })

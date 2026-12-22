@@ -94,11 +94,18 @@ export function orderTasks(tasks: Task[], sortKey: (t: Task) => number = (t) => 
 
 /** True if an answer parks this card (see `Task.parkWhen`). Never true for an essential card. */
 export function isParked(task: Task, p: Profile): boolean {
-  if (task.essential || !task.parkWhen) return false
-  return Object.entries(task.parkWhen).some(([field, values]) => {
+  if (task.essential) return false
+  // an answer is one option (string) or several (list)
+  const answer = (field: string): string[] | undefined => {
     const v = p[field as keyof Profile]
-    return typeof v === 'string' && (values ?? []).includes(v)
+    return typeof v === 'string' ? [v] : Array.isArray(v) ? v.filter((x): x is string => typeof x === 'string') : undefined
+  }
+  const when = Object.entries(task.parkWhen ?? {}).some(([field, values]) => (answer(field) ?? []).some((a) => (values ?? []).includes(a)))
+  const unless = Object.entries(task.parkUnless ?? {}).some(([field, values]) => {
+    const a = answer(field)
+    return a !== undefined && a.length > 0 && !a.some((x) => (values ?? []).includes(x))
   })
+  return when || unless
 }
 
 export interface PlanOptions {

@@ -230,25 +230,29 @@ export function essentialProblems(c: ContentSet): string[] {
 /** question id for each answer that may park a card */
 const PARK_QUESTIONS: Record<string, string> = {
   household: 'household', housing: 'housing', drives: 'drives', contract: 'contract', degree: 'degree', studyStage: 'study_stage', admission: 'admission',
+  familyWho: 'family_who', childAges: 'children_ages',
 }
 
-/** 15. parkWhen names real answers and real options, and never sits on an essential card */
+/** 15. parkWhen / parkUnless name real answers and real options, and never sit on an essential card */
 export function parkProblems(c: ContentSet): string[] {
   const out: string[] = []
   for (const l of c.tasks) {
-    const { parkWhen, essential } = l.item
-    if (parkWhen === undefined) continue
-    if (essential === true) out.push(`${where(l)}: parkWhen on an essential card (a key step is never parked)`)
-    for (const [field, values] of Object.entries(parkWhen)) {
-      const qid = PARK_QUESTIONS[field]
-      const q = questionnaire.questions.find((x) => x.id === qid)
-      if (!q) {
-        out.push(`${where(l)}: parkWhen field "${field}" is not an answer we ask`)
-        continue
-      }
-      if (!Array.isArray(values) || values.length === 0) out.push(`${where(l)}: parkWhen.${field} needs at least one option`)
-      for (const v of Array.isArray(values) ? values : []) {
-        if (!(q as { options?: { id: string }[] }).options?.some((o) => o.id === v)) out.push(`${where(l)}: parkWhen.${field} has "${v}", which is not an option of ${qid}`)
+    const { essential } = l.item
+    for (const key of ['parkWhen', 'parkUnless'] as const) {
+      const rule = l.item[key]
+      if (rule === undefined) continue
+      if (essential === true) out.push(`${where(l)}: ${key} on an essential card (a key step is never parked)`)
+      for (const [field, values] of Object.entries(rule)) {
+        const qid = PARK_QUESTIONS[field]
+        const q = questionnaire.questions.find((x) => x.id === qid)
+        if (!q) {
+          out.push(`${where(l)}: ${key} field "${field}" is not an answer we ask`)
+          continue
+        }
+        if (!Array.isArray(values) || values.length === 0) out.push(`${where(l)}: ${key}.${field} needs at least one option`)
+        for (const v of Array.isArray(values) ? values : []) {
+          if (!(q as { options?: { id: string }[] }).options?.some((o) => o.id === v)) out.push(`${where(l)}: ${key}.${field} has "${v}", which is not an option of ${qid}`)
+        }
       }
     }
   }
