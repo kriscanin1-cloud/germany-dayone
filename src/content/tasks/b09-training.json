@@ -1,0 +1,287 @@
+{
+  "tasks": [
+    {
+      "id": "trainee-permit-rules",
+      "category": "status",
+      "title": {
+        "en": "Check what your trainee residence permit allows"
+      },
+      "summary": {
+        "en": "Your permit is issued for the length of your vocational training. You may take a second job of up to 20 hours a week if it has nothing to do with your training."
+      },
+      "why": {
+        "en": "It tells you what you may do next to the training, and what you can do when the training ends."
+      },
+      "steps": [
+        {
+          "en": "Look at the end date of your permit: it follows the length of your training.",
+          "where": {
+            "en": "Your residence permit"
+          }
+        },
+        {
+          "en": "If your training is in a company, ask about the preparatory German course: your permit entitles you to attend one."
+        },
+        {
+          "en": "Before the training ends, plan the next step: you may stay up to 18 months to look for a qualified job. Apply for that permit in good time.",
+          "where": {
+            "en": "Local foreigners authority (Ausländerbehörde)"
+          }
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "A second job is allowed only up to 20 hours a week and only if it is independent of your training."
+        },
+        {
+          "en": "Ask the foreigners authority if your case is different (for example in the care sector, where other time limits apply)."
+        }
+      ],
+      "next": [],
+      "terms": [],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "training"
+        ],
+        "euCitizen": false
+      },
+      "parkUnless": {
+        "trainingKind": [
+          "ausbildung"
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Make it in Germany: visa for vocational training"
+          },
+          "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/training"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "au-pair-rules",
+      "category": "people",
+      "title": {
+        "en": "Know your rights as an au pair"
+      },
+      "summary": {
+        "en": "You work at most 30 hours a week, usually no more than six hours a day, and you get at least €280 a month. Your host family pays for your insurance and a share of your language course."
+      },
+      "why": {
+        "en": "These are the rules your host family has to follow. If you know them, you can speak up early."
+      },
+      "steps": [
+        {
+          "en": "Register your address at the Bürgeramt first."
+        },
+        {
+          "en": "If you came on a visa, apply for your residence permit before the visa ends. Do not wait: appointments can take long.",
+          "where": {
+            "en": "Local foreigners authority (Ausländerbehörde)"
+          }
+        },
+        {
+          "en": "Check that your host family arranged health and accident insurance for you, and agree on the language course."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "You have at least one and a half free days a week, including at least one Sunday a month, and at least four free evenings a week."
+        },
+        {
+          "en": "The host family pays at least €840 towards your language course."
+        },
+        {
+          "en": "You get your own room and meals free of charge."
+        },
+        {
+          "en": "An au pair stay lasts six to twelve months."
+        }
+      ],
+      "next": [],
+      "terms": [],
+      "block": "B02",
+      "volatility": "high",
+      "reviewBy": "2027-01-05",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "training"
+        ]
+      },
+      "parkUnless": {
+        "trainingKind": [
+          "au_pair"
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "City of Munich: residence permit for au pairs"
+          },
+          "url": "https://stadt.muenchen.de/service/en-GB/info/residence-permit-au-pair/10424846/",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://bruessel.diplo.de/blob/2666834/33a30881982569fa7b8d7510c36d7493/au-pair-fact-sheet-eng-data.pdf",
+        "https://stadt.muenchen.de/service/en-GB/info/residence-permit-au-pair/10424846/"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "language-course-rules",
+      "category": "status",
+      "title": {
+        "en": "Know the limits of your language-course permit"
+      },
+      "summary": {
+        "en": "Your permit is issued for the length of the course, at most 12 months. You may work up to 20 hours a week, and the course must stay an intensive one."
+      },
+      "why": {
+        "en": "Your permit is tied to the course, so it helps to know what it covers."
+      },
+      "steps": [
+        {
+          "en": "Check the end date of your permit against the end of your course.",
+          "where": {
+            "en": "Your residence permit"
+          }
+        },
+        {
+          "en": "Keep up the intensive course: at least 18 lessons a week."
+        },
+        {
+          "en": "Ask the foreigners authority early if you want to stay longer or change the purpose of your stay.",
+          "where": {
+            "en": "Local foreigners authority (Ausländerbehörde)"
+          }
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Keep your course confirmation and attendance records, in case the authority asks."
+        }
+      ],
+      "next": [],
+      "terms": [],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "training"
+        ],
+        "euCitizen": false
+      },
+      "parkUnless": {
+        "trainingKind": [
+          "language_course"
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "Make it in Germany: visa for language acquisition"
+          },
+          "url": "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/other/language-acquisition",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://www.make-it-in-germany.com/en/visa-recognition/visa-types/other/language-acquisition"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "volunteer-insurance",
+      "category": "money",
+      "title": {
+        "en": "Check your insurance and pocket money as a volunteer"
+      },
+      "summary": {
+        "en": "People who come from abroad for a volunteer service are covered by compulsory social insurance, as employees are. You usually get pocket money, a place to stay and meals."
+      },
+      "why": {
+        "en": "Your host organisation arranges it with you, so ask what it covers before you start."
+      },
+      "steps": [
+        {
+          "en": "Ask your host organisation which insurances it registers you for."
+        },
+        {
+          "en": "Get in writing what you receive: pocket money, accommodation and meals."
+        },
+        {
+          "en": "Keep a copy of your insurance confirmation."
+        }
+      ],
+      "documents": [],
+      "tips": [
+        {
+          "en": "Pocket money is usual but not guaranteed. Check your volunteer agreement."
+        }
+      ],
+      "next": [],
+      "terms": [],
+      "block": "B02",
+      "volatility": "medium",
+      "deadline": {
+        "offsetDays": 14,
+        "hard": false
+      },
+      "dependsOn": [],
+      "appliesTo": {
+        "purposes": [
+          "training"
+        ]
+      },
+      "parkUnless": {
+        "trainingKind": [
+          "volunteer"
+        ]
+      },
+      "links": [
+        {
+          "label": {
+            "en": "German Pension Insurance: volunteer service from abroad"
+          },
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/I/incoming_freiwilligendienst",
+          "official": true
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "sources": [
+        "https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/summa-summarum/Lexikon/I/incoming_freiwilligendienst"
+      ],
+      "status": "draft"
+    }
+  ]
+}

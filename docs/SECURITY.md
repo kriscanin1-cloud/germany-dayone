@@ -110,3 +110,9 @@ Each stage was checked before merging: no new dependencies, workflows or CSP cha
 - `parkUnless` moves a card to the closed group; it cannot remove content. Check 15 covers both rules.
 - Two new cards are **draft**, so they are not visible in production. Their facts come from official pages opened on 22 Dec (verwaltung.bund.de, make-it-in-germany.com); both links are https.
 - No new dependency, origin, CSP or storage change.
+
+## Changes 2026-12-22 (training and exchange branch)
+
+- New purpose value `training` and the device-only answer `training_kind` (fixed option ids). `situations.purpose` is free text up to 32 characters: no migration, no new column, only a new value.
+- Four new cards are **draft**: not visible in production. Facts and links come from official pages opened on 22 Dec (make-it-in-germany.com, Auswärtiges Amt fact sheet, City of Munich, German Pension Insurance); all links are https.
+- No new dependency, origin, CSP or storage key.

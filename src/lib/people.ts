@@ -65,7 +65,7 @@ export function commonGround(p: Profile, m: Meetup): string[] {
   const out: string[] = []
   const myMonth = p.arrival.slice(0, 7)
   if (m.host.arrivalMonth === myMonth) out.push(`arrived in ${new Date(`${myMonth}-15`).toLocaleString('en-GB', { month: 'long' })} too`)
-  if (m.host.purpose && m.host.purpose === p.purpose && p.purpose !== 'other') out.push(`also here to ${p.purpose === 'study' ? 'study' : p.purpose === 'work' ? 'work' : p.purpose === 'chancenkarte' ? 'find a job' : 'be with family'}`)
+  if (m.host.purpose && m.host.purpose === p.purpose && p.purpose !== 'other') out.push(`also here to ${p.purpose === 'study' ? 'study' : p.purpose === 'work' ? 'work' : p.purpose === 'chancenkarte' ? 'find a job' : p.purpose === 'training' ? 'train or volunteer' : 'be with family'}`)
   if (p.household === 'children' && (m.audience.includes('families') || m.host.household === 'children')) out.push('has kids too')
   const mine = AUDIENCE_FOR_PURPOSE[p.purpose]
   if (mine && m.audience.includes(mine)) out.push(`for ${mine}`)

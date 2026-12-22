@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-v5",
-  "note": "Question ids and option ids are stable keys in the database. Never reuse an id for a different meaning: add a new id and bump the version. v3 replaced `eu` (yes/no) with `citizenship` (eu/best_friend/other); old answers are migrated in questionnaire.ts. v4 dropped `german_level` (no card used it) and added four device-only questions: `contract`, `degree` (work, Opportunity Card), `study_stage`, `admission` (study). They only decide which cards are parked (`parkWhen`), never which are essential. v5 added `family_who` (family) and `children_ages` (anyone moving with children), device only, to park the cards that do not fit.",
+  "version": "2026-12-v6",
+  "note": "Question ids and option ids are stable keys in the database. Never reuse an id for a different meaning: add a new id and bump the version. v3 replaced `eu` (yes/no) with `citizenship` (eu/best_friend/other); old answers are migrated in questionnaire.ts. v4 dropped `german_level` (no card used it) and added four device-only questions: `contract`, `degree` (work, Opportunity Card), `study_stage`, `admission` (study). They only decide which cards are parked (`parkWhen`), never which are essential. v5 added `family_who` (family) and `children_ages` (anyone moving with children), device only, to park the cards that do not fit. v6 added the purpose `training` (Ausbildung, au pair, volunteer service, language course) and `training_kind`, device only. The server stores the purpose as free text up to 32 characters, so no migration.",
   "parts": [
     {
       "id": "plan",
@@ -41,6 +41,10 @@
         {
           "id": "family",
           "label": "To join my family"
+        },
+        {
+          "id": "training",
+          "label": "To train or exchange (Ausbildung, au pair, volunteering, language course)"
         },
         {
           "id": "other",
@@ -505,6 +509,41 @@
         {
           "id": "other",
           "label": "Someone else"
+        }
+      ],
+      "storage": {
+        "device": "exact",
+        "server": "none"
+      }
+    },
+    {
+      "id": "training_kind",
+      "part": "plan",
+      "type": "single",
+      "required": true,
+      "showIf": {
+        "question": "purpose",
+        "in": [
+          "training"
+        ]
+      },
+      "text": "What will you do?",
+      "options": [
+        {
+          "id": "ausbildung",
+          "label": "Vocational training (Ausbildung)"
+        },
+        {
+          "id": "au_pair",
+          "label": "Au pair"
+        },
+        {
+          "id": "volunteer",
+          "label": "Volunteer service (for example FSJ or BFD)"
+        },
+        {
+          "id": "language_course",
+          "label": "A language course"
         }
       ],
       "storage": {
